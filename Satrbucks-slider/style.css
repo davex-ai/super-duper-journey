@@ -284,3 +284,38 @@ header nav{
 .prev .list .item.other_2 .main-content{
     opacity: 0;
 }
+
+@media screen and (max-width: 1024px){
+    :root{
+        --calculate: 1;
+        --w-image: 400px;
+    }
+
+    .carousel .list .item .main-content .content h2{
+        font-size: 3em;
+    }
+}
+
+@media screen and (max-width: 767px){
+    .carousel .list .item .image{
+        width: 100%;
+        left: 0;
+        justify-content: center;
+    }
+
+    .carousel .list .item .image figcaption{
+        color: #fff;
+        width: 100%;
+        text-align: center;
+    }
+
+    .carousel .list .item .main-content .content{
+        display: none;
+    }
+
+    .arrow{
+        left: 50%;
+        justify-content: center;
+    }
+    
+}
