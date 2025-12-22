@@ -32,7 +32,7 @@ const changeSlider = ()  => {
     if (itemOldOther_1) itemOldOther_1.classList.remove('other_1')
     
     let itemOldOther_2 = document.querySelector('.carousel .item.other_2')
-    if (itemOldOther_2) itemOldOther_1.classList.remove('other_2')
+    if (itemOldOther_2) itemOldOther_2.classList.remove('other_2')
 
     items.forEach(e => {
         e.querySelector('.image img').style.animation = 'none'
@@ -54,4 +54,4 @@ const changeSlider = ()  => {
 
 let autoPlay = setInterval(() => {
     next.click()
-}, 500)
+}, 5000)
