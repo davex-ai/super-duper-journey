@@ -14,7 +14,7 @@ export function renderPassport(state: PassportState, snapshot: Snapshot | null):
 
   if (visits.length === 0) {
     node.innerHTML = `
-      <p class="empty">Your passport will collect places as you play.</p>
+      <p class="empty">Nothing here yet. Play a game and your first stamp will land here.</p>
       <p class="muted">It only records games you open from this City, in this browser only.
         Nothing is uploaded, and no account is needed.</p>`;
     return;

@@ -148,13 +148,23 @@ function setRoute(route: RouteId): void {
 function selectDistrict(id: string): void {
   state.map.selected = state.map.selected === id ? null : id;
   if (!state.snapshot) return;
-  renderMap(state.snapshot, state.map);
+  const selected = state.map.selected;
+  const arrived = renderMap(state.snapshot, state.map);
   renderDistrictList(state.snapshot, state.map);
   renderDistrictDetail(state.snapshot, state.map);
-  if (state.map.selected) {
-    document.getElementById('district-detail-title')?.focus();
+  if (!selected) return;
+
+  // Take the reader to the games only once the danfo has parked on the district they picked.
+  const reveal = (): void => {
+    if (state.map.selected !== selected) return; // they picked something else meanwhile
+    document.getElementById('district-detail-title')?.focus({ preventScroll: true });
     document.getElementById('district-detail')?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-  }
+  };
+  // If the map is not on screen (they used the plain list) nobody can watch the bus, so do not make them wait.
+  const box = document.getElementById('map-board')?.getBoundingClientRect();
+  const mapInView = !!box && box.bottom > 0 && box.top < window.innerHeight;
+  if (mapInView) void arrived.then(reveal);
+  else reveal();
 }
 
 function recordGameVisit(name: string): void {

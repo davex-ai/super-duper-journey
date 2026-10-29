@@ -76,6 +76,18 @@ async function main() {
     const detail = await page.$eval('#district-detail', (n) => n.textContent.trim());
     check('marker opens district destinations', /Arena/.test(detail), detail.slice(0, 60));
 
+    // the danfo drives to the picked district; the page only moves on to the games once it has parked
+    const busHidden = await page.$eval('#map-danfo', (n) => n.getAttribute('aria-hidden'));
+    check('danfo is decorative (aria-hidden)', busHidden === 'true');
+    await new Promise((r) => setTimeout(r, 3200));
+    const parked = await page.$eval('#map-danfo', (n) => {
+      const m = new DOMMatrixReadOnly(getComputedStyle(n).transform);
+      return [Math.round(m.m41), Math.round(m.m42)];
+    });
+    check('danfo parks on the picked district', Math.abs(parked[0] - 480) < 3 && Math.abs(parked[1] - 121) < 3, parked.join(','));
+    const focused = await page.evaluate(() => document.activeElement && document.activeElement.id);
+    check('games are revealed after the danfo arrives', focused === 'district-detail-title', String(focused));
+
     // 5. Play Trail is honest about no completion data
     const trail = await page.$eval('#play-trail-body', (n) => n.textContent);
     check('trail labelled honestly', /does not report game completion/.test(trail));
@@ -87,7 +99,7 @@ async function main() {
     await new Promise((r) => setTimeout(r, 150));
     const drawerOpen = await page.$eval('#passport-drawer', (n) => !n.hidden);
     const empty = await page.$eval('#passport-body', (n) => n.textContent);
-    check('passport opens with empty state', drawerOpen && /collect places as you play/.test(empty));
+    check('passport opens with empty state', drawerOpen && /Nothing here yet/.test(empty));
     await page.keyboard.press('Escape');
     await new Promise((r) => setTimeout(r, 150));
     const drawerClosed = await page.$eval('#passport-drawer', (n) => n.hidden);

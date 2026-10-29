@@ -108,3 +108,16 @@ All new, under `startng-city/`:
 - Not a git repository, so no branch/commits were created; nothing was pushed.
 - To serve: `npm run build && npm run serve` (http://localhost:5173). Refresh data with
   `npm run fetch-data`.
+
+## 7. Whimsy Edition (visual re-skin)
+
+Only the look changed; all TypeScript, data logic, tests and honesty labels are untouched.
+
+- `styles/city.css` — rewritten: cream polka-dot paper, wobbly sticker borders, hard offset
+  shadows, danfo-yellow / jollof-pink / sky palette, Fredoka + Caveat fonts, tilted cards that
+  straighten on hover, marching map routes, emoji on route buttons and section titles (CSS
+  `::before`, so no text content or test selectors change). Dark theme and reduced-motion kept.
+- `index.html` — fonts, 🚌 brand mark, floating snacks in the gate, a decorative danfo road
+  between the gate and “Today in the City”, a footer sign-off, `whimsy.js` script tag.
+- `public/whimsy.js` — optional decoration only: tap the bus to honk, tap a snack for a joke,
+  cursor sparkles (skipped for touch and reduced motion).
