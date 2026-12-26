@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crowd Control</title>
+<style>
+:root{--bg:#34362d;--ink:#fffefa;--lime:#d8fd71;--card:#292a23;--paper:#f3e3b3;--brown:#3a2a10}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--ink);font-family:system-ui,sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;touch-action:manipulation}
+#poster{position:fixed;top:10px;left:50%;transform:translateX(-50%);width:max-content;max-width:94vw;padding:8px 16px 10px;background:var(--paper);color:var(--brown);border:3px solid var(--brown);border-radius:6px;text-align:center;box-shadow:0 4px 0 var(--brown)}
+#poster h2{margin:0;font:900 20px Georgia,serif;letter-spacing:.2em}
+#hud{font-weight:700;font-size:14px;margin-top:2px}
+#chips span{display:inline-block;margin:6px 3px 0;padding:3px 10px;background:var(--brown);color:var(--paper);border-radius:99px;font-size:14px;font-weight:700}
+#screen{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:20px;background:rgba(29,30,25,.86);text-align:center;overflow:auto}
+#screen[hidden],#poster[hidden]{display:none}
+h1{margin:0;font:900 clamp(36px,9vw,64px) Georgia,serif;color:var(--lime)}
+#screen p{margin:0;max-width:34ch;line-height:1.4}
+h3{margin:12px 0 0}
+ol{margin:0;padding:0;list-style-position:inside;min-width:240px;text-align:left;line-height:1.7}
+button{border:0;border-radius:99px;padding:12px 28px;background:var(--lime);color:#1d1e19;font:800 18px system-ui;cursor:pointer}
+button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.startng-card{position:fixed;bottom:12px;left:12px;display:flex;align-items:center;gap:10px;padding:6px 14px 6px 6px;border-radius:99px;background:var(--card);color:var(--ink)}
+.startng-card[hidden]{display:none}
+.startng-card img{width:40px;height:40px;border-radius:50%;background:var(--lime)}
+.startng-card b{display:block;font-size:15px}
+.startng-card span{font-size:12px;opacity:.7}
+.startng-card button{padding:5px 12px;font-size:13px}
+</style></head><body>
+<canvas id="c"></canvas>
+<div id="poster" hidden><h2>WANTED</h2><div id="chips"></div><div id="hud"></div></div>
+<div id="screen"></div>
+<div class="startng-card" id="card" hidden><img id="face" alt=""><div><b id="pname"></b><span id="pacc"></span></div><button id="signin" hidden>Sign in</button></div>
+<script>
+const START_NG='https://start.ng';
+let frame;
+function connectFrame(){frame??=new Promise((res,rej)=>{const el=document.createElement('iframe');el.src=START_NG+'/connect';el.hidden=true;el.onload=()=>res(el);el.onerror=rej;document.body.append(el)});return frame}
+async function ask(message,replyType,ms=5000){
+  let el;try{el=await Promise.race([connectFrame(),new Promise(r=>setTimeout(r,ms))])}catch{}
+  if(!el)return null;
+  return new Promise(resolve=>{
+    const requestId=Math.random().toString(36).slice(2);
+    const done=r=>{clearTimeout(timer);removeEventListener('message',on);resolve(r)};
+    const timer=setTimeout(()=>done(null),ms);
+    function on(e){if(e.origin!==START_NG||e.source!==el.contentWindow)return;if(e.data?.type===replyType&&e.data.requestId===requestId)done(e.data)}
+    addEventListener('message',on);
+    el.contentWindow.postMessage({...message,requestId},START_NG);
+  });
+}
+
+// ---- player card ----
+const $=id=>document.getElementById(id);
+let me=null;
+async function who(){
+  const r=await ask({type:'startng:whoami'},'startng:user');
+  me=r?.user||null;
+  const p=me??r?.guest;
+  $('card').hidden=!p;
+  if(!p)return;
+  $('face').src=p.face;$('pname').textContent=p.name;
+  $('pacc').textContent=me?.account?'@'+me.account:'Not signed in';
+  $('signin').hidden=!!me;
+}
+$('signin').onclick=()=>location.href=START_NG+'/?return_to='+encodeURIComponent(location.origin+location.pathname);
+addEventListener('focus',who);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)who()});
+
+// ---- characters ----
+const HATS=['cap','beanie','tophat','crown'],ACC=['glasses','earrings','beard','scarf','backpack'];
+const HAIR=['short','afro','braids','bun','ponytail','dreads','bald'];
+const SHIRTS={Red:'#e5484d',Blue:'#3b82f6',Green:'#22a06b',Yellow:'#f5c518',Purple:'#a55eea',Orange:'#f97316'};
+const SK=['#8d5524','#c68642','#e0ac69','#5a3a1e'],HC=['#17120f','#4a2c12','#d9a441','#8a2b1a'];
+const pick=a=>a[Math.random()*a.length|0];
+const mk=()=>({shirt:pick(Object.keys(SHIRTS)),pants:pick(['#2b2f4a','#0c6e5a','#5b4636','#444']),skin:pick(SK),hc:pick(HC),hair:pick(HAIR),hat:pick(['none','none',...HATS]),acc:pick(['none','none',...ACC])});
+const LABEL={
+  hat:v=>({cap:'Cap',beanie:'Beanie',tophat:'Top hat',crown:'Crown'})[v],
+  acc:v=>({glasses:'Glasses',earrings:'Earrings',beard:'Beard',scarf:'Scarf',backpack:'Backpack'})[v],
+  shirt:v=>v+' shirt',
+  hair:v=>({short:'Short hair',afro:'Afro',braids:'Braids',bun:'Hair bun',ponytail:'Ponytail',dreads:'Dreads',bald:'Bald'})[v]
+};
+
+const cv=$('c'),ctx=cv.getContext('2d');
+let W,H;
+function size(){const d=devicePixelRatio||1;W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0)}
+addEventListener('resize',size);size();
+const U=()=>Math.max(13,Math.min(W,H)/24);
+const yMin=()=>Math.min(H*.6,120+3.5*U());
+const sc=c=>U()*(.75+.5*c.y/H);
+
+function draw(s,x,y,u,ph,flip){
+  const sw=Math.sin(ph)*u*.3;
+  const r=(a,b,w,h)=>ctx.fillRect(a*u,b*u,w*u,h*u);
+  const o=(a,b,rad,st)=>{ctx.beginPath();ctx.arc(a*u,b*u,rad*u,0,6.283);st?ctx.stroke():ctx.fill()};
+  const half=(b,rad)=>{ctx.beginPath();ctx.arc(0,b*u,rad*u,Math.PI,0);ctx.fill()};
+  ctx.save();ctx.translate(x,y);if(flip)ctx.scale(-1,1);
+  ctx.fillStyle='rgba(0,0,0,.25)';ctx.beginPath();ctx.ellipse(0,0,.7*u,.18*u,0,0,6.283);ctx.fill();
+  ctx.fillStyle=s.pants;ctx.fillRect(-.5*u+sw,-1.2*u,.45*u,1.2*u);ctx.fillRect(.05*u-sw,-1.2*u,.45*u,1.2*u);
+  if(s.acc==='backpack'){ctx.fillStyle='#4b4b55';r(-.8,-2.2,.45,1.1)}
+  ctx.fillStyle=SHIRTS[s.shirt];r(-.55,-2.35,1.1,1.25);
+  if(s.acc==='scarf'){ctx.fillStyle='#fff';r(-.6,-2.5,1.2,.3)}
+  ctx.fillStyle=s.hc;
+  if(s.hair==='afro')o(0,-3,.85);
+  if(s.hair==='bun')o(0,-3.7,.3);
+  if(s.hair==='ponytail')o(-.7,-2.8,.28);
+  if(s.hair==='braids'){r(-.62,-3,.2,.9);r(.42,-3,.2,.9)}
+  if(s.hair==='dreads'){r(-.65,-3,.18,.8);r(-.45,-3,.15,.6);r(.3,-3,.15,.6);r(.47,-3,.18,.8)}
+  ctx.fillStyle=s.skin;o(0,-2.9,.55);
+  if(s.hair!=='bald'&&s.hair!=='afro'){ctx.fillStyle=s.hc;half(-2.95,.58)}
+  if(s.acc==='beard'){ctx.fillStyle=s.hc;ctx.beginPath();ctx.arc(0,-2.85*u,.52*u,0,Math.PI);ctx.fill()}
+  ctx.fillStyle='#111';o(-.2,-2.9,.06);o(.2,-2.9,.06);
+  if(s.acc==='glasses'){ctx.strokeStyle='#111';ctx.lineWidth=.06*u;o(-.2,-2.9,.16,1);o(.2,-2.9,.16,1)}
+  if(s.acc==='earrings'){ctx.fillStyle='#f5c518';o(-.55,-2.7,.09);o(.55,-2.7,.09)}
+  if(s.hat==='cap'){ctx.fillStyle='#fff';half(-3,.6);r(0,-3.08,.85,.12)}
+  if(s.hat==='beanie'){ctx.fillStyle='#2dd4bf';half(-3,.6);r(-.6,-3.1,1.2,.15);o(0,-3.65,.12)}
+  if(s.hat==='tophat'){ctx.fillStyle='#111';r(-.36,-4.2,.72,.8);r(-.65,-3.45,1.3,.14)}
+  if(s.hat==='crown'){ctx.fillStyle='#f5c518';ctx.beginPath();[[-.5,-3.4],[-.5,-4],[-.25,-3.7],[0,-4.1],[.25,-3.7],[.5,-4],[.5,-3.4]].forEach(([a,b],i)=>i?ctx.lineTo(a*u,b*u):ctx.moveTo(a*u,b*u));ctx.fill()}
+  ctx.restore();
+}
+
+// ---- game state ----
+let crowd=[],mode='menu',level=1,lives=3,total=0,left=1,limit=1,target=null,flash={c:'#fff',t:0};
+function spawn(s){const u=U(),y0=yMin();return{s,x:Math.random()*W,y:y0+Math.random()*(H-8-y0),vx:(Math.random()<.5?-1:1)*u*(1+Math.random()*1.6),vy:(Math.random()-.5)*u*.4,ph:Math.random()*9}}
+crowd=Array.from({length:45},()=>spawn(mk()));
+
+function startLevel(){
+  const n=Math.min(24+level*5,110),t=mk();
+  t.hat=pick(HATS);t.acc=pick(ACC);
+  const cnt=Math.min(4,2+((level-1)>>1));
+  const keys=['hat','acc','shirt','hair'].sort(()=>Math.random()-.5).slice(0,cnt);
+  crowd=[];
+  for(let i=0;i<n-1;i++){let s=mk();while(keys.every(k=>s[k]===t[k]))s=mk();crowd.push(spawn(s))}
+  target=spawn(t);crowd.push(target);
+  limit=left=Math.max(7,20-level*.9);
+  $('chips').replaceChildren(...keys.map(k=>{const e=document.createElement('span');e.textContent=LABEL[k](t[k]);return e}));
+}
+const fmt=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+
+function screen(html){$('screen').innerHTML=html;$('screen').hidden=false;const p=$('play');if(p)p.onclick=start;refreshBoard()}
+function start(){level=1;lives=3;total=0;mode='play';$('screen').hidden=true;$('poster').hidden=false;startLevel()}
+
+async function refreshBoard(){
+  const r=await ask({type:'startng:leaderboard',limit:10},'startng:leaderboardData');
+  const el=$('board');if(!el)return;
+  el.replaceChildren();
+  if(!r?.ok||!r.entries?.length){const li=document.createElement('li');li.textContent='No scores yet. Be the first.';el.append(li);return}
+  for(const e of r.entries){
+    const li=document.createElement('li');
+    li.textContent=`${e.name}: level ${e.stats.level}, ${fmt(e.stats.time)}`;
+    if(me&&e.player_id===me.id)li.style.fontWeight='800';
+    el.append(li);
+  }
+}
+
+async function end(){
+  mode='over';$('poster').hidden=true;
+  const stats={level:level-1,time:Math.round(total)};
+  screen(`<h1>Game over</h1><p>You cleared <b>${stats.level}</b> level${stats.level===1?'':'s'} in ${fmt(stats.time)}.</p><p id="msg"></p><button id="play">Play again</button><h3>Top seekers</h3><ol id="board"></ol>`);
+  if(!me){$('msg').textContent='Sign in with the button at the bottom left to save your score.';return}
+  const r=await ask({type:'startng:score',stats},'startng:scoreSaved');
+  const m=$('msg');if(!m)return;
+  m.textContent=r?.ok?(r.result.improved?`New personal best. You're #${r.result.rank}.`:`Your best is still #${r.result.rank}.`):(r?.error||'Could not save your score.');
+  refreshBoard();
+}
+
+function hit(c){
+  if(c===target){total+=limit-left;level++;flash={c:'#d8fd71',t:.4};startLevel()}
+  else{lives--;left=Math.max(.3,left-2);flash={c:'#ff6b6b',t:.4};if(lives<=0)end()}
+}
+cv.addEventListener('pointerdown',e=>{
+  if(mode!=='play')return;
+  for(let i=crowd.length;i--;){const c=crowd[i],u=sc(c);
+    if(Math.abs(e.clientX-c.x)<.75*u&&e.clientY<c.y&&e.clientY>c.y-4.3*u){hit(c);return}}
+});
+
+let last=performance.now();
+function loop(now){
+  const dt=Math.min(.05,(now-last)/1000);last=now;
+  if(mode==='play'){
+    left-=dt;
+    if(left<=0){lives--;flash={c:'#ff6b6b',t:.6};if(lives<=0)end();else startLevel()}
+    $('hud').textContent=`Level ${level}   ${'♥'.repeat(Math.max(0,lives))}   ${Math.max(0,left).toFixed(1)}s`;
+  }
+  const y0=yMin();
+  for(const c of crowd){
+    c.x+=c.vx*dt;c.y+=c.vy*dt;c.ph+=dt*6;
+    if(c.x<0||c.x>W){c.vx=-c.vx;c.x=Math.min(W,Math.max(0,c.x))}
+    if(c.y<y0||c.y>H-8){c.vy=-c.vy;c.y=Math.min(H-8,Math.max(y0,c.y))}
+  }
+  crowd.sort((a,b)=>a.y-b.y);
+  ctx.fillStyle='#34362d';ctx.fillRect(0,0,W,H);
+  ctx.fillStyle='#3d4033';ctx.fillRect(0,y0-10,W,H);
+  for(const c of crowd)draw(c.s,c.x,c.y,sc(c),c.ph,c.vx<0);
+  if(mode==='play'){ctx.fillStyle='#d8fd71';ctx.fillRect(0,0,W*Math.max(0,left)/limit,6)}
+  if(flash.t>0){ctx.globalAlpha=flash.t;ctx.fillStyle=flash.c;ctx.fillRect(0,0,W,H);ctx.globalAlpha=1;flash.t-=dt}
+  requestAnimationFrame(loop);
+}
+requestAnimationFrame(loop);
+
+screen(`<h1>Crowd Control</h1><p>An impostor is hiding in the crowd. Match the wanted poster and tap them before time runs out. A wrong tap costs a life and 2 seconds.</p><button id="play">Play</button><h3>Top seekers</h3><ol id="board"></ol>`);
+who();
+</script></body></html>
