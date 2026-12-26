@@ -1,7 +1,5 @@
-# 🚀 Super Duper Journey
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Super%20Duper%20Journey&fontSize=40&fontColor=ffffff&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:11998e,100:38ef7d&height=200&section=header&text=Super%20Duper%20Journey&fontSize=40&fontColor=ffffff&animation=fadeIn" />
 </p>
 
 <p align="center">
@@ -19,7 +17,7 @@
 **Super Duper Journey** is a personal monorepo and learning archive. It collects experiments, coursework, and small projects across many languages and stacks — web, mobile, backend, data, and algorithms — in one place.
 
 It is not a single product. It is a **journey log**: each folder is a self-contained project with its own history, preserved when the repos were merged into this one.
-A practical based documentation of my chaotic journey into tech, hope it helps you too 🥲
+A practical based documentation of my ***𝚜𝚞𝚙𝚎𝚛 𝚍𝚞𝚙𝚎𝚛 𝚌𝚑𝚊𝚘𝚝𝚒𝚌 𝚓𝚘𝚞𝚛𝚗𝚎𝚢*** into tech, hope it helps you too 🥲
 
 ---
 
@@ -60,30 +58,15 @@ super-duper-journey/
 ├── TEXT BOOKS/                  # Reference material
 ├── VSCodeBackup/                # VS Code settings backup
 │
-├── crowd-control/               # Frontend project (merged repo)
-├── Houselytics/                 # Python data project (merged repo)
-├── pythonProject/               # Python practice (merged repo)
-├── Satrbucks-slider/            # UI slider demo (merged repo)
-├── startng-city/                # TypeScript city app (merged repo)
-├── taskapi/                     # Flask task API (merged repo)
-├── zedu-todo/                   # Todo app (merged repo)
-└── ziki-human-approval-cards/   # Approval cards prototype (merged repo)
+├── crowd-control/               # Frontend project 
+├── Houselytics/                 # Python data project 
+├── pythonProject/               # Python practice 
+├── Satrbucks-slider/            # UI slider demo 
+├── startng-city/                # TypeScript city app 
+├── taskapi/                     # Flask task API 
+├── zedu-todo/                   # Todo app 
+└── ziki-human-approval-cards/   # Approval cards prototype
 ```
-
----
-
-## 🧩 Merged Projects
-
-| Project | Stack | Description |
-|---|---|---|
-| `crowd-control` | HTML/CSS/JS | Frontend project |
-| `Houselytics` | Python | Data analysis project (houses.csv) |
-| `pythonProject` | Python | Python practice scripts |
-| `Satrbucks-slider` | HTML/CSS/JS | Starbucks-style slider demo |
-| `startng-city` | TypeScript/Node | "The City That Plays Back" experience layer |
-| `taskapi` | Python/Flask | Task tracker REST API (SQLite) |
-| `zedu-todo` | HTML/JS | Todo app |
-| `ziki-human-approval-cards` | HTML/CSS/JS | Human approval cards prototype |
 
 ---
 
@@ -117,8 +100,6 @@ npm run check
 
 ---
 
-### Made By [Dave](https://github.com/davex-ai)
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:11998e,100:38ef7d&height=120&section=footer&text=𝕸𝖆𝖉𝖊%20𝕭𝖞%20𝕯𝖆𝖛𝖊&fontSize=25&fontColor=ffffff&animation=fadeIn"/>
 </p>
