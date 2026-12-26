@@ -41,6 +41,7 @@ It is not a single product. It is a **journey log**: each folder is a self-conta
 super-duper-journey/
 │
 ├── 3d/                          # 3D / graphics experiments
+├── backend-stg-0/               # Backend project (merged repo)
 ├── First web/                   # Early web pages
 ├── GIT-VERSION-CONTROL/         # Git practice
 ├── HTML X CSS PROJECT/         # HTML & CSS projects
@@ -75,6 +76,7 @@ super-duper-journey/
 
 | Project | Stack | Description |
 |---|---|---|
+| `backend-stg-0` | Node.js | Backend project (merged repo) |
 | `crowd-control` | HTML/CSS/JS | Frontend project |
 | `Houselytics` | Python | Data analysis project (houses.csv) |
 | `pythonProject` | Python | Python practice scripts |
