@@ -19,8 +19,8 @@
 **Super Duper Journey** is a personal monorepo and learning archive. It collects experiments, coursework, and small projects across many languages and stacks — web, mobile, backend, data, and algorithms — in one place.
 
 It is not a single product. It is a **journey log**: each folder is a self-contained project with its own history, preserved when the repos were merged into this one.
-
 A practical based documentation of my chaotic journey into tech, hope it helps you too 🥲
+
 ---
 
 ## ✨ Highlights
