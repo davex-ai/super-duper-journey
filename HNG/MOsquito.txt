@@ -1,0 +1,14 @@
+The Ceiling Insect Defense System (CIDS) is an AI-powered, plug-and-play smart appliance designed to eliminate mosquitoes and pests autonomously using an invisible, eye-safe infrared tracking laser. Engineered to screw directly into a standard ceiling lightbulb socket, it bypasses complex installation, runs on a built-in backup battery during power outages, and uses night-vision cameras to quietly protect African homes from malaria and disease without disturbing sleep.
+Here is my complete roadmap from writing the first line of code to delivering the final product to a customer's doorstep:
+
+* Coding the Brain: I write a lightweight computer vision model using open-source tools to track insects in real-time, hosting my work on GitHub to prove to early investors that the core targeting intelligence works.
+* Designing the Shell: I create a 3D digital model of a dome-shaped turret that fits into a standard E27/B22 lightbulb socket, ensuring it requires zero drilling or professional installation.
+* Securing Non-Dilutive Funding: I use my software demo video to win public health innovation grants and pitch pre-seed angel networks, securing the cash needed for manufacturing without taking on personal debt.
+* Launching Pre-Orders: I set up a sleek landing page featuring my software tracking video to sell the first 500 units upfront, using customer money to fund the initial factory production run.
+* Outsourcing the Hardware: I hand my AI code and 3D schematics over to a contract manufacturer in Shenzhen, China, who flashes my software onto microchips and mass-produces the components.
+* Bypassing Sea Ports: To avoid months of corruption and delays at ocean ports, I ship the raw, disassembled electronic components via air freight, which clears customs in under a week at a fraction of the tariff cost.
+* Assembling Locally: I partner with a local tech assembly workshop in Lagos to snap the plastic shells and circuit boards together, creating local jobs and avoiding high import duties on finished luxury goods.
+* Automating Last-Mile Delivery: I sync my website directly to a local third-party logistics provider, so whenever a customer orders online, a motorbike dispatch rider automatically picks up the boxed turret from the local warehouse and delivers it straight to their door.
+
+If you want to bring this vision to life, I can write the exact email pitch template to send to African health tech grant committees or draft the system requirements architecture for your GitHub repository. Which of these should we tackle next?
+

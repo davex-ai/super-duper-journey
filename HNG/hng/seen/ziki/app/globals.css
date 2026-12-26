@@ -1,0 +1,582 @@
+@import "tailwindcss";
+/* Dark mode (#277): the palette, mirrored. Generated; see the file header. */
+@import "./theme-dark.css";
+/* Ziki brand re-seed: accent families + surfaces, both themes. */
+@import "./theme-brand.css";
+
+:root {
+  /* Light canvas from the redesign handoff. */
+  --background: #f5f7fc;
+  --foreground: #15121f;
+  --card: #ffffff;
+  color-scheme: light;
+
+  --zk-bg: #f5f7fc;
+  --zk-surface: #ffffff;
+  --zk-text: #15121f;
+  --zk-text2: #3e4a63;
+  --zk-muted: #5f6577;
+  --zk-border: #e3e8f2;
+  --zk-divider: #eef1f7;
+  --zk-tint: #eaf2fe;
+  --zk-chip: #f0f2f7;
+  --zk-seg: #eef1f6;
+  --zk-accent: #1f5fd9;
+  --zk-ok-bg: #e3f6ec;
+  --zk-ok-fg: #146c43;
+  --zk-bad-bg: #fde8e4;
+  --zk-bad-fg: #a3261a;
+  --zk-bad-bd: #f4b3a8;
+  --zk-bad-soft: #fff4f2;
+  --zk-warn-bg: #fdf3d7;
+  --zk-warn-fg: #7a4e00;
+  --zk-warn-bd: #f0cd72;
+  --zk-info-bg: #e7f0ff;
+  --zk-info-fg: #1d4fb8;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-zk-bg: var(--zk-bg);
+  --color-zk-surface: var(--zk-surface);
+  --color-zk-text: var(--zk-text);
+  --color-zk-text2: var(--zk-text2);
+  --color-zk-muted: var(--zk-muted);
+  --color-zk-border: var(--zk-border);
+  --color-zk-divider: var(--zk-divider);
+  --color-zk-tint: var(--zk-tint);
+  --color-zk-chip: var(--zk-chip);
+  --color-zk-seg: var(--zk-seg);
+  --color-zk-accent: var(--zk-accent);
+  --color-zk-ok-bg: var(--zk-ok-bg);
+  --color-zk-ok-fg: var(--zk-ok-fg);
+  --color-zk-bad-bg: var(--zk-bad-bg);
+  --color-zk-bad-fg: var(--zk-bad-fg);
+  --color-zk-bad-bd: var(--zk-bad-bd);
+  --color-zk-bad-soft: var(--zk-bad-soft);
+  --color-zk-warn-bg: var(--zk-warn-bg);
+  --color-zk-warn-fg: var(--zk-warn-fg);
+  --color-zk-warn-bd: var(--zk-warn-bd);
+  --color-zk-info-bg: var(--zk-info-bg);
+  --color-zk-info-fg: var(--zk-info-fg);
+  --font-sans: var(--font-manrope);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* Ziki brand utilities. Chrome navy is theme-independent in the reference
+   exports ("Preserved Deep Blue"), so these stay literal. */
+@theme {
+  --color-deep-ocean: #0b1733;
+  --color-sidebar-navy: #0c1938;
+  --color-blue-slate: #263b63;
+  --color-electric-blue: #3978f6;
+  /* Filled buttons and the active sidebar pill. #2E6FEF is Electric Blue
+     darkened so white text clears 4.5:1. */
+  --color-electric-blue-strong: #2e6fef;
+  --color-sky-tint: #8fc9ff;
+  --color-porcelain: #f5f7fc;
+  --color-surface-border: rgba(143, 201, 255, 0.12);
+  --color-surface-hover: rgba(57, 120, 246, 0.08);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* The signed-in app (Dashboard, Issues, ...) uses Inter. Set on <body> so the
+   dialogs and toasts portalled there match; public pages keep Manrope. */
+body:has([data-app-shell]) {
+  --font-sans: var(--font-inter);
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .zk-motion,
+  .zk-motion * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Earn pages: blocks rise in one after another, a short and gentle entrance. --i is the block's place in
+   line. Reduced motion shows everything at once. */
+@keyframes earn-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.earn-rise {
+  animation: earn-rise 0.45s cubic-bezier(0.2, 0, 0, 1) both;
+  animation-delay: calc(var(--i, 0) * 70ms);
+}
+@media (prefers-reduced-motion: reduce) {
+  .earn-rise {
+    animation: none;
+  }
+}
+
+/* Header account menu opening (respects reduced motion via motion-safe:). */
+@keyframes header-pop {
+  from {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* A vote on the issue list's confirmation badge: the count pops, and a +1 or −1
+   floats up and fades (components/confirmation-vote-badge.tsx). Used with
+   motion-safe:, so reduced motion shows the new count without the movement. */
+@keyframes zk-vote-pop {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.45); }
+  70% { transform: scale(0.92); }
+  100% { transform: scale(1); }
+}
+@keyframes zk-vote-float {
+  0% { opacity: 0; transform: translate(-50%, 0) scale(0.8); }
+  20% { opacity: 1; transform: translate(-50%, -6px) scale(1); }
+  100% { opacity: 0; transform: translate(-50%, -22px) scale(1); }
+}
+
+/* Connect agent: on success a little robot dances. It pops in, bounces and
+   sways on the beat, waves its arms, kicks its feet, blinks, its antenna and
+   chest glow, and music notes float up. Reduced motion shows it standing still. */
+@keyframes zk-dance-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes zk-dance-body {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-7deg);
+  }
+  25%,
+  75% {
+    transform: translateY(-9px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(0) rotate(7deg);
+  }
+}
+
+@keyframes zk-dance-shadow {
+  0%,
+  50%,
+  100% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+  25%,
+  75% {
+    transform: scaleX(0.75);
+    opacity: 0.6;
+  }
+}
+
+@keyframes zk-dance-head {
+  from {
+    transform: rotate(-10deg);
+  }
+  to {
+    transform: rotate(10deg);
+  }
+}
+
+@keyframes zk-dance-arm-l {
+  from {
+    transform: rotate(20deg);
+  }
+  to {
+    transform: rotate(155deg);
+  }
+}
+
+@keyframes zk-dance-arm-r {
+  from {
+    transform: rotate(-155deg);
+  }
+  to {
+    transform: rotate(-20deg);
+  }
+}
+
+@keyframes zk-dance-leg-l {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(18deg);
+  }
+}
+
+@keyframes zk-dance-leg-r {
+  from {
+    transform: rotate(-18deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes zk-dance-eye {
+  0%,
+  44%,
+  52%,
+  100% {
+    transform: scaleY(1);
+  }
+  48% {
+    transform: scaleY(0.1);
+  }
+}
+
+@keyframes zk-dance-glow {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
+@keyframes zk-dance-note {
+  0% {
+    opacity: 0;
+    transform: translateY(8px) rotate(-10deg);
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-34px) rotate(12deg);
+  }
+}
+
+.zk-dance-pop {
+  animation: zk-dance-pop 450ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.zk-dance-body,
+.zk-dance-shadow,
+.zk-dance-head,
+.zk-dance-arm-l,
+.zk-dance-arm-r,
+.zk-dance-leg-l,
+.zk-dance-leg-r,
+.zk-dance-eye,
+.zk-dance-note {
+  transform-box: fill-box;
+}
+
+.zk-dance-body {
+  transform-origin: 50% 100%;
+  animation: zk-dance-body 1.6s ease-in-out infinite;
+}
+
+.zk-dance-shadow {
+  transform-origin: 50% 50%;
+  animation: zk-dance-shadow 1.6s ease-in-out infinite;
+}
+
+.zk-dance-head {
+  transform-origin: 50% 100%;
+  animation: zk-dance-head 0.8s ease-in-out infinite alternate;
+}
+
+/* Arms and legs swing from the top: the shoulder and the hip. */
+.zk-dance-arm-l,
+.zk-dance-arm-r,
+.zk-dance-leg-l,
+.zk-dance-leg-r {
+  transform-origin: 50% 0%;
+}
+
+.zk-dance-arm-l {
+  animation: zk-dance-arm-l 0.8s ease-in-out infinite alternate;
+}
+
+.zk-dance-arm-r {
+  animation: zk-dance-arm-r 0.8s ease-in-out infinite alternate;
+}
+
+.zk-dance-leg-l {
+  animation: zk-dance-leg-l 0.4s ease-in-out infinite alternate;
+}
+
+.zk-dance-leg-r {
+  animation: zk-dance-leg-r 0.4s ease-in-out infinite alternate;
+}
+
+.zk-dance-eye {
+  transform-origin: 50% 50%;
+  animation: zk-dance-eye 2.4s infinite;
+}
+
+.zk-dance-glow {
+  animation: zk-dance-glow 0.8s ease-in-out infinite;
+}
+
+.zk-dance-note {
+  transform-origin: 50% 50%;
+  animation: zk-dance-note 2.4s ease-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .zk-dance-pop,
+  .zk-dance-body,
+  .zk-dance-shadow,
+  .zk-dance-head,
+  .zk-dance-arm-l,
+  .zk-dance-arm-r,
+  .zk-dance-leg-l,
+  .zk-dance-leg-r,
+  .zk-dance-eye,
+  .zk-dance-glow,
+  .zk-dance-note {
+    animation: none;
+  }
+}
+
+/* Agent decisions strip: the track holds the cards twice, so sliding it by
+   half loops seamlessly, right to left. Hover or focus pauses it; with
+   reduced motion the strip is a plain horizontal scroller instead. */
+@keyframes zk-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.zk-marquee-track {
+  animation: zk-marquee var(--zk-marquee-duration, 30s) linear infinite;
+}
+
+.zk-marquee:hover .zk-marquee-track,
+.zk-marquee:focus-within .zk-marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .zk-marquee {
+    overflow-x: auto;
+  }
+  .zk-marquee-track {
+    animation: none;
+  }
+  .zk-marquee-copy {
+    display: none;
+  }
+}
+
+/*
+ * Print (#300). Paper has no use for controls, so rather than tagging every
+ * component, interactive chrome is hidden structurally: the app header, the
+ * skip link, buttons, inputs, forms and pagination. What is left is the
+ * content — the title, badges, description, comments and the list rows.
+ */
+@media print {
+  @page {
+    margin: 1.5cm;
+  }
+
+  html,
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+
+  header,
+  a[href="#main-content"],
+  button,
+  input,
+  select,
+  textarea,
+  form,
+  nav[aria-label="Pagination"],
+  [aria-live] {
+    display: none !important;
+  }
+
+  main {
+    max-width: none !important;
+    padding: 0 !important;
+  }
+
+  /* Code wraps instead of running off the page. */
+  .rich-text pre,
+  .rich-text pre code {
+    white-space: pre-wrap !important;
+    word-break: break-word;
+    overflow: visible !important;
+    max-height: none !important;
+    background: #f1f5f9 !important;
+    color: #0f172a !important;
+  }
+
+  /* External links print their address; internal ones are app navigation
+     and would only add noise. */
+  .rich-text a[href^="http"]:not([data-bare-url])::after,
+  a[href^="https://github.com"]:not([data-bare-url])::after {
+    content: " (" attr(href) ")";
+    font-size: 0.85em;
+    font-weight: normal;
+    color: #475569;
+    word-break: break-all;
+  }
+
+  /* Nothing is split across a page boundary that should not be. */
+  li,
+  article,
+  section,
+  pre {
+    break-inside: avoid;
+  }
+
+  h1,
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+
+  /* Shadows and tinted panels waste ink and print as grey smears. */
+  * {
+    box-shadow: none !important;
+  }
+}
+
+/* The site/code icon after the panel flies into it (components/project-links.tsx). */
+@keyframes zk-links-arrive {
+  0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.45); }
+  40% { transform: scale(1.18); }
+  100% { transform: scale(1); box-shadow: 0 0 0 10px rgba(37, 99, 235, 0); }
+}
+
+/* The typing cursor while Claude writes up an idea (components/claude-working.tsx). */
+@keyframes zk-caret {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* The agents dock (#agents-dock): a working agent bobs, a waiting one waves, an idle one breathes. */
+@keyframes zk-agent-work {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  25% { transform: translateY(-3px) rotate(-4deg); }
+  50% { transform: translateY(0) rotate(0deg); }
+  75% { transform: translateY(-3px) rotate(4deg); }
+}
+@keyframes zk-agent-wave {
+  0%, 60%, 100% { transform: rotate(0deg); }
+  10%, 30% { transform: rotate(-10deg); }
+  20%, 40% { transform: rotate(10deg); }
+}
+/* The agents dock's faces (components/agent-face.tsx): a blink, a glance at work, a pulsing ring when it needs you or is stuck. */
+@keyframes zk-face-blink {
+  0%, 92%, 100% { transform: scaleY(1); }
+  95% { transform: scaleY(0.12); }
+}
+@keyframes zk-face-glance {
+  0%, 30%, 100% { transform: translateX(0); }
+  40%, 60% { transform: translateX(1.5px); }
+  70%, 90% { transform: translateX(-1.2px); }
+}
+@keyframes zk-face-ring {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.25; }
+}
+/* The agents dock's panel grows up out of its Agents button (components/agents-dock.tsx). */
+@keyframes zk-dock-rise {
+  from { opacity: 0; transform: translateY(8px) scale(0.96); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes zk-agent-breathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+}
+
+/* Earn (#earn-drafts): the money bar fills in, and a paid task pops. Reduced motion shows the end state at once. */
+@keyframes earn-grow {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes earn-coin {
+  0% { opacity: 0; transform: translateY(-28px) rotateY(0deg) scale(0.6); }
+  55% { opacity: 1; transform: translateY(4px) rotateY(540deg) scale(1.08); }
+  75% { transform: translateY(-3px) rotateY(720deg) scale(1); }
+  100% { opacity: 1; transform: translateY(0) rotateY(720deg) scale(1); }
+}
+@keyframes earn-spark {
+  0% { opacity: 1; transform: translate(0, 0) scale(1); }
+  100% { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(0.4); }
+}
+@keyframes earn-hop {
+  0%, 100% { transform: translateY(0); }
+  35% { transform: translateY(-9px); }
+  60% { transform: translateY(0); }
+  80% { transform: translateY(-3px); }
+}
+.earn-grow { transform-origin: left center; animation: earn-grow 0.9s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.earn-coin { animation: earn-coin 0.9s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.earn-spark { animation: earn-spark 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.45s both; }
+.earn-hop { animation: earn-hop 0.8s ease-out 0.5s both; }
+/* The celebration window (#earn-celebrate): it pops in, and confetti bursts out of the coin and falls away. */
+@keyframes earn-pop {
+  from { opacity: 0; transform: scale(0.92) translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+/* The earner's agent looks around now and then: a small tilt one way, then the other, then a long rest. */
+@keyframes earn-look {
+  0%, 62%, 100% { transform: rotate(0deg) translateX(0); }
+  70% { transform: rotate(-8deg) translateX(-1px); }
+  80% { transform: rotate(-8deg) translateX(-1px); }
+  88% { transform: rotate(7deg) translateX(1px); }
+  94% { transform: rotate(7deg) translateX(1px); }
+}
+.earn-look { animation: earn-look 5s ease-in-out 1s infinite; transform-origin: 50% 80%; }
+@media (prefers-reduced-motion: reduce) { .earn-look { animation: none; } }
+
+/* Party poppers: each piece shoots up and out fast, then drifts down and fades. */
+@keyframes earn-confetti {
+  0% { opacity: 1; transform: translate(0, 0) rotate(0deg); animation-timing-function: cubic-bezier(0.12, 0.8, 0.3, 1); }
+  45% { opacity: 1; transform: translate(var(--dx), var(--dy)) rotate(calc(var(--spin) * 0.5)); animation-timing-function: cubic-bezier(0.4, 0, 0.8, 0.6); }
+  100% { opacity: 0; transform: translate(calc(var(--dx) * 1.25), calc(var(--dy) + var(--fall))) rotate(var(--spin)); }
+}
+/* The amount pops when the poppers go off. */
+@keyframes earn-cheer {
+  0% { opacity: 0; transform: scale(0.6); }
+  55% { opacity: 1; transform: scale(1.12); }
+  100% { opacity: 1; transform: scale(1); }
+}
+.earn-pop { animation: earn-pop 0.35s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.earn-confetti { animation: earn-confetti 1.8s linear both; }
+.earn-cheer { animation: earn-cheer 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.12s both; }
+@media (prefers-reduced-motion: reduce) {
+  .earn-grow, .earn-coin, .earn-spark, .earn-hop, .earn-pop, .earn-confetti, .earn-cheer { animation: none; }
+  .earn-spark, .earn-confetti { opacity: 0; }
+}

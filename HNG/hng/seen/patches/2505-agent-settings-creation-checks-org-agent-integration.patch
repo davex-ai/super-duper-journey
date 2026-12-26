@@ -1,0 +1,49 @@
+From 85c630bce806cfb696d52f98f162ec43c470d185 Mon Sep 17 00:00:00 2001
+From: davex-ai <omotoyedave4@gmail.com>
+Date: Thu, 5 Nov 2026 01:45:17 +0100
+Subject: [PATCH] fix(2505): require an active organisation-integration before
+ creating agent settings
+
+AddAgentSettings inserted arbitrary org/agent IDs without checking the
+agent is an active integration of that organisation, so orphaned or
+cross-tenant settings rows could be created.
+
+Add existence checks for the organisation and agent, then require a matching
+active organisation-integrations row; return an error otherwise.
+---
+ services/agents/agentSettings.go | 19 +++++++++++++++++++
+ 1 file changed, 19 insertions(+)
+
+diff --git a/services/agents/agentSettings.go b/services/agents/agentSettings.go
+index 6c17b7b4..95936774 100644
+--- a/services/agents/agentSettings.go
++++ b/services/agents/agentSettings.go
+@@ -14,6 +14,25 @@ import (
+ func AddAgentSettings(db *gorm.DB, ids map[string]string, req models.AddIntegrationSettingsRequest) error {
+ 	orgID := ids["org_id"]
+ 
++	// 1. The requested organisation must exist.
++	exists := postgresql.CheckExists(db, &models.Organisation{}, "id = ?", orgID)
++	if !exists {
++		return fmt.Errorf("organisation does not exist")
++	}
++
++	// 2. The requested agent must exist.
++	exists = postgresql.CheckExists(db, &models.Integrations{}, "id = ?", ids["agent_id"])
++	if !exists {
++		return fmt.Errorf("agent does not exist")
++	}
++
++	// 3. The agent must be an active integration of the requested organisation;
++	// otherwise creation would produce an orphaned or cross-tenant settings row.
++	exists = postgresql.CheckExists(db, &models.OrganisationIntegrations{}, "org_id = ? AND integration_id = ? AND is_active = true", orgID, ids["agent_id"])
++	if !exists {
++		return fmt.Errorf("agent is not an active integration of this organisation")
++	}
++
+ 	is := models.IntegrationSettings{
+ 		ID:             utility.GenerateUUID(),
+ 		OrgID:          &orgID,
+-- 
+2.49.0.windows.1
+

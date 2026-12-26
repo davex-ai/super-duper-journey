@@ -1,0 +1,93 @@
+From d9130f2aa07f8becf230612d8edabe703c627f1e Mon Sep 17 00:00:00 2001
+From: davex-ai <omotoyedave4@gmail.com>
+Date: Wed, 4 Nov 2026 18:29:32 +0100
+Subject: [PATCH] fix(2496): enforce organisation membership on workflow routes
+
+The organisation workflow list, read, create and update handlers took :org_id
+from the URL and passed it straight to services that scope by that id, so any
+authenticated user could read or mutate another organisation's workflows just
+by knowing its id. Add a requireOrgMembership guard that reuses the model's
+membership check and fails closed with 403 before the handler proceeds.
+
+Delete is left unchanged: it is tracked separately in #1233.
+---
+ pkg/controller/workflow/base.go | 35 +++++++++++++++++++++++++++++++++
+ 1 file changed, 35 insertions(+)
+
+diff --git a/pkg/controller/workflow/base.go b/pkg/controller/workflow/base.go
+index 4638f0e2..21623bb1 100644
+--- a/pkg/controller/workflow/base.go
++++ b/pkg/controller/workflow/base.go
+@@ -24,6 +24,25 @@ type Controller struct {
+ 	ExtReq    request.ExternalRequest
+ }
+ 
++// requireOrgMembership authorises the caller against the organisation named in
++// the path. The workflow services scope their queries by the org_id they are
++// handed and never check it, so without this guard any authenticated user could
++// read or mutate another organisation's workflows just by knowing its id. It
++// writes the 403 itself and reports whether the handler should continue.
++func (base *Controller) requireOrgMembership(c *gin.Context, userId, orgId string) bool {
++	var org models.Organisation
++
++	isMember, err := org.CheckUserIsMemberOfOrg(userId, orgId, base.Db.Postgresql)
++	if err != nil || !isMember {
++		base.Logger.Info("user is not a member of organisation " + orgId)
++		rd := utility.BuildErrorResponse(http.StatusForbidden, "error", "user is not a member of this organisation", err, nil)
++		c.JSON(http.StatusForbidden, rd)
++		return false
++	}
++
++	return true
++}
++
+ func (base *Controller) CreateWorkflow(c *gin.Context) {
+ 	var req models.WorkFlowRequest
+ 
+@@ -46,6 +65,10 @@ func (base *Controller) CreateWorkflow(c *gin.Context) {
+ 		return
+ 	}
+ 
++	if !base.requireOrgMembership(c, req.UserId, req.OrgId) {
++		return
++	}
++
+ 	if err := c.ShouldBindJSON(&req); err != nil {
+ 		base.Logger.Info("error parsing request body")
+ 		rd := utility.BuildErrorResponse(http.StatusBadRequest, "error", "Failed to parse request body", err, nil)
+@@ -93,6 +116,10 @@ func (base *Controller) GetAllWorkflowsByOrg(c *gin.Context) {
+ 		return
+ 	}
+ 
++	if !base.requireOrgMembership(c, req.UserId, req.OrgId) {
++		return
++	}
++
+ 	resp, code, err := workflow.ListWorkflowsService(req, base.Db.Postgresql)
+ 	if err != nil {
+ 		rd := utility.BuildErrorResponse(code, "error", err.Error(), err, nil)
+@@ -133,6 +160,10 @@ func (base *Controller) GetWorkflowByID(c *gin.Context) {
+ 	userClaims := claims.(jwt.MapClaims)
+ 	req.UserId = userClaims["user_id"].(string)
+ 
++	if !base.requireOrgMembership(c, req.UserId, req.OrgId) {
++		return
++	}
++
+ 	resp, code, err := workflow.GetWorkflowByIDService(req, base.Db.Postgresql)
+ 	if err != nil {
+ 		rd := utility.BuildErrorResponse(code, "error", err.Error(), err, nil)
+@@ -208,6 +239,10 @@ func (base *Controller) UpdateWorkflow(c *gin.Context) {
+ 		return
+ 	}
+ 
++	if !base.requireOrgMembership(c, req.UserId, req.OrgId) {
++		return
++	}
++
+ 	if err := c.ShouldBindJSON(&req); err != nil {
+ 		rd := utility.BuildErrorResponse(http.StatusBadRequest, "error", "Failed to parse request body", err, nil)
+ 		c.JSON(http.StatusBadRequest, rd)
+-- 
+2.49.0.windows.1
+

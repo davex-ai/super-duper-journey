@@ -1,0 +1,31 @@
+Unable to find image 'golang:1.24' locally
+1.24: Pulling from library/golang
+ef235bf1a09a: Pulling fs layer
+954d6059ca7b: Pulling fs layer
+b5e2021c4c8b: Pulling fs layer
+b2b04fcbed4b: Pulling fs layer
+f7bdfd728ac2: Pulling fs layer
+50a27cd32f89: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+b2b04fcbed4b: Waiting
+f7bdfd728ac2: Waiting
+50a27cd32f89: Waiting
+4f4fb700ef54: Waiting
+954d6059ca7b: Verifying Checksum
+954d6059ca7b: Download complete
+ef235bf1a09a: Verifying Checksum
+ef235bf1a09a: Download complete
+b5e2021c4c8b: Verifying Checksum
+b5e2021c4c8b: Download complete
+50a27cd32f89: Verifying Checksum
+50a27cd32f89: Download complete
+4f4fb700ef54: Verifying Checksum
+4f4fb700ef54: Download complete
+ef235bf1a09a: Pull complete
+954d6059ca7b: Pull complete
+b2b04fcbed4b: Verifying Checksum
+b2b04fcbed4b: Download complete
+f7bdfd728ac2: Verifying Checksum
+f7bdfd728ac2: Download complete
+b5e2021c4c8b: Pull complete
+b2b04fcbed4b: Pull complete

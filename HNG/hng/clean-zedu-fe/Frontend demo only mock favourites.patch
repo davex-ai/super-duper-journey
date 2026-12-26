@@ -1,0 +1,98 @@
+diff --git a/src/app/(client)/[org]/_components/channel-details-dialog/channel-details-content.tsx b/src/app/(client)/[org]/_components/channel-details-dialog/channel-details-content.tsx
+index 57a0288..f274275 100644
+--- a/src/app/(client)/[org]/_components/channel-details-dialog/channel-details-content.tsx
++++ b/src/app/(client)/[org]/_components/channel-details-dialog/channel-details-content.tsx
+@@ -78,9 +78,13 @@ export const ChannelDetailsContent = ({ setIsOpen }: any) => {
+       payload: { channels_id: channelId, is_favourite: nextValue },
+     });
+ 
+-    const res = await PutRequest(`/channels/${channelId}/favourite`, {
+-      is_favourite: nextValue,
+-    });
++    // DEMO ONLY: no backend call. Never commit this.
++    const res =
++      process.env.NEXT_PUBLIC_MOCK_FAVOURITES === "true"
++        ? { status: 200 }
++        : await PutRequest(`/channels/${channelId}/favourite`, {
++            is_favourite: nextValue,
++          });
+ 
+     if (res?.status !== 200) {
+       dispatch({
+diff --git a/src/components/layout/sidebar/Nav.tsx b/src/components/layout/sidebar/Nav.tsx
+index 74691ec..6890070 100644
+--- a/src/components/layout/sidebar/Nav.tsx
++++ b/src/components/layout/sidebar/Nav.tsx
+@@ -231,6 +231,11 @@ export default function ChannelNav({
+                   onValueChange={handleAccordionChanges}
+                   onClick={(e) => e.stopPropagation()}
+                 >
++                  {process.env.NEXT_PUBLIC_MOCK_FAVOURITES === "true" && (
++                    <div className="mx-4 mb-2 rounded bg-amber-100 px-2 py-1 text-xs font-medium text-amber-900">
++                      DEMO: favourites are mocked and saved in this browser only
++                    </div>
++                  )}
+                   {favouriteChannels.length > 0 &&
+                     renderChannelGroup(
+                       "favourites",
+diff --git a/src/store/Reducers.ts b/src/store/Reducers.ts
+index e16530e..e99de5e 100644
+--- a/src/store/Reducers.ts
++++ b/src/store/Reducers.ts
+@@ -1,5 +1,25 @@
+ import { ACTIONS } from "./Actions";
+ 
++// DEMO ONLY: fakes the favourites backend. Never commit this.
++const DEMO_FAVOURITES = process.env.NEXT_PUBLIC_MOCK_FAVOURITES === "true";
++const DEMO_STORAGE_KEY = "demoFavouriteChannelIds";
++
++const readDemoFavourites = (): string[] => {
++  if (typeof window === "undefined") return [];
++  try {
++    return JSON.parse(localStorage.getItem(DEMO_STORAGE_KEY) || "[]");
++  } catch {
++    return [];
++  }
++};
++
++const writeDemoFavourite = (channelId: string, isFavourite: boolean) => {
++  if (typeof window === "undefined") return;
++  const ids = readDemoFavourites().filter((id) => id !== channelId);
++  if (isFavourite) ids.push(channelId);
++  localStorage.setItem(DEMO_STORAGE_KEY, JSON.stringify(ids));
++};
++
+ type TypingPayload = { userId?: string; username?: string; typing?: boolean };
+ 
+ /** Adds, refreshes or removes one typer; returns the same list if nothing applies. */
+@@ -233,12 +253,29 @@ const reducers = (state: any, action: any) => {
+         ...state,
+         notify: payload,
+       };
+-    case ACTIONS.CHANNELS:
++    case ACTIONS.CHANNELS: {
++      if (DEMO_FAVOURITES && Array.isArray(payload)) {
++        const ids = readDemoFavourites();
++        return {
++          ...state,
++          channels: payload.map((channel: any) => ({
++            ...channel,
++            is_favourite: ids.includes(String(channel?.channels_id)),
++          })),
++        };
++      }
+       return {
+         ...state,
+         channels: payload,
+       };
++    }
+     case ACTIONS.UPDATE_CHANNEL_FAVOURITE:
++      if (DEMO_FAVOURITES) {
++        writeDemoFavourite(
++          String(payload?.channels_id),
++          Boolean(payload?.is_favourite)
++        );
++      }
+       return {
+         ...state,
+         channels: (state.channels || []).map((channel: any) =>

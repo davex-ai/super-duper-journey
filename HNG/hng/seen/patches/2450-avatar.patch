@@ -1,0 +1,102 @@
+From f2e0f01d0fd1c291f5fdfb5a47691047edcbcf75 Mon Sep 17 00:00:00 2001
+From: davex-ai <omotoyedave4@gmail.com>
+Date: Thu, 5 Nov 2026 01:45:44 +0100
+Subject: [PATCH] fix(2451): display inline code markers literally instead of
+ applying bold/strike
+
+RichTextController styled bold/strikethrough before code, so inline code
+containing ** or ~~ was rendered as bold/strike and the backticks were
+dropped from the TextSpan. Make code take precedence so markers inside
+backticks are shown literally in monospace while the plain text is preserved.
+---
+ .../composer/rich_text_controller.dart        | 34 ++++++++++---------
+ 1 file changed, 18 insertions(+), 16 deletions(-)
+
+diff --git a/lib/features/dms/presentation/components/composer/rich_text_controller.dart b/lib/features/dms/presentation/components/composer/rich_text_controller.dart
+index c223f3d..3f5e0ff 100644
+--- a/lib/features/dms/presentation/components/composer/rich_text_controller.dart
++++ b/lib/features/dms/presentation/components/composer/rich_text_controller.dart
+@@ -18,7 +18,7 @@ class RichTextController extends TextEditingController {
+     final textStr = text;
+     if (textStr.isEmpty) return TextSpan(style: defaultStyle, text: '');
+ 
+-    final allPatterns = [_boldRegex, _italicRegex, _strikeRegex, _codeRegex];
++    final allPatterns = [_boldRegex, _strikeRegex, _codeRegex, _italicRegex];
+ 
+     final combined = RegExp(
+       allPatterns.map((r) => r.pattern).join('|'),
+@@ -40,14 +40,15 @@ class RichTextController extends TextEditingController {
+ 
+       final raw = match.group(0)!;
+ 
+-      if (_boldRegex.hasMatch(raw)) {
+-        final inner =
+-            match.group(1) ?? _boldRegex.firstMatch(raw)?.group(1) ?? raw;
++      // Inline code takes precedence so that markers such as ** or ~~ inside
++      // backticks are rendered as literal text instead of being styled.
++      if (_codeRegex.hasMatch(raw)) {
++        final inner = _codeRegex.firstMatch(raw)?.group(1) ?? raw;
+         spans.add(
+           TextSpan(
+             children: [
+               TextSpan(
+-                text: '**',
++                text: '`',
+                 style: defaultStyle.copyWith(
+                   color: Colors.transparent,
+                   fontSize: 0.01,
+@@ -55,10 +56,14 @@ class RichTextController extends TextEditingController {
+               ),
+               TextSpan(
+                 text: inner,
+-                style: defaultStyle.copyWith(fontWeight: FontWeight.bold),
++                style: defaultStyle.copyWith(
++                  fontFamily: 'monospace',
++                  backgroundColor: const Color(0x1A6458F5),
++                  color: const Color(0xFF6458F5),
++                ),
+               ),
+               TextSpan(
+-                text: '**',
++                text: '`',
+                 style: defaultStyle.copyWith(
+                   color: Colors.transparent,
+                   fontSize: 0.01,
+@@ -95,13 +100,14 @@ class RichTextController extends TextEditingController {
+             ],
+           ),
+         );
+-      } else if (_codeRegex.hasMatch(raw)) {
+-        final inner = _codeRegex.firstMatch(raw)?.group(1) ?? raw;
++      } else if (_boldRegex.hasMatch(raw)) {
++        final inner =
++            match.group(1) ?? _boldRegex.firstMatch(raw)?.group(1) ?? raw;
+         spans.add(
+           TextSpan(
+             children: [
+               TextSpan(
+-                text: '`',
++                text: '**',
+                 style: defaultStyle.copyWith(
+                   color: Colors.transparent,
+                   fontSize: 0.01,
+@@ -109,14 +115,10 @@ class RichTextController extends TextEditingController {
+               ),
+               TextSpan(
+                 text: inner,
+-                style: defaultStyle.copyWith(
+-                  fontFamily: 'monospace',
+-                  backgroundColor: const Color(0x1A6458F5),
+-                  color: const Color(0xFF6458F5),
+-                ),
++                style: defaultStyle.copyWith(fontWeight: FontWeight.bold),
+               ),
+               TextSpan(
+-                text: '`',
++                text: '**',
+                 style: defaultStyle.copyWith(
+                   color: Colors.transparent,
+                   fontSize: 0.01,
+-- 
+2.49.0.windows.1
+

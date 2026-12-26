@@ -1,0 +1,20 @@
+{
+  "name": "startng-city",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Start.ng City - The City That Plays Back (experience layer over start.ng)",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "typecheck": "tsc --noEmit",
+    "fetch-data": "node scripts/fetch-data.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "check": "npm run typecheck && npm run build && npm run test"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^25.16.0",
+    "typescript": "^5.6.3"
+  }
+}

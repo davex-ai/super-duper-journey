@@ -1,0 +1,52 @@
+From f14ab6a238fb38e23d969877952fc029ee7870f2 Mon Sep 17 00:00:00 2001
+From: davex-ai <omotoyedave4@gmail.com>
+Date: Thu, 5 Nov 2026 01:44:50 +0100
+Subject: [PATCH] fix(2499): require organisation membership before listing
+ channels
+
+GET /organisations/:org_id/channels returned public channel metadata for
+any authenticated caller, including non-members of the organisation.
+
+Verify the organisation exists (404) and the caller is a member (403)
+before querying channels, so a non-member cannot enumerate another
+organisation's channel metadata.
+---
+ pkg/controller/organisation/organisation.go | 22 +++++++++++++++++++++
+ 1 file changed, 22 insertions(+)
+
+diff --git a/pkg/controller/organisation/organisation.go b/pkg/controller/organisation/organisation.go
+index 440594f5..48bd74a4 100644
+--- a/pkg/controller/organisation/organisation.go
++++ b/pkg/controller/organisation/organisation.go
+@@ -143,6 +143,28 @@ func (base *Controller) GetAllChannelssInOrganisation(c *gin.Context) {
+ 	userClaims := claims.(jwt.MapClaims)
+ 	userId := userClaims["user_id"].(string)
+ 
++	// Membership gate: non-members cannot enumerate another organisation's
++	// public channels. Unknown org gets 404; non-member gets 403.
++	orgExists, err := models.CheckOrgExists(orgID, base.Db.Postgresql)
++	if err != nil {
++		base.Logger.Error("failed to check organisation existence", err)
++		rd := utility.BuildErrorResponse(http.StatusInternalServerError, "error", "failed to fetch channels", err.Error(), nil)
++		c.JSON(http.StatusInternalServerError, rd)
++		return
++	}
++	if orgExists.ID == "" {
++		rd := utility.BuildErrorResponse(http.StatusNotFound, "error", "organisation not found", "organisation not found", nil)
++		c.JSON(http.StatusNotFound, rd)
++		return
++	}
++
++	isMember, err := models.CheckUserIsMemberOfOrg(userId, orgID, base.Db.Postgresql)
++	if err != nil || !isMember {
++		rd := utility.BuildErrorResponse(http.StatusForbidden, "error", "not a member of this organisation", "forbidden", nil)
++		c.JSON(http.StatusForbidden, rd)
++		return
++	}
++
+ 	ids := models.IDS{
+ 		UserID:         userId,
+ 		OrganisationID: orgID,
+-- 
+2.49.0.windows.1
+

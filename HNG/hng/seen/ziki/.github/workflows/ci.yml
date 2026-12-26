@@ -1,0 +1,260 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main, prod, staging, dev]
+  push:
+    branches: [main, prod, staging]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  ci:
+    name: Lint, Type Check, Test & Build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      DATABASE_URL: "postgresql://dummy:dummy@localhost:5432/dummy"
+      AUTH_SECRET: "ci-build-secret-dummy-must-be-long-enough-32-chars"
+      NEXTAUTH_URL: "http://localhost:3000"
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      # Every pull request raises the app version (package.json, shown in the app's footer).
+      - name: Version raised
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          git fetch --no-tags --depth=1 origin "$BASE_REF"
+          BASE_VERSION=$(git show FETCH_HEAD:package.json | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{console.log(JSON.parse(s).version??"")}catch{console.log("")}})')
+          node scripts/check-version-bump.mjs "$BASE_VERSION"
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.14.0
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Type check
+        run: pnpm exec tsc --noEmit
+
+      - name: Test
+        run: pnpm test
+
+      # packages/mcp-server is standalone (#612): its own dependencies and lockfile.
+      - name: MCP server (install, type check, test, build)
+        working-directory: packages/mcp-server
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm typecheck
+          pnpm test
+          pnpm build
+
+      # Next.js keeps its build cache in .next/cache; restoring it reuses work from earlier builds.
+      - name: Restore Next.js build cache
+        uses: actions/cache@v4
+        with:
+          path: .next/cache
+          key: next-ci-${{ runner.os }}-${{ hashFiles('pnpm-lock.yaml') }}-${{ github.sha }}
+          restore-keys: |
+            next-ci-${{ runner.os }}-${{ hashFiles('pnpm-lock.yaml') }}-
+            next-ci-${{ runner.os }}-
+      - name: Build
+        env:
+          DATABASE_URL: "postgresql://dummy:dummy@localhost:5432/dummy"
+          AUTH_SECRET: "ci-build-secret-dummy-must-be-long-enough-32-chars"
+          NEXTAUTH_URL: "http://localhost:3000"
+        run: pnpm build
+
+  # The CLI scenarios (cli/tests) drive the real agent API through `pnpm ziki`.
+  # This is where they are required: locally they run only for changes to the
+  # API they exercise (AGENTS.md, "CLI tests"). A disposable database, one dev
+  # server started and stopped by scripts/cli-tests.mjs (bounded readiness
+  # wait), and its logs kept when something fails. No build: the scenarios run
+  # against `next dev`, as they do locally, so this job adds no second build.
+  cli:
+    name: CLI scenarios
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: bug_tracker_cli
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      DATABASE_URL: "postgresql://postgres:postgres@localhost:5432/bug_tracker_cli"
+      AUTH_SECRET: "ci-cli-secret-dummy-must-be-long-enough-32-chars"
+      AUTH_URL: "http://localhost:3001/api/auth"
+      NEXTAUTH_URL: "http://localhost:3001"
+      AUTH_TRUST_HOST: "true"
+      AGENT_PLATFORM: "true"
+      NEXT_PUBLIC_AGENT_PLATFORM: "true"
+      # A dummy 32-byte key, so the webhook scenario runs instead of skipping.
+      WEBHOOK_SECRET_KEY: "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+      NEXT_TELEMETRY_DISABLED: "1"
+      CLI_TEST_LOG_DIR: cli-test-logs
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.14.0
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      # The CLI reads .env (cli/env.ts); the job's variables above win over it.
+      - name: Point the CLI at this job's database
+        run: cp .env.example .env
+
+      - name: Apply migrations to the disposable database
+        timeout-minutes: 5
+        run: pnpm exec prisma migrate deploy
+
+      - name: Run the CLI scenarios (starts and stops the server)
+        timeout-minutes: 15
+        run: node scripts/cli-tests.mjs --ready-timeout 90 --timeout-minutes 12
+
+      - name: Upload server and scenario logs
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cli-test-logs
+          path: cli-test-logs/
+          retention-days: 7
+
+  # #299: the critical paths in a real browser, at desktop and 375px, against
+  # a production build and a freshly migrated, seeded database.
+  e2e:
+    name: End-to-end (Playwright)
+    # Pinned: ubuntu-latest is moving to 26.04, where `playwright install
+    # chromium` fails ("does not support chromium on ubuntu26.04-x64").
+    # Go back to ubuntu-latest once Playwright supports it.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: bug_tracker_e2e
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      # The seed only wipes a database named for tests (e2e/seed.ts).
+      DATABASE_URL: "postgresql://postgres:postgres@localhost:5432/bug_tracker_e2e"
+      AUTH_SECRET: "ci-e2e-secret-dummy-must-be-long-enough-32-chars"
+      AUTH_URL: "http://localhost:3000/api/auth"
+      NEXTAUTH_URL: "http://localhost:3000"
+      SITE_URL_ALLOW_LOOPBACK: "true"
+      AUTH_TRUST_HOST: "true"
+      AUTH_PASSWORD_LOGIN: "true"
+      # The agent platform is on by default in production; run e2e against the
+      # real UI (#588) and give webhook signing a valid dummy 32-byte key.
+      AGENT_PLATFORM: "true"
+      NEXT_PUBLIC_AGENT_PLATFORM: "true"
+      WEBHOOK_SECRET_KEY: "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.14.0
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      # The browser download is cached by Playwright version; --with-deps still installs the system libraries.
+      - name: Cache Playwright browsers
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('pnpm-lock.yaml') }}
+
+      - name: Install Chromium for Playwright
+        run: pnpm exec playwright install --with-deps chromium
+
+      - name: Migrate and seed a clean database
+        run: |
+          pnpm exec prisma migrate deploy
+          pnpm e2e:seed
+
+      # Next.js keeps its build cache in .next/cache; restoring it reuses work from earlier builds.
+      - name: Restore Next.js build cache
+        uses: actions/cache@v4
+        with:
+          path: .next/cache
+          key: next-e2e-${{ runner.os }}-${{ hashFiles('pnpm-lock.yaml') }}-${{ github.sha }}
+          restore-keys: |
+            next-e2e-${{ runner.os }}-${{ hashFiles('pnpm-lock.yaml') }}-
+            next-e2e-${{ runner.os }}-
+      - name: Build
+        # The ci job type-checks this commit; skip next build's duplicate check (next.config.ts).
+        env:
+          SKIP_BUILD_TYPECHECK: "1"
+        run: pnpm build
+
+      - name: Run end-to-end tests
+        run: pnpm e2e
+
+      - name: Upload screenshots and traces
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-results
+          path: |
+            test-results/
+            playwright-report/
+          retention-days: 7

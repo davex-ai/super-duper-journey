@@ -1,0 +1,35 @@
+From 87c306c7c6a3eea3dfac806e4bb51fe87fe5a223 Mon Sep 17 00:00:00 2001
+From: davex-ai <omotoyedave4@gmail.com>
+Date: Wed, 4 Nov 2026 18:28:43 +0100
+Subject: [PATCH] fix(2497): use the requested organisation id in
+ GetOrganisation
+
+GetOrganisation validated the :org_id path parameter and then overwrote it
+with the caller's org_id claim, so GET /organisations/{id} always returned the
+caller's own organisation and the service's membership check always ran
+against that same organisation. Use the path id so the requested resource is
+the one returned and authorised.
+---
+ pkg/controller/organisation/organisation.go | 5 ++++-
+ 1 file changed, 4 insertions(+), 1 deletion(-)
+
+diff --git a/pkg/controller/organisation/organisation.go b/pkg/controller/organisation/organisation.go
+index 440594f5..3211304e 100644
+--- a/pkg/controller/organisation/organisation.go
++++ b/pkg/controller/organisation/organisation.go
+@@ -97,8 +97,11 @@ func (base *Controller) GetOrganisation(c *gin.Context) {
+ 
+ 	userClaims := claims.(jwt.MapClaims)
+ 	userId := userClaims["user_id"].(string)
+-	orgId = userClaims["org_id"].(string)
+ 
++	// The organisation id comes from the path, not the caller's org_id claim.
++	// GetOrganisation authorises the caller against the id it is given, so
++	// overriding it with the claim made every request return the caller's own
++	// organisation and never the one that was asked for.
+ 	orgData, err := service.GetOrganisation(orgId, userId, base.Db.Postgresql)
+ 
+ 	if err != nil {
+-- 
+2.49.0.windows.1
+

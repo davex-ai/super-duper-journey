@@ -1,0 +1,78 @@
+From 64f8cffcac55ee6e0077ec6e2f10182298d2465c Mon Sep 17 00:00:00 2001
+From: davex-ai <omotoyedave4@gmail.com>
+Date: Thu, 5 Nov 2026 01:45:18 +0100
+Subject: [PATCH] fix(2512): stop signup/login audit helpers from panicking on
+ malformed payloads
+
+SignupAudit and LoginAudit dereferenced data["user"].(map[string]any)["email"]
+with unchecked nested type assertions, so a missing, non-object, or
+non-string email value panicked authentication-side processing.
+
+Guard every nested assertion: reject missing user, non-map user, and
+non-string email as non-fatal audit rejections, leaving valid signup/login
+processing untouched.
+---
+ services/telexAudit/auditBroadcast.go | 40 +++++++++++++++++++++++----
+ 1 file changed, 34 insertions(+), 6 deletions(-)
+
+diff --git a/services/telexAudit/auditBroadcast.go b/services/telexAudit/auditBroadcast.go
+index a467b59e..c8763ac0 100644
+--- a/services/telexAudit/auditBroadcast.go
++++ b/services/telexAudit/auditBroadcast.go
+@@ -19,9 +19,23 @@ func SignupAudit(db *storage.Database, logger *utility.Logger, data gin.H) error
+ 		req models.CreateWebhookHistoryRequest
+ 	)
+ 
+-	email := data["user"].(map[string]any)["email"]
+-
+-	channelID := config.Config.Channels.Signup
++	// Guard: malformed payloads must be rejected non-fatally instead of
++	// panicking on the unchecked nested type assertion.
++	userRaw, ok := data["user"]
++	if !ok {
++		logger.Info("signup audit: missing user payload; ignoring")
++		return nil
++	}
++	userMap, ok := userRaw.(map[string]any)
++	if !ok {
++		logger.Info("signup audit: user payload is not an object; ignoring")
++		return nil
++	}
++	email, ok := userMap["email"].(string)
++	if !ok {
++		logger.Info("signup audit: user.email missing or not a string; ignoring")
++		return nil
++	}
+ 
+ 	if _, err := uuid.Parse(channelID); err != nil {
+ 		logger.Info("error parsing channel id")
+@@ -49,9 +63,23 @@ func LoginAudit(db *storage.Database, logger *utility.Logger, data gin.H) error
+ 		req models.CreateWebhookHistoryRequest
+ 	)
+ 
+-	email := data["user"].(map[string]any)["email"]
+-
+-	channelID := config.Config.Channels.Login
++	// Guard: malformed payloads must be rejected non-fatally instead of
++	// panicking on the unchecked nested type assertion.
++	userRaw, ok := data["user"]
++	if !ok {
++		logger.Info("login audit: missing user payload; ignoring")
++		return nil
++	}
++	userMap, ok := userRaw.(map[string]any)
++	if !ok {
++		logger.Info("login audit: user payload is not an object; ignoring")
++		return nil
++	}
++	email, ok := userMap["email"].(string)
++	if !ok {
++		logger.Info("login audit: user.email missing or not a string; ignoring")
++		return nil
++	}
+ 
+ 	if _, err := uuid.Parse(channelID); err != nil {
+ 		logger.Info("error parsing channel id")
+-- 
+2.49.0.windows.1
+

@@ -1,0 +1,137 @@
+diff --git a/lib/features/auth/presentation/providers/auth_notifier.dart b/lib/features/auth/presentation/providers/auth_notifier.dart
+index f5a4493..ae72d5d 100644
+--- a/lib/features/auth/presentation/providers/auth_notifier.dart
++++ b/lib/features/auth/presentation/providers/auth_notifier.dart
+@@ -38,9 +38,28 @@ class AuthNotifier extends Notifier<AuthState> {
+         AppLogger.i('Session restored — ${result.value.email}', tag: _tag);
+         state = AuthState(status: AuthStatus.authenticated, user: result.value);
+       case Failure<User>():
+-        AppLogger.w('Session restore failed — clearing token', tag: _tag);
+-        await _storage.deleteAccessToken();
+-        state = const AuthState(status: AuthStatus.unauthenticated);
++        final failure = result.error;
++        if (failure.kind == ApiFailureKind.unauthorized) {
++          // The server rejected the token, so it is really invalid.
++          AppLogger.w(
++            'Session restore rejected (401) — clearing token',
++            tag: _tag,
++          );
++          await _storage.deleteAccessToken();
++          state = const AuthState(status: AuthStatus.unauthenticated);
++        } else {
++          // Network, timeout or server problem: the token may still be valid.
++          // Keep it so the next launch can restore the session, and tell the
++          // user why they are on the login screen.
++          AppLogger.w(
++            'Session restore failed (${failure.kind.name}) — keeping token',
++            tag: _tag,
++          );
++          state = AuthState(
++            status: AuthStatus.unauthenticated,
++            error: failure.friendlyMessage,
++          );
++        }
+     }
+   }
+ 
+diff --git a/test/unit/features/auth/presentation/providers/auth_notifier_restore_session_test.dart b/test/unit/features/auth/presentation/providers/auth_notifier_restore_session_test.dart
+new file mode 100644
+index 0000000..942d02b
+--- /dev/null
++++ b/test/unit/features/auth/presentation/providers/auth_notifier_restore_session_test.dart
+@@ -0,0 +1,95 @@
++import 'dart:async';
++
++import 'package:zedu/core/core.dart';
++import 'package:zedu/features/features.dart';
++import '../../../../../helpers/helpers.dart';
++
++class MockAuthRepository extends Mock implements AuthRepository {}
++
++class MockSecureStorageService extends Mock implements SecureStorageService {}
++
++void main() {
++  group('AuthNotifier session restore', () {
++    late MockAuthRepository repository;
++    late MockSecureStorageService storage;
++    late ProviderContainer container;
++
++    setUp(() {
++      repository = MockAuthRepository();
++      storage = MockSecureStorageService();
++
++      when(() => storage.deleteAccessToken()).thenAnswer((_) async {});
++
++      locator.registerSingleton<SecureStorageService>(storage);
++      locator.registerSingleton<AuthInterceptor>(
++        AuthInterceptor(storage: storage),
++      );
++
++      container = ProviderContainer(
++        overrides: [authRepositoryProvider.overrideWithValue(repository)],
++      );
++      addTearDown(container.dispose);
++    });
++
++    tearDown(() async {
++      await locator.reset();
++    });
++
++    // Starts the notifier and waits until it has finished restoring.
++    Future<AuthState> restoreSession() {
++      final completer = Completer<AuthState>();
++      final subscription = container.listen<AuthState>(authNotifierProvider, (
++        previous,
++        next,
++      ) {
++        if (next.status != AuthStatus.unknown && !completer.isCompleted) {
++          completer.complete(next);
++        }
++      }, fireImmediately: true);
++      addTearDown(subscription.close);
++      return completer.future.timeout(const Duration(seconds: 2));
++    }
++
++    void givenSavedTokenAndFailure(ApiFailure failure) {
++      when(
++        () => storage.getAccessToken(),
++      ).thenAnswer((_) async => 'saved-token');
++      when(
++        () => repository.getCurrentUser(),
++      ).thenAnswer((_) async => Failure<User>(failure));
++    }
++
++    for (final kind in [
++      ApiFailureKind.network,
++      ApiFailureKind.timeout,
++      ApiFailureKind.server,
++    ]) {
++      test('keeps the saved token when /auth/me fails with $kind', () async {
++        final failure = ApiFailure(message: 'boom', kind: kind);
++        givenSavedTokenAndFailure(failure);
++
++        final state = await restoreSession();
++
++        verifyNever(() => storage.deleteAccessToken());
++        expect(state.status, AuthStatus.unauthenticated);
++        expect(state.error, failure.friendlyMessage);
++      });
++    }
++
++    test('deletes the saved token when /auth/me returns 401', () async {
++      givenSavedTokenAndFailure(
++        const ApiFailure(
++          message: 'Unauthorized',
++          statusCode: 401,
++          kind: ApiFailureKind.unauthorized,
++        ),
++      );
++
++      final state = await restoreSession();
++
++      verify(() => storage.deleteAccessToken()).called(1);
++      expect(state.status, AuthStatus.unauthenticated);
++      expect(state.error, isNull);
++    });
++  });
++}

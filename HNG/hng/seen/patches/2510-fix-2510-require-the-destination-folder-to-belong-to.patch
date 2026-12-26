@@ -1,0 +1,89 @@
+From 62659e862806718b5f859a06eb229559eee20514 Mon Sep 17 00:00:00 2001
+From: davex-ai <omotoyedave4@gmail.com>
+Date: Thu, 5 Nov 2026 21:42:34 +0100
+Subject: [PATCH] fix(2510): require the destination folder to belong to the
+ caller
+
+MoveFile loaded the file, then set folder_id on it and saved, without ever
+resolving the destination folder. The handler checks edit permission on the
+file, but not on the folder, so a caller could place a file in a folder that
+belongs to another user or to another organisation by sending its UUID.
+
+The destination folder is now resolved with (id, organisation_id, user_id) from
+the authenticated claims, and an unusable destination returns ErrFolderNotFound,
+which the handler maps to 404 instead of 500.
+
+Refs #2510
+---
+ pkg/controller/fileManagement/fileManagement.go |  8 +++++++-
+ services/fileManagement/fileManagement.go       | 14 +++++++++++++-
+ services/fileManagement/sharing.go              |  1 +
+ 3 files changed, 21 insertions(+), 2 deletions(-)
+
+diff --git a/pkg/controller/fileManagement/fileManagement.go b/pkg/controller/fileManagement/fileManagement.go
+index 810667a9..10da56f1 100644
+--- a/pkg/controller/fileManagement/fileManagement.go
++++ b/pkg/controller/fileManagement/fileManagement.go
+@@ -623,8 +623,14 @@ func (base *Controller) MoveFile(c *gin.Context) {
+ 		return
+ 	}
+ 
+-	file, err := services.MoveFile(base.Db.Postgresql, fileID, req.FolderID)
++	file, err := services.MoveFile(base.Db.Postgresql, fileID, req.FolderID, userID, orgID)
+ 	if err != nil {
++		if errors.Is(err, services.ErrFolderNotFound) {
++			base.Logger.Info("Destination folder denied", "folder_id", req.FolderID, "user_id", userID)
++			rd := utility.BuildErrorResponse(http.StatusNotFound, "error", "Folder not found", "The destination folder does not exist in your organisation", nil)
++			c.JSON(http.StatusNotFound, rd)
++			return
++		}
+ 		rd := utility.BuildErrorResponse(http.StatusInternalServerError, "error", err.Error(), "Failed to move file", nil)
+ 		c.JSON(http.StatusInternalServerError, rd)
+ 		return
+diff --git a/services/fileManagement/fileManagement.go b/services/fileManagement/fileManagement.go
+index ab4ce7c9..0f647705 100644
+--- a/services/fileManagement/fileManagement.go
++++ b/services/fileManagement/fileManagement.go
+@@ -648,7 +648,11 @@ func UpdateFileName(db *gorm.DB, logger *utility.Logger, params models.UpdateFil
+ 	return fileResponse, nil
+ }
+ 
+-func MoveFile(db *gorm.DB, fileID, folderID string) (*models.File, error) {
++// MoveFile moves a file into a destination folder. A destination folder is
++// resolved only when it belongs to the caller and to the caller's organisation,
++// so a move cannot drop a file into another user's folder or a folder owned by
++// another organisation.
++func MoveFile(db *gorm.DB, fileID, folderID, userID, orgID string) (*models.File, error) {
+ 	var file models.File
+ 	err := db.Where("id = ?", fileID).First(&file).Error
+ 	if err != nil {
+@@ -657,6 +661,14 @@ func MoveFile(db *gorm.DB, fileID, folderID string) (*models.File, error) {
+ 
+ 	var fID *string
+ 	if folderID != "" {
++		var folder models.Folder
++		err := db.Where("id = ? AND organisation_id = ? AND user_id = ?", folderID, orgID, userID).First(&folder).Error
++		if err != nil {
++			if errors.Is(err, gorm.ErrRecordNotFound) {
++				return nil, ErrFolderNotFound
++			}
++			return nil, fmt.Errorf("failed to get folder: %w", err)
++		}
+ 		fID = &folderID
+ 	} else {
+ 		fID = nil // move to root
+diff --git a/services/fileManagement/sharing.go b/services/fileManagement/sharing.go
+index 91995588..c269a205 100644
+--- a/services/fileManagement/sharing.go
++++ b/services/fileManagement/sharing.go
+@@ -27,6 +27,7 @@ var (
+ 	ErrCannotShareOwnFile   = errors.New("cannot share file with yourself")
+ 	ErrUserNotInOrg         = errors.New("user is not in same organization")
+ 	ErrFileNotFound         = errors.New("file not found")
++	ErrFolderNotFound       = errors.New("folder not found in your organisation")
+ 	ErrEditPermissionDenied = errors.New("user does not have edit permission")
+ )
+ 
+-- 
+2.49.0.windows.1
+

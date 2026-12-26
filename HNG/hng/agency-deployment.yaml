@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: agency-deployment-v1
+  labels:
+    app: agency-web
+  annotations:
+    kubernetes.io/change-cause: "changed it to v2"
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: agency-web
+  template:
+    metadata:
+      labels:
+        app: agency-web
+    spec:
+      containers:
+      - name: bootstrap-agency
+        image: davexai/agency-website:v1  # <-- Your specific v1 tag
+        ports:
+        - containerPort: 80
+        imagePullPolicy: IfNotPresent      # <-- Optimization! Boots instantly if already downloaded

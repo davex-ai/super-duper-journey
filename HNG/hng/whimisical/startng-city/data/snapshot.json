@@ -1,0 +1,6857 @@
+{
+  "fetched_at": "2026-10-28T01:30:33.769Z",
+  "sources": {
+    "games": "https://api.start.ng/games",
+    "categories": "https://start.ng/categories",
+    "tournament": "https://start.ng/tournament",
+    "spotlight": "https://start.ng/spotlight"
+  },
+  "games": [
+    {
+      "name": "lagos-legends-street-quest",
+      "url": "https://lagos-legends-street-quest.start.ng",
+      "repo_url": "https://github.com/tundexwealth/ai-game-for-start.ng",
+      "by": "Triple",
+      "updated_at": "2026-10-27T17:11:33.678464Z",
+      "cover_url": null,
+      "description": "Explore the streets, find your style, and make your mark in Lagos Legends.",
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 0,
+      "hidden": null
+    },
+    {
+      "name": "bingo",
+      "url": "https://bingo.start.ng",
+      "repo_url": "https://github.com/Cybertron-HNG/bingo",
+      "by": "Hamzat",
+      "updated_at": "2026-10-26T09:29:40.201532Z",
+      "cover_url": "https://bingo.start.ng/cover.png?v=1793006979",
+      "description": "Host a bingo for up to 100 people, with the classic numbers or your own words. Everyone gets a private card, start.ng draws, and every claim is checked.",
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 1,
+      "hidden": null
+    },
+    {
+      "name": "quiz",
+      "url": "https://quiz.start.ng",
+      "repo_url": "https://github.com/Cybertron-HNG/quiz",
+      "by": "Hamzat",
+      "updated_at": "2026-10-26T09:29:44.995159Z",
+      "cover_url": "https://quiz.start.ng/cover.png?v=1793006984",
+      "description": "Make a quiz and play it live with up to 100 people: share the code, answer on your own screen, and faster right answers score more. The server keeps score.",
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "ludo",
+      "url": "https://ludo.start.ng",
+      "repo_url": "https://github.com/Cybertron-HNG/ludo",
+      "by": "Hamzat",
+      "updated_at": "2026-10-26T08:21:52.064058Z",
+      "cover_url": "https://ludo.start.ng/cover.png?v=1793002911",
+      "description": "Ludo for 2 to 4 players: roll a six to start, race your four tokens round the board, send rivals home. Play friends with a code or play bots; the server rolls the die and checks every move.",
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "whot",
+      "url": "https://whot.start.ng",
+      "repo_url": "https://github.com/Cybertron-HNG/whot",
+      "by": "Hamzat",
+      "updated_at": "2026-10-26T08:21:49.291712Z",
+      "cover_url": "https://whot.start.ng/cover.png?v=1793002908",
+      "description": "Whot, the Nigerian card game, for 2 to 4 players. Play friends with a code, or play bots; the server deals, shuffles and checks every card, so nobody can peek or cheat.",
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 0,
+      "hidden": null
+    },
+    {
+      "name": "ayo",
+      "url": "https://ayo.start.ng",
+      "repo_url": "https://github.com/Cybertron-HNG/ayo",
+      "by": "Hamzat",
+      "updated_at": "2026-10-26T08:21:46.462770Z",
+      "cover_url": "https://ayo.start.ng/cover.png?v=1793002905",
+      "description": "Ayo, the Yoruba seed game for two: sow your seeds round the board and capture pits of two or three. Play a friend with a link, find a match, or play the bot. The server keeps the seeds and checks every move.",
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 1,
+      "hidden": null
+    },
+    {
+      "name": "draughts",
+      "url": "https://draughts.start.ng",
+      "repo_url": "https://github.com/Cybertron-HNG/draughts",
+      "by": "Hamzat",
+      "updated_at": "2026-10-26T08:21:43.676393Z",
+      "cover_url": "https://draughts.start.ng/cover.png?v=1793002902",
+      "description": "Draughts (English draughts, or checkers) on start.ng: captures are compulsory and kings move both ways. Play a friend with a link, find a match, or play the bot. The server checks every move.",
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 0,
+      "hidden": null
+    },
+    {
+      "name": "connect-4",
+      "url": "https://connect-4.start.ng",
+      "repo_url": "https://github.com/Cybertron-HNG/connect-4",
+      "by": "Hamzat",
+      "updated_at": "2026-10-26T08:21:55.075330Z",
+      "cover_url": "https://connect-4.start.ng/cover.png?v=1793002914",
+      "description": "Connect 4 on start.ng: drop discs to get four in a row. Play a friend with a link, find a match, or play the bot. The server checks every move.",
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 0,
+      "hidden": null
+    },
+    {
+      "name": "tic-tac-toe",
+      "url": "https://tic-tac-toe.start.ng",
+      "repo_url": "https://github.com/Cybertron-HNG/tic-tac-toe",
+      "by": "Hamzat",
+      "updated_at": "2026-10-26T07:21:47.553245Z",
+      "cover_url": "https://tic-tac-toe.start.ng/cover.png?v=1792999306",
+      "description": "Tic-tac-toe on start.ng: play a friend with a link, find a match, or play the bot. The server runs the rules, so nobody can cheat.",
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 6,
+      "hidden": null
+    },
+    {
+      "name": "mango-rush-beta",
+      "url": "https://mango-rush-beta.start.ng",
+      "repo_url": "https://github.com/TwajiesHub/mango-rush-beta",
+      "by": "Bonnke",
+      "updated_at": "2026-10-26T14:31:33.321709Z",
+      "cover_url": "https://mango-rush-beta.start.ng/cover.png?v=1793025092",
+      "description": "Mango Rush: ride the mango barge down the Lagos lagoon. Catch mangoes, dodge coconuts, last until midnight. A start.ng game.",
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "survived",
+          "label": "Survived",
+          "order": "highest",
+          "format": "time"
+        },
+        {
+          "key": "mangoes",
+          "label": "Mangoes caught",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "lagos-apocalypto",
+      "url": "https://lagos-apocalypto.start.ng",
+      "repo_url": "https://github.com/lagos-apocalypto/lagos-apocalypto",
+      "by": "Aghogho",
+      "updated_at": "2026-10-26T04:04:41.082549Z",
+      "cover_url": "https://lagos-apocalypto.start.ng/cover.png?v=1792746553",
+      "description": "A zombie survival game set in Lagos. It begins at 8:11 a.m. Fiction. Play it on start.ng.",
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 5,
+      "hidden": null
+    },
+    {
+      "name": "tesla-skyrun",
+      "url": "https://tesla-skyrun.start.ng",
+      "repo_url": "https://github.com/mrfavy123-alt/tesla-skyrun",
+      "by": "Favour",
+      "updated_at": "2026-10-26T04:04:41.581738Z",
+      "cover_url": "https://tesla-skyrun.start.ng/cover.png?v=1792500744",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "distance",
+          "label": "Distance (m)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "energy",
+          "label": "Energy cells",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 17,
+      "hidden": null
+    },
+    {
+      "name": "jollof-rush-3d",
+      "url": "https://jollof-rush-3d.start.ng",
+      "repo_url": "https://github.com/Swingle-Rebecca/jollof-rush",
+      "by": "Rebecca",
+      "updated_at": "2026-10-26T04:04:42.231665Z",
+      "cover_url": "https://jollof-rush-3d.start.ng/cover.png?v=1792482964",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "dishes",
+          "label": "Dishes served",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 10,
+      "hidden": null
+    },
+    {
+      "name": "suomi-sniper",
+      "url": "https://suomi-sniper.start.ng",
+      "repo_url": "https://github.com/AbdKabeer1/suomi-sniper",
+      "by": "Salako",
+      "updated_at": "2026-10-26T04:04:42.892542Z",
+      "cover_url": "https://suomi-sniper.start.ng/cover.png?v=1792468773",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "kills",
+          "label": "Enemies down",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "lines_held",
+          "label": "Columns stopped",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 7,
+      "hidden": null
+    },
+    {
+      "name": "cork-fc",
+      "url": "https://cork-fc.start.ng",
+      "repo_url": "https://github.com/Hashedmystic/cork-fc",
+      "by": "prinuel",
+      "updated_at": "2026-10-26T04:27:16.439794Z",
+      "cover_url": "https://cork-fc.start.ng/cover.png?v=1792446343",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 10,
+      "hidden": null
+    },
+    {
+      "name": "temple-runner",
+      "url": "https://temple-runner.start.ng",
+      "repo_url": "https://github.com/elsie456/Temple-runner",
+      "by": "Elsie",
+      "updated_at": "2026-10-26T04:27:17.017506Z",
+      "cover_url": "https://temple-runner.start.ng/cover.png?v=1792435354",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "distance",
+          "label": "Meters Run",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "bridges",
+          "label": "Bridges Built",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "emeralds",
+          "label": "Emeralds",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 8,
+      "hidden": null
+    },
+    {
+      "name": "danfo-make-way",
+      "url": "https://danfo-make-way.start.ng",
+      "repo_url": "https://github.com/OKEKE-PRINCEWILL/danfo-make-way",
+      "by": "Okeke",
+      "updated_at": "2026-10-26T04:27:17.610670Z",
+      "cover_url": "https://danfo-make-way.start.ng/cover.jpg?v=1792447533",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 15,
+      "hidden": null
+    },
+    {
+      "name": "jollof-rush",
+      "url": "https://jollof-rush.start.ng",
+      "repo_url": "https://github.com/Aishah-d/jollof-rush",
+      "by": "Y_Aisha",
+      "updated_at": "2026-10-26T04:27:18.119913Z",
+      "cover_url": "https://jollof-rush.start.ng/cover.png?v=1792417076",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "earned",
+          "label": "Naira earned",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "plates",
+          "label": "Plates served",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "neon-orchard",
+      "url": "https://neon-orchard.start.ng",
+      "repo_url": "https://github.com/nazzy-tech/neon-orchard",
+      "by": "chinaza",
+      "updated_at": "2026-10-26T04:27:18.642036Z",
+      "cover_url": "https://neon-orchard.start.ng/cover.png?v=1792417075",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "harvest",
+          "label": "Fruit harvested",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "streak",
+          "label": "Best streak",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "testing-player-pick-me",
+      "url": "https://testing-player-pick-me.start.ng",
+      "repo_url": "https://github.com/TrippleA001/testing-player-pick-me",
+      "by": "AI",
+      "updated_at": "2026-10-26T05:27:39.863783Z",
+      "cover_url": "https://testing-player-pick-me.start.ng/cover.png?v=1792417149",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "pro_wins",
+          "label": "Beat Pro",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "best_word",
+          "label": "Best word",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "best_margin",
+          "label": "Best round",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "rain-bucket",
+      "url": "https://rain-bucket.start.ng",
+      "repo_url": "https://github.com/Lahrry45/rain-bucket",
+      "by": "Cheerful",
+      "updated_at": "2026-10-26T05:27:40.419516Z",
+      "cover_url": "https://rain-bucket.start.ng/cover.png?v=1792405611",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "points",
+          "label": "Points",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "seconds",
+          "label": "Time survived",
+          "order": "highest",
+          "format": "time"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "cosmic-dash",
+      "url": "https://cosmic-dash.start.ng",
+      "repo_url": "https://github.com/Sabhayor/cosmic-dash",
+      "by": "Sabhayor",
+      "updated_at": "2026-10-26T05:27:41.004005Z",
+      "cover_url": "https://cosmic-dash.start.ng/cover.png?v=1792406198",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "distance",
+          "label": "Distance (m)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "crystals",
+          "label": "Crystals",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "agege-rush",
+      "url": "https://agege-rush.start.ng",
+      "repo_url": "https://github.com/MustaphaAgboola/agege-rush",
+      "by": "Mustapha",
+      "updated_at": "2026-10-26T05:27:41.533682Z",
+      "cover_url": "https://agege-rush.start.ng/cover.png?v=1792398893",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "distance",
+          "label": "Metres run",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "coins",
+          "label": "Naira grabbed",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "naija-market-hustle",
+      "url": "https://naija-market-hustle.start.ng",
+      "repo_url": "https://github.com/MiKKeYeLLi/Naija-Market-Hustle",
+      "by": "MiKEY",
+      "updated_at": "2026-10-26T05:27:42.096562Z",
+      "cover_url": "https://naija-market-hustle.start.ng/cover.jpg?v=1792395262",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "cash",
+          "label": "Best cash (₦)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "fresh",
+          "label": "Fresh produce caught",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "lantern-isles",
+      "url": "https://lantern-isles.start.ng",
+      "repo_url": "https://github.com/the-elisha-ebeye/lantern-isles",
+      "by": "Elisha",
+      "updated_at": "2026-10-26T07:21:47.022805Z",
+      "cover_url": "https://lantern-isles.start.ng/cover.png?v=1792393802",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "lanterns",
+          "label": "Lanterns",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "isle",
+          "label": "Isle reached",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "star-dash-3d",
+      "url": "https://star-dash-3d.start.ng",
+      "repo_url": "https://github.com/Nieosas/star-dash-3d",
+      "by": "Nie",
+      "updated_at": "2026-10-26T07:21:47.499408Z",
+      "cover_url": "https://star-dash-3d.start.ng/cover.png?v=1792382514",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "distance",
+          "label": "Distance (m)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "coins",
+          "label": "Coins",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "jackpot",
+      "url": "https://jackpot.start.ng",
+      "repo_url": "https://github.com/alexindevs/jackpot",
+      "by": "Alexin",
+      "updated_at": "2026-10-26T07:21:48.078876Z",
+      "cover_url": "https://jackpot.start.ng/cover.png?v=1792435381",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 8,
+      "hidden": null
+    },
+    {
+      "name": "murewa-gem-rush",
+      "url": "https://murewa-gem-rush.start.ng",
+      "repo_url": "https://github.com/murewar24-cloud/gem-rush",
+      "by": "Meza",
+      "updated_at": "2026-10-26T07:21:48.644980Z",
+      "cover_url": "https://murewa-gem-rush.start.ng/cover.png?v=1792369854",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "gems",
+          "label": "Gems collected",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "gem-isle",
+      "url": "https://gem-isle.start.ng",
+      "repo_url": "https://github.com/thesongmartins/Game",
+      "by": "Song",
+      "updated_at": "2026-10-26T07:21:49.164339Z",
+      "cover_url": "https://gem-isle.start.ng/cover.png?v=1792369852",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "gems",
+          "label": "Gems collected",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "time",
+          "label": "Time survived",
+          "order": "highest",
+          "format": "time"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "dreamy-lass",
+      "url": "https://dreamy-lass.start.ng",
+      "repo_url": "https://github.com/iamadoctorforreal/dreamy-lass-adventure",
+      "by": "Her",
+      "updated_at": "2026-10-26T07:29:03.127797Z",
+      "cover_url": "https://dreamy-lass.start.ng/cover.png?v=1792366224",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "popularity",
+          "label": "Popularity",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "distance",
+          "label": "Distance (m)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "friends",
+          "label": "Friends met",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "space-rescue",
+      "url": "https://space-rescue.start.ng",
+      "repo_url": "https://github.com/Dera-prog/space-rescue",
+      "by": "Chizoba",
+      "updated_at": "2026-10-26T07:29:03.724732Z",
+      "cover_url": "https://space-rescue.start.ng/cover.png?v=1792435417",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "rescued",
+          "label": "Astronauts rescued",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "stars",
+          "label": "Stars earned",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 10,
+      "hidden": null
+    },
+    {
+      "name": "style-sprint",
+      "url": "https://style-sprint.start.ng",
+      "repo_url": "https://github.com/Tech-Journey-with-Sophia/style-sprint",
+      "by": "Sophia AI",
+      "updated_at": "2026-10-26T07:29:04.381570Z",
+      "cover_url": "https://style-sprint.start.ng/cover.png?v=1792373538",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "coin-dash-game",
+      "url": "https://coin-dash-game.start.ng",
+      "repo_url": "https://github.com/Olubunmielegbeleye/coin-dash",
+      "by": "Olubunmi",
+      "updated_at": "2026-10-26T07:29:04.913377Z",
+      "cover_url": "https://coin-dash-game.start.ng/cover.png?v=1792363811",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "coins",
+          "label": "Coins collected",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "sky-patrol",
+      "url": "https://sky-patrol.start.ng",
+      "repo_url": "https://github.com/sirfunsho/sky-patrol",
+      "by": "Joyboy",
+      "updated_at": "2026-10-26T07:29:05.449308Z",
+      "cover_url": "https://sky-patrol.start.ng/cover.png?v=1792443989",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "waves",
+          "label": "Waves cleared",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "kills",
+          "label": "Shootdowns",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "time",
+          "label": "Run time",
+          "order": "highest",
+          "format": "time"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "splash-course",
+      "url": "https://splash-course.start.ng",
+      "repo_url": "https://github.com/paulinebanye/splash-course",
+      "by": "Pauline",
+      "updated_at": "2026-10-26T09:03:26.787227Z",
+      "cover_url": "https://splash-course.start.ng/cover.png?v=1792373499",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "time",
+          "label": "Course time",
+          "order": "lowest",
+          "format": "time"
+        }
+      ],
+      "plays": 6,
+      "hidden": null
+    },
+    {
+      "name": "rooftop-rush",
+      "url": "https://rooftop-rush.start.ng",
+      "repo_url": "https://github.com/oladipofemimoses2026/rooftop-rush",
+      "by": "Oluwafemi",
+      "updated_at": "2026-10-26T09:03:27.355885Z",
+      "cover_url": null,
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Distance",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "coins",
+          "label": "Coins",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 7,
+      "hidden": null
+    },
+    {
+      "name": "echo-world-game",
+      "url": "https://echo-world-game.start.ng",
+      "repo_url": "https://github.com/Khairat2/echo-world-game",
+      "by": "Ummi",
+      "updated_at": "2026-10-26T09:03:27.870791Z",
+      "cover_url": "https://echo-world-game.start.ng/cover.png?v=1792362372",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "levels_completed",
+          "label": "Levels completed",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "completion_time",
+          "label": "Completion time",
+          "order": "lowest",
+          "format": "time"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "skybund",
+      "url": "https://skybund.start.ng",
+      "repo_url": "https://github.com/Teggieebear/Skybund",
+      "by": "Tega",
+      "updated_at": "2026-10-26T09:03:28.566660Z",
+      "cover_url": "https://skybund.start.ng/cover.png?v=1792362370",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Sky score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "gems",
+          "label": "Gems collected",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 5,
+      "hidden": null
+    },
+    {
+      "name": "suwe",
+      "url": "https://suwe.start.ng",
+      "repo_url": "https://github.com/theproductgirlie/suwe",
+      "by": "The Product Girlie",
+      "updated_at": "2026-10-26T09:03:29.131506Z",
+      "cover_url": "https://suwe.start.ng/cover.png?v=1792504401",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "houses",
+          "label": "Houses owned",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "level",
+          "label": "Computer level",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "accuracy",
+          "label": "Accuracy %",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "mistakes",
+          "label": "Mistakes",
+          "order": "lowest",
+          "format": "number"
+        },
+        {
+          "key": "seconds",
+          "label": "Match time",
+          "order": "lowest",
+          "format": "time"
+        }
+      ],
+      "plays": 7,
+      "hidden": null
+    },
+    {
+      "name": "nightfall-arena",
+      "url": "https://nightfall-arena.start.ng",
+      "repo_url": "https://github.com/thegithubconnoisseur/nightfall-arena",
+      "by": "Joshua",
+      "updated_at": "2026-10-26T09:06:52.846222Z",
+      "cover_url": "https://nightfall-arena.start.ng/cover.png?v=1792371385",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "echo-grid-dan",
+      "url": "https://echo-grid-dan.start.ng",
+      "repo_url": "https://github.com/Lorddan212/echo-grid-dan",
+      "by": "Daniel",
+      "updated_at": "2026-10-26T09:06:53.394231Z",
+      "cover_url": "https://echo-grid-dan.start.ng/cover.png?v=1792482622",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "rounds",
+          "label": "Rounds cleared",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "streak",
+          "label": "Best streak",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "tower-tapper",
+      "url": "https://tower-tapper.start.ng",
+      "repo_url": "https://github.com/AdewaleOdukoya/tower-tapper",
+      "by": "David",
+      "updated_at": "2026-10-26T09:06:53.939989Z",
+      "cover_url": "https://tower-tapper.start.ng/cover.png?v=1792352814",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "prestige",
+          "label": "Rebirths",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "best_gems",
+          "label": "Best gems/sec",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "buggy-bash-3d",
+      "url": "https://buggy-bash-3d.start.ng",
+      "repo_url": "https://github.com/juskins/buggy-bash-3d-game",
+      "by": "Omojuwa",
+      "updated_at": "2026-10-26T09:06:54.607413Z",
+      "cover_url": "https://buggy-bash-3d.start.ng/cover.png?v=1792356480",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "best_lap",
+          "label": "Best lap",
+          "order": "lowest",
+          "format": "time"
+        },
+        {
+          "key": "race_time",
+          "label": "Race time",
+          "order": "lowest",
+          "format": "time"
+        }
+      ],
+      "plays": 8,
+      "hidden": null
+    },
+    {
+      "name": "cyberpulse",
+      "url": "https://cyberpulse.start.ng",
+      "repo_url": "https://github.com/Atete22/cyberpulse",
+      "by": "Bilkis",
+      "updated_at": "2026-10-26T09:06:55.096005Z",
+      "cover_url": "https://cyberpulse.start.ng/cover.png?v=1792349212",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "tower-stack",
+      "url": "https://tower-stack.start.ng",
+      "repo_url": "https://github.com/arondi-12/tower-stack",
+      "by": "David",
+      "updated_at": "2026-10-26T11:30:58.793109Z",
+      "cover_url": "https://tower-stack.start.ng/cover.png?v=1792356431",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "floors",
+          "label": "Floors",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "perfects",
+          "label": "Perfect drops",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "word-market",
+      "url": "https://word-market.start.ng",
+      "repo_url": "https://github.com/Arnoldoo1/word-market",
+      "by": "Arnold",
+      "updated_at": "2026-10-26T11:30:59.300353Z",
+      "cover_url": "https://word-market.start.ng/cover.png?v=1792345582",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "points",
+          "label": "Points",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "streak",
+          "label": "Best streak",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "puff-puff-catch",
+      "url": "https://puff-puff-catch.start.ng",
+      "repo_url": "https://github.com/Francescameju/puff-puff-catch",
+      "by": "Cee",
+      "updated_at": "2026-10-26T11:30:59.847809Z",
+      "cover_url": "https://puff-puff-catch.start.ng/cover.png?v=1792356429",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "puffs",
+          "label": "Puff-puffs caught",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "streak",
+          "label": "Best streak",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "danfo-defense",
+      "url": "https://danfo-defense.start.ng",
+      "repo_url": "https://github.com/emmyanzx/danfo-defense",
+      "by": "emmyanz",
+      "updated_at": "2026-10-26T11:31:00.405705Z",
+      "cover_url": "https://danfo-defense.start.ng/cover.png?v=1792341406",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "waves",
+          "label": "Wave reached",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "kills",
+          "label": "Drones downed",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "time",
+          "label": "Time survived",
+          "order": "highest",
+          "format": "time"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "naija-roots",
+      "url": "https://naija-roots.start.ng",
+      "repo_url": "https://github.com/Collinsthegreat/naija-roots",
+      "by": "Collins",
+      "updated_at": "2026-10-26T11:31:01.074752Z",
+      "cover_url": "https://naija-roots.start.ng/cover.png?v=1792373551",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "points",
+          "label": "Best expedition",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "streak",
+          "label": "Daily streak",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "solved",
+          "label": "Origins found",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "coin-quest",
+      "url": "https://coin-quest.start.ng",
+      "repo_url": "https://github.com/Evanny787/startng-coin-quest",
+      "by": "Evangeli",
+      "updated_at": "2026-10-26T12:31:03.987801Z",
+      "cover_url": "https://coin-quest.start.ng/cover.png?v=1792338406",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "ile-ere",
+      "url": "https://ile-ere.start.ng",
+      "repo_url": "https://github.com/FottyEight/ile-ere",
+      "by": "Josh",
+      "updated_at": "2026-10-26T12:31:05.708657Z",
+      "cover_url": "https://ile-ere.start.ng/cover.webp?v=1792334743",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "wins",
+          "label": "Wins at Ilé Eré",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "ayo",
+          "label": "Ayo",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "whot",
+          "label": "Whot",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "boards",
+          "label": "Draughts & Ludo",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "cue",
+          "label": "Snooker & Football",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 6,
+      "hidden": null
+    },
+    {
+      "name": "zedu-dash",
+      "url": "https://zedu-dash.start.ng",
+      "repo_url": "https://github.com/ife-aj/zedu-game",
+      "by": "Ife",
+      "updated_at": "2026-10-26T12:31:06.275346Z",
+      "cover_url": "https://zedu-dash.start.ng/cover.png?v=1792331010",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "market-rush-neon",
+      "url": "https://market-rush-neon.start.ng",
+      "repo_url": "https://github.com/Increasechima/marketrush.game",
+      "by": "Naya",
+      "updated_at": "2026-10-26T12:31:06.889233Z",
+      "cover_url": "https://market-rush-neon.start.ng/cover.png?v=1792345593",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Market haul",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "streak",
+          "label": "Shopping streak",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "time",
+          "label": "Time survived",
+          "order": "highest",
+          "format": "time"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "quantum-breaker",
+      "url": "https://quantum-breaker.start.ng",
+      "repo_url": "https://github.com/hbiit/quantum-breaker",
+      "by": "HB",
+      "updated_at": "2026-10-26T12:31:07.413817Z",
+      "cover_url": "https://quantum-breaker.start.ng/cover.png?v=1792331014",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "sector",
+          "label": "Sector Cleared",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "combo",
+          "label": "Max Combo",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 5,
+      "hidden": null
+    },
+    {
+      "name": "gem-dash",
+      "url": "https://gem-dash.start.ng",
+      "repo_url": "https://github.com/francis-7-tech/Gem-Dash",
+      "by": "Francis",
+      "updated_at": "2026-10-26T14:31:10.768856Z",
+      "cover_url": "https://gem-dash.start.ng/cover.png?v=1792334802",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "gems",
+          "label": "Gems collected",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 6,
+      "hidden": null
+    },
+    {
+      "name": "ghost-on-the-loose",
+      "url": "https://ghost-on-the-loose.start.ng",
+      "repo_url": "https://github.com/databydenise/ghost-on-the-loose",
+      "by": "Denise",
+      "updated_at": "2026-10-26T14:31:11.638797Z",
+      "cover_url": "https://ghost-on-the-loose.start.ng/cover.png?v=1792334799",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "maths-escape",
+      "url": "https://maths-escape.start.ng",
+      "repo_url": "https://github.com/sadiqmuhd/maths-escape",
+      "by": "Sadiq",
+      "updated_at": "2026-10-26T14:31:12.305591Z",
+      "cover_url": "https://maths-escape.start.ng/cover.png?v=1792331008",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "correct",
+          "label": "Correct answers",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "best_streak",
+          "label": "Best streak",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 9,
+      "hidden": null
+    },
+    {
+      "name": "star-dash",
+      "url": "https://star-dash.start.ng",
+      "repo_url": "https://github.com/Theophilus09/star-dash",
+      "by": "Ajibade",
+      "updated_at": "2026-10-26T14:31:12.810904Z",
+      "cover_url": "https://star-dash.start.ng/startng-cover.webp?v=1792327720",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 5,
+      "hidden": null
+    },
+    {
+      "name": "pick-me",
+      "url": "https://pick-me.start.ng",
+      "repo_url": "https://github.com/TrippleA001/pick-me",
+      "by": "AI",
+      "updated_at": "2026-10-26T14:31:13.617635Z",
+      "cover_url": "https://pick-me.start.ng/cover.png?v=1792411281",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "pro_wins",
+          "label": "Beat Pro",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "best_word",
+          "label": "Best word",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "best_margin",
+          "label": "Best round",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "star-catcher",
+      "url": "https://star-catcher.start.ng",
+      "repo_url": "https://github.com/Harshita24-hack/star-catcher",
+      "by": "Harshita",
+      "updated_at": "2026-10-26T19:01:32.112646Z",
+      "cover_url": "https://star-catcher.start.ng/cover.png?v=1792323804",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "stars",
+          "label": "Stars caught",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "inkbreak",
+      "url": "https://inkbreak.start.ng",
+      "repo_url": "https://github.com/henryuks129/inkbreak",
+      "by": "henryuks",
+      "updated_at": "2026-10-27T08:09:45.302370Z",
+      "cover_url": "https://inkbreak.start.ng/cover.png?v=1793088584",
+      "description": "Inkbreak is an original ink arena shooter with Turf Clash and Squad Assault across four arenas.",
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "points",
+          "label": "Match points",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "splats",
+          "label": "Splats",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "paint",
+          "label": "Paint coverage",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 13,
+      "hidden": null
+    },
+    {
+      "name": "noir-detective",
+      "url": "https://noir-detective.start.ng",
+      "repo_url": "https://github.com/Deeokafor/Noir-Detective",
+      "by": "Divine",
+      "updated_at": "2026-10-26T19:01:33.508765Z",
+      "cover_url": "https://noir-detective.start.ng/cover.jpg?v=1792316525",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Total Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "cases",
+          "label": "Cases Solved",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "neondrift-arcade",
+      "url": "https://neondrift-arcade.start.ng",
+      "repo_url": "https://github.com/Azeezjim/neondrift",
+      "by": "Garuba",
+      "updated_at": "2026-10-26T19:01:34.359394Z",
+      "cover_url": "https://neondrift-arcade.start.ng/cover.png?v=1792312878",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "distance",
+          "label": "Distance (m)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "orbs",
+          "label": "Orbs",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "flappy-run",
+      "url": "https://flappy-run.start.ng",
+      "repo_url": "https://github.com/vinshield/flappy-run",
+      "by": "Jesse",
+      "updated_at": "2026-10-26T19:01:34.883096Z",
+      "cover_url": "https://flappy-run.start.ng/cover.png?v=1792303373",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "flying-human",
+      "url": "https://flying-human.start.ng",
+      "repo_url": "https://github.com/Jepkor1r/flying-human",
+      "by": "Lagat",
+      "updated_at": "2026-10-26T20:01:38.772008Z",
+      "cover_url": "https://flying-human.start.ng/cover.png?v=1792302507",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 8,
+      "hidden": null
+    },
+    {
+      "name": "sunshade-dodger",
+      "url": "https://sunshade-dodger.start.ng",
+      "repo_url": "https://github.com/Stdaniel2/Zedu_game",
+      "by": "daniel",
+      "updated_at": "2026-10-26T20:01:39.322038Z",
+      "cover_url": null,
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "boju-boju",
+      "url": "https://boju-boju.start.ng",
+      "repo_url": "https://github.com/Emmanuel-Xs/boju-boju",
+      "by": "99PlusOne",
+      "updated_at": "2026-10-26T20:01:40.220010Z",
+      "cover_url": "https://boju-boju.start.ng/cover.png?v=1792338368",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "rounds",
+          "label": "Rounds survived",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "camo",
+          "label": "Best camo %",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 22,
+      "hidden": null
+    },
+    {
+      "name": "jemi-game-arcade",
+      "url": "https://jemi-game-arcade.start.ng",
+      "repo_url": "https://github.com/Olnuel/jemi-game-arcade",
+      "by": "Jemi",
+      "updated_at": "2026-10-26T20:01:40.857653Z",
+      "cover_url": "https://jemi-game-arcade.start.ng/cover.png?v=1792287546",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Best score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "stars",
+          "label": "Stars",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "coins",
+          "label": "Coins",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 21,
+      "hidden": null
+    },
+    {
+      "name": "salone-run",
+      "url": "https://salone-run.start.ng",
+      "repo_url": "https://github.com/Mabel007/hng15-salone-run",
+      "by": "CMN",
+      "updated_at": "2026-10-26T20:01:41.589664Z",
+      "cover_url": "https://salone-run.start.ng/cover.png?v=1792366242",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "turbo-race",
+      "url": "https://turbo-race.start.ng",
+      "repo_url": "https://github.com/Paul-Ajibola/turbo-race",
+      "by": "Paul",
+      "updated_at": "2026-10-26T21:01:44.753276Z",
+      "cover_url": "https://turbo-race.start.ng/cover.png?v=1792320157",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "distance",
+          "label": "Distance",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "near_misses",
+          "label": "Near misses",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "coin-rush-3d",
+      "url": "https://coin-rush-3d.start.ng",
+      "repo_url": "https://github.com/Pearl-bit-tech/coin-rush-3d",
+      "by": "Pearl",
+      "updated_at": "2026-10-26T21:01:45.342287Z",
+      "cover_url": "https://coin-rush-3d.start.ng/cover.png?v=1792283915",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "orbital-run",
+      "url": "https://orbital-run.start.ng",
+      "repo_url": "https://github.com/jesseK2/orbital-run-startng",
+      "by": "Precious",
+      "updated_at": "2026-10-26T21:01:45.922470Z",
+      "cover_url": "https://orbital-run.start.ng/cover.png?v=1792280284",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "showball",
+      "url": "https://showball.start.ng",
+      "repo_url": "https://github.com/TrustEmmanuel/showball",
+      "by": "Trust Emmanuel",
+      "updated_at": "2026-10-26T21:01:46.495136Z",
+      "cover_url": "https://showball.start.ng/cover.jpg?v=1792276698",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "juggles",
+          "label": "Juggles",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "goals",
+          "label": "Goals",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "circuit-racer",
+      "url": "https://circuit-racer.start.ng",
+      "repo_url": "https://github.com/adesolabolu/circuit-racer",
+      "by": "Bolu",
+      "updated_at": "2026-10-26T21:01:47.687893Z",
+      "cover_url": "https://circuit-racer.start.ng/cover.png?v=1792276714",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "time",
+          "label": "Lap Time",
+          "order": "lowest",
+          "format": "time"
+        },
+        {
+          "key": "chips",
+          "label": "Bits Collected",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "horsebound-endless-derby",
+      "url": "https://horsebound-endless-derby.start.ng",
+      "repo_url": "https://github.com/Emperormanuel/horsebound-endless-derby",
+      "by": "Emmanuel",
+      "updated_at": "2026-10-26T22:03:50.930751Z",
+      "cover_url": "https://horsebound-endless-derby.start.ng/cover.png?v=1792276689",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "distance",
+          "label": "Distance (m)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "coins",
+          "label": "Coins",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "hurdles",
+          "label": "Hurdles cleared",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "perfect",
+          "label": "Perfect jumps",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "naija-relic-hunter",
+      "url": "https://naija-relic-hunter.start.ng",
+      "repo_url": "https://github.com/Solo9-pora/relic-hunter",
+      "by": "Solomon",
+      "updated_at": "2026-10-26T22:03:51.614982Z",
+      "cover_url": "https://naija-relic-hunter.start.ng/cover.jpg?v=1792628845",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "time",
+          "label": "Time left",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 8,
+      "hidden": null
+    },
+    {
+      "name": "lagos-bike-rush",
+      "url": "https://lagos-bike-rush.start.ng",
+      "repo_url": "https://github.com/OBA-UI-CODE/lagos-bike-rush",
+      "by": "OBA",
+      "updated_at": "2026-10-26T22:03:52.527987Z",
+      "cover_url": "https://lagos-bike-rush.start.ng/cover.png?v=1792309258",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "dodges",
+          "label": "Traffic dodged",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "distance",
+          "label": "Distance",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "time",
+          "label": "Ride time",
+          "order": "highest",
+          "format": "time"
+        }
+      ],
+      "plays": 40,
+      "hidden": null
+    },
+    {
+      "name": "portal-pals",
+      "url": "https://portal-pals.start.ng",
+      "repo_url": "https://github.com/MaryamGana002-cmyk/portal-pals",
+      "by": "Maryam",
+      "updated_at": "2026-10-26T22:03:53.021519Z",
+      "cover_url": "https://portal-pals.start.ng/cover.png?v=1792331019",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "gems",
+          "label": "Star gems",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "time",
+          "label": "Completion time",
+          "order": "lowest",
+          "format": "time"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "sneaky-squad",
+      "url": "https://sneaky-squad.start.ng",
+      "repo_url": "https://github.com/reneilwe-taunyane/Game",
+      "by": "Nae",
+      "updated_at": "2026-10-26T22:03:53.678523Z",
+      "cover_url": "https://sneaky-squad.start.ng/startng-cover.webp?v=1792269210",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Mission score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "time",
+          "label": "Escape time",
+          "order": "lowest",
+          "format": "time"
+        },
+        {
+          "key": "level",
+          "label": "Mission",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "neon-brick-break",
+      "url": "https://neon-brick-break.start.ng",
+      "repo_url": "https://github.com/jammally470-sys/brick-breaker-site",
+      "by": "Jamal",
+      "updated_at": "2026-10-26T23:03:56.498027Z",
+      "cover_url": "https://neon-brick-break.start.ng/cover.jpg?v=1792267635",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "penalty-kings-3d",
+      "url": "https://penalty-kings-3d.start.ng",
+      "repo_url": "https://github.com/BabadeeEsu/penalty-kings-3d",
+      "by": "BabaD",
+      "updated_at": "2026-10-26T23:03:57.275402Z",
+      "cover_url": "https://penalty-kings-3d.start.ng/cover.png?v=1792266877",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "points",
+          "label": "Points",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "goals",
+          "label": "Goals",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "rounds",
+          "label": "Rounds cleared",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "accuracy",
+          "label": "Accuracy %",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "cosmic-surge",
+      "url": "https://cosmic-surge.start.ng",
+      "repo_url": "https://github.com/blackoin-studio/cosmic-surge",
+      "by": "Uriel",
+      "updated_at": "2026-10-26T23:03:58.010606Z",
+      "cover_url": "https://cosmic-surge.start.ng/cover.png?v=1792266551",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "wave",
+          "label": "Wave",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "crystals",
+          "label": "Crystals",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "orb-frenzy",
+      "url": "https://orb-frenzy.start.ng",
+      "repo_url": "https://github.com/rabiah4u/orb-frenzy",
+      "by": "Rabiah",
+      "updated_at": "2026-10-26T23:03:58.628688Z",
+      "cover_url": "https://orb-frenzy.start.ng/cover.png?v=1792265342",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "orbs",
+          "label": "Orbs collected",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "combo",
+          "label": "Best combo",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "bug-escape",
+      "url": "https://bug-escape.start.ng",
+      "repo_url": "https://github.com/timoty-a/bug-escape",
+      "by": "Timothy",
+      "updated_at": "2026-10-26T23:03:59.310625Z",
+      "cover_url": "https://bug-escape.start.ng/cover.png?v=1792263476",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Build score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "tokens",
+          "label": "Code tokens",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "survived",
+          "label": "Uptime",
+          "order": "highest",
+          "format": "time"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "naija-quickfire",
+      "url": "https://naija-quickfire.start.ng",
+      "repo_url": "https://github.com/LadyAdele/naija-quickfire",
+      "by": "Adele",
+      "updated_at": "2026-10-27T00:06:01.739876Z",
+      "cover_url": "https://naija-quickfire.start.ng/cover.png?v=1792259758",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Best score",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "coin-dash-runner",
+      "url": "https://coin-dash-runner.start.ng",
+      "repo_url": "https://github.com/EjikeOdoh/coin-dash",
+      "by": "Ejike",
+      "updated_at": "2026-10-27T00:06:02.294564Z",
+      "cover_url": "https://coin-dash-runner.start.ng/cover.png?v=1792257927",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Best Score",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "nepa-light-up-lagos",
+      "url": "https://nepa-light-up-lagos.start.ng",
+      "repo_url": "https://github.com/sanmi21/nepa-light-up-lagos",
+      "by": "Oluwasanmi",
+      "updated_at": "2026-10-27T00:06:02.908228Z",
+      "cover_url": "https://nepa-light-up-lagos.start.ng/cover.png?v=1792334757",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Energy restored",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "districts",
+          "label": "Districts powered",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "the-lost-library",
+      "url": "https://the-lost-library.start.ng",
+      "repo_url": "https://github.com/chinonsograce/the-lost-library",
+      "by": "Gracie",
+      "updated_at": "2026-10-27T00:06:03.594527Z",
+      "cover_url": "https://the-lost-library.start.ng/cover.png?v=1792366238",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "levels",
+          "label": "Levels completed",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "words",
+          "label": "Unique words discovered",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "dont-spill-the-soup",
+      "url": "https://dont-spill-the-soup.start.ng",
+      "repo_url": "https://github.com/Umarpython001/3js-game",
+      "by": "Umar",
+      "updated_at": "2026-10-27T00:06:04.187396Z",
+      "cover_url": null,
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "mami",
+      "url": "https://mami.start.ng",
+      "repo_url": "https://github.com/jubriltayo/mami",
+      "by": "Jubril",
+      "updated_at": "2026-10-27T01:06:06.821401Z",
+      "cover_url": "https://mami.start.ng/cover.png?v=1792247495",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "coins",
+          "label": "Coins",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "served",
+          "label": "Meals served",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "shard-survival",
+      "url": "https://shard-survival.start.ng",
+      "repo_url": "https://github.com/peter-abah/shard-survival",
+      "by": "Peter",
+      "updated_at": "2026-10-27T01:06:07.545350Z",
+      "cover_url": "https://shard-survival.start.ng/cover.png?v=1792247177",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "waves",
+          "label": "Waves survived",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "cleared",
+          "label": "Enemies cleared",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "time",
+          "label": "Survived",
+          "order": "highest",
+          "format": "time"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "platformer-hopper",
+      "url": "https://platformer-hopper.start.ng",
+      "repo_url": "https://github.com/Dhozie/testing-game",
+      "by": "Dhozie",
+      "updated_at": "2026-10-27T01:06:08.116797Z",
+      "cover_url": "https://platformer-hopper.start.ng/cover.png?v=1792246989",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "height",
+          "label": "Max Height (m)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "gems",
+          "label": "Gems Collected",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "bullseye-archery",
+      "url": "https://bullseye-archery.start.ng",
+      "repo_url": "https://github.com/Spider1201/bullseye-archery",
+      "by": "Spider",
+      "updated_at": "2026-10-27T01:06:08.997406Z",
+      "cover_url": "https://bullseye-archery.start.ng/cover.png?v=1792253953",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "bullseyes",
+          "label": "Bullseyes",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "jollof-catch",
+      "url": "https://jollof-catch.start.ng",
+      "repo_url": "https://github.com/Akinbewaji/jollof-catch",
+      "by": "Akintomiwa",
+      "updated_at": "2026-10-27T01:06:09.592236Z",
+      "cover_url": "https://jollof-catch.start.ng/cover.png?v=1792250678",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Plates caught",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "streak",
+          "label": "Best streak",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "ayo-arena",
+      "url": "https://ayo-arena.start.ng",
+      "repo_url": "https://github.com/mariam-adepoju/ayo-arena",
+      "by": "mar",
+      "updated_at": "2026-10-27T02:06:12.307607Z",
+      "cover_url": "https://ayo-arena.start.ng/cover.png?v=1792364306",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "beaten",
+          "label": "Rivals beaten",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "seeds",
+          "label": "Seeds won",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "zobo-sort",
+      "url": "https://zobo-sort.start.ng",
+      "repo_url": "https://github.com/jodaaisha2-blip/zobo-sort",
+      "by": "Aishajoda",
+      "updated_at": "2026-10-27T02:06:12.823812Z",
+      "cover_url": "https://zobo-sort.start.ng/cover.png?v=1792243902",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "levels",
+          "label": "Levels cleared",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "moves",
+          "label": "Total moves",
+          "order": "lowest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "naija-drafts",
+      "url": "https://naija-drafts.start.ng",
+      "repo_url": "https://github.com/Aniyikaye-Alabi/naija-drafts",
+      "by": "Aniyikaye",
+      "updated_at": "2026-10-27T02:06:13.401454Z",
+      "cover_url": "https://naija-drafts.start.ng/cover.png?v=1792243101",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Best win score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "level",
+          "label": "Level beaten (1-3)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "moves",
+          "label": "Moves to win",
+          "order": "lowest",
+          "format": "number"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "ember-dash",
+      "url": "https://ember-dash.start.ng",
+      "repo_url": "https://github.com/JuiceAiz/ember-dash",
+      "by": "Soludo",
+      "updated_at": "2026-10-27T02:06:13.935139Z",
+      "cover_url": "https://ember-dash.start.ng/cover.png?v=1792621586",
+      "description": "Ember Dash is an endless lava-runner on start.ng. Flee the eruption, leap the gaps, slide under the arches and grab every crystal with your own start.ng character.",
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "distance",
+          "label": "Metres run",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "crystals",
+          "label": "Crystals",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 12,
+      "hidden": null
+    },
+    {
+      "name": "perihelion",
+      "url": "https://perihelion.start.ng",
+      "repo_url": "https://github.com/abrahambishopcodes/perihelion",
+      "by": "Bishop",
+      "updated_at": "2026-10-27T02:06:14.524227Z",
+      "cover_url": "https://perihelion.start.ng/cover.png?v=1792239722",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "multiplier",
+          "label": "Best multiplier",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "time",
+          "label": "Time survived",
+          "order": "highest",
+          "format": "time"
+        }
+      ],
+      "plays": 5,
+      "hidden": null
+    },
+    {
+      "name": "agent-protocol",
+      "url": "https://agent-protocol.start.ng",
+      "repo_url": "https://github.com/Fabito97/agent-protocol",
+      "by": "Fabbenco",
+      "updated_at": "2026-10-27T03:08:17.370253Z",
+      "cover_url": "https://agent-protocol.start.ng/cover.png?v=1792398950",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "sectors",
+          "label": "Sectors Purged",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "rag_retrievals",
+          "label": "Vector Shards Retrieved",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "efficiency",
+          "label": "Compute Efficiency",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "time",
+          "label": "Mission Duration",
+          "order": "lowest",
+          "format": "time"
+        }
+      ],
+      "plays": 6,
+      "hidden": null
+    },
+    {
+      "name": "star-dodge-by-jeffersdoherty",
+      "url": "https://star-dodge-by-jeffersdoherty.start.ng",
+      "repo_url": "https://github.com/thetundedoherty/star-dodge-by-jeffersdoherty",
+      "by": "Jeffers",
+      "updated_at": "2026-10-27T03:08:17.930252Z",
+      "cover_url": "https://star-dodge-by-jeffersdoherty.start.ng/cover.png?v=1792243429",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "waves",
+          "label": "Waves survived",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "gems",
+          "label": "Star gems",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "whimsy-wick",
+      "url": "https://whimsy-wick.start.ng",
+      "repo_url": "https://github.com/kanyinsolaogunwale/whimsy-wick",
+      "by": "Kanyinsola",
+      "updated_at": "2026-10-26T18:01:17.229673Z",
+      "cover_url": "https://whimsy-wick.start.ng/startng-cover.webp?v=1792852828",
+      "description": "Whimsy Wick, a cozy magical platformer set in a sleeping kitchen. Guide Ghee, gather coins and gems, and light every wick.",
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "sparks",
+          "label": "Coins gathered",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "distance",
+          "label": "Distance (m)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "time",
+          "label": "Run time",
+          "order": "lowest",
+          "format": "time"
+        }
+      ],
+      "plays": 7,
+      "hidden": null
+    },
+    {
+      "name": "cloud-courier",
+      "url": "https://cloud-courier.start.ng",
+      "repo_url": "https://github.com/AARON-WISDOM001/cloud-courier",
+      "by": "wisdom",
+      "updated_at": "2026-10-27T03:08:18.568481Z",
+      "cover_url": "https://cloud-courier.start.ng/cover.png?v=1792352818",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "parcels",
+          "label": "Parcels delivered",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 6,
+      "hidden": null
+    },
+    {
+      "name": "budget-panic",
+      "url": "https://budget-panic.start.ng",
+      "repo_url": "https://github.com/envy-boop/budget-panic",
+      "by": "Envy_Boop",
+      "updated_at": "2026-10-27T03:08:19.166478Z",
+      "cover_url": "https://budget-panic.start.ng/cover.png?v=1792698534",
+      "description": "A fast, funny market-survival game for start.ng. You have a recipe to cook, a small budget, and prices that keep moving. Haggle with traders, dodge pickpockets, survive market chaos, and buy the whole list before you go broke.",
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 9,
+      "hidden": null
+    },
+    {
+      "name": "sky-courier",
+      "url": "https://sky-courier.start.ng",
+      "repo_url": "https://github.com/tony-cypher/sky-courier",
+      "by": "Cypher",
+      "updated_at": "2026-10-27T03:08:19.734418Z",
+      "cover_url": "https://sky-courier.start.ng/cover.png?v=1792228815",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "distance",
+          "label": "Distance (m)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "parcels",
+          "label": "Parcels Delivered",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "coins",
+          "label": "Coins Collected",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "robot-dodge",
+      "url": "https://robot-dodge.start.ng",
+      "repo_url": "https://github.com/kennewest12/robot-dodge",
+      "by": "kenneth",
+      "updated_at": "2026-10-27T04:08:22.448195Z",
+      "cover_url": "https://robot-dodge.start.ng/cover.png?v=1792226769",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "distance",
+          "label": "Distance (m)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "dodges",
+          "label": "Obstacles dodged",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "onithsa-market-run",
+      "url": "https://onithsa-market-run.start.ng",
+      "repo_url": "https://github.com/Nwite200/onithsa-market-run",
+      "by": "Nwabueze Jeremiah Nwite",
+      "updated_at": "2026-10-27T04:08:23.170114Z",
+      "cover_url": "https://onithsa-market-run.start.ng/cover.png?v=1792254293",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "distance",
+          "label": "Distance (m)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "coins",
+          "label": "Coins",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "orb-rush-mando",
+      "url": "https://orb-rush-mando.start.ng",
+      "repo_url": "https://github.com/Pennymic81/orb-rush",
+      "by": "Michael",
+      "updated_at": "2026-10-27T04:08:23.730903Z",
+      "cover_url": "https://orb-rush-mando.start.ng/cover.png?v=1792223743",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "orbs",
+          "label": "Orbs collected",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "glam-dash",
+      "url": "https://glam-dash.start.ng",
+      "repo_url": "https://github.com/M-gatwiri/glam-dash",
+      "by": "Mercy",
+      "updated_at": "2026-10-27T04:08:24.267962Z",
+      "cover_url": "https://glam-dash.start.ng/cover.png?v=1792312885",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Glam score",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "bloom-circuit",
+      "url": "https://bloom-circuit.start.ng",
+      "repo_url": "https://github.com/FlexxSir/bloom-circuit",
+      "by": "Felix",
+      "updated_at": "2026-10-27T04:08:25.095927Z",
+      "cover_url": "https://bloom-circuit.start.ng/cover.png?v=1792224617",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "gardens",
+          "label": "Gardens grown",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "score",
+          "label": "Bloom score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "time",
+          "label": "Growing time",
+          "order": "lowest",
+          "format": "time"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "coin-rush",
+      "url": "https://coin-rush.start.ng",
+      "repo_url": "https://github.com/OkoroaforDaniel/coin-rush",
+      "by": "Daniel",
+      "updated_at": "2026-10-27T05:08:27.351540Z",
+      "cover_url": "https://coin-rush.start.ng/cover.png?v=1792224550",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "coins",
+          "label": "Coins collected",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "deaths",
+          "label": "Deaths",
+          "order": "lowest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "junction-spirit",
+      "url": "https://junction-spirit.start.ng",
+      "repo_url": "https://github.com/techienuru/junction-spirit",
+      "by": "Nurudeen",
+      "updated_at": "2026-10-27T05:08:27.904483Z",
+      "cover_url": "https://junction-spirit.start.ng/cover.jpg?v=1792217102",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "cleared",
+          "label": "Traffic cleared",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "crossings",
+          "label": "Safe crossings",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "shift",
+          "label": "Shift survived",
+          "order": "highest",
+          "format": "time"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "riftsync",
+      "url": "https://riftsync.start.ng",
+      "repo_url": "https://github.com/yusuuf-mm/riftsync",
+      "by": "YUSUF",
+      "updated_at": "2026-10-27T05:08:29.277664Z",
+      "cover_url": "https://riftsync.start.ng/cover.png?v=1792291160",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "best_combo",
+          "label": "Best combo",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "ships",
+          "label": "Dimensions stabilized",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "bounce-game",
+      "url": "https://bounce-game.start.ng",
+      "repo_url": "https://github.com/EmmanuelEsoh/bounce-game",
+      "by": "Emmanuel",
+      "updated_at": "2026-10-27T05:08:29.779585Z",
+      "cover_url": "https://bounce-game.start.ng/cover.png?v=1792202166",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "crowd-control",
+      "url": "https://crowd-control.start.ng",
+      "repo_url": "https://github.com/davex-ai/crowd-control",
+      "by": "Dave",
+      "updated_at": "2026-10-27T05:08:30.361412Z",
+      "cover_url": "https://crowd-control.start.ng/cover.png?v=1792199802",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "level",
+          "label": "Levels cleared",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "time",
+          "label": "Total seek time",
+          "order": "lowest",
+          "format": "time"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "nebula-dash",
+      "url": "https://nebula-dash.start.ng",
+      "repo_url": "https://github.com/AfrikTechie/nebula-dash",
+      "by": "Oby",
+      "updated_at": "2026-10-27T09:10:35.515789Z",
+      "cover_url": "https://nebula-dash.start.ng/cover.png?v=1792198064",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "stars",
+          "label": "Stars caught",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "time",
+          "label": "Time survived",
+          "order": "highest",
+          "format": "time"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "starfall-neon-survival",
+      "url": "https://starfall-neon-survival.start.ng",
+      "repo_url": "https://github.com/donaldharry72-debug/Starfall-Neon-Survival",
+      "by": "Donald",
+      "updated_at": "2026-10-27T09:10:36.037905Z",
+      "cover_url": "https://starfall-neon-survival.start.ng/cover.png?v=1792197790",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "survival",
+          "label": "Seconds survived",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "sparks",
+          "label": "Sparks collected",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "sharp-sharp",
+      "url": "https://sharp-sharp.start.ng",
+      "repo_url": "https://github.com/Fahleh/sharp-sharp",
+      "by": "Eddy",
+      "updated_at": "2026-10-27T09:10:36.726411Z",
+      "cover_url": "https://sharp-sharp.start.ng/cover.png?v=1792257929",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "earnings",
+          "label": "Earnings (NGN)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "deliveries",
+          "label": "Deliveries",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "relic-rush",
+      "url": "https://relic-rush.start.ng",
+      "repo_url": "https://github.com/techie-dan/relic-rush",
+      "by": "Daniel",
+      "updated_at": "2026-10-27T09:10:37.245879Z",
+      "cover_url": "https://relic-rush.start.ng/cover.jpg?v=1792199197",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "relics",
+          "label": "Relics",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "time",
+          "label": "Time left",
+          "order": "highest",
+          "format": "time"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "volcano",
+      "url": "https://volcano.start.ng",
+      "repo_url": "https://github.com/Jaylinka/volcano",
+      "by": "Jose",
+      "updated_at": "2026-10-27T09:10:37.830430Z",
+      "cover_url": "https://volcano.start.ng/cover.png?v=1792194164",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "gems",
+          "label": "Gems",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "metres",
+          "label": "Metres run",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "star-sprint",
+      "url": "https://star-sprint.start.ng",
+      "repo_url": "https://github.com/satarmustapha93-del/game-test",
+      "by": "satar",
+      "updated_at": "2026-10-27T10:10:41.402006Z",
+      "cover_url": "https://star-sprint.start.ng/cover.png?v=1792194761",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "time",
+          "label": "Fastest time",
+          "order": "lowest",
+          "format": "time"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "follow-follow",
+      "url": "https://follow-follow.start.ng",
+      "repo_url": "https://github.com/Kimprudy/follow-follow",
+      "by": "kim",
+      "updated_at": "2026-10-27T10:10:42.025994Z",
+      "cover_url": "https://follow-follow.start.ng/cover.png?v=1792236520",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "rounds",
+          "label": "Rounds survived",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "correct",
+          "label": "Correct answers",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "outlasted",
+          "label": "Players outlasted",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "harrington-mystery",
+      "url": "https://harrington-mystery.start.ng",
+      "repo_url": "https://github.com/FaithDombe/harrington-mystery",
+      "by": "faith",
+      "updated_at": "2026-10-27T10:10:42.665753Z",
+      "cover_url": "https://harrington-mystery.start.ng/cover.png?v=1792199207",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Detective Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "turns_left",
+          "label": "Turns Left",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "relic-rush-3d",
+      "url": "https://relic-rush-3d.start.ng",
+      "repo_url": "https://github.com/ENJ0Y-Labs/endless-runner-game",
+      "by": "Noble",
+      "updated_at": "2026-10-27T10:10:43.504610Z",
+      "cover_url": "https://relic-rush-3d.start.ng/cover.png?v=1792320165",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "distance",
+          "label": "Distance (m)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "relics",
+          "label": "Relics",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "job-hunt",
+      "url": "https://job-hunt.start.ng",
+      "repo_url": "https://github.com/wavykimball/Job-Hunt",
+      "by": "Raji",
+      "updated_at": "2026-10-27T10:10:44.832021Z",
+      "cover_url": "https://job-hunt.start.ng/startng-cover.webp?v=1792208405",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "coins",
+          "label": "Coins",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "deliverables",
+          "label": "Deliverables",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "stars",
+          "label": "Stars",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 19,
+      "hidden": null
+    },
+    {
+      "name": "archery-master",
+      "url": "https://archery-master.start.ng",
+      "repo_url": "https://github.com/kwaridavid/archery-master",
+      "by": "David",
+      "updated_at": "2026-10-27T11:10:47.701363Z",
+      "cover_url": "https://archery-master.start.ng/cover.png?v=1792186761",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "lagos-hustle",
+      "url": "https://lagos-hustle.start.ng",
+      "repo_url": "https://github.com/kelvinasonta/lagos_hustle",
+      "by": "Kelvo",
+      "updated_at": "2026-10-27T11:10:48.563926Z",
+      "cover_url": "https://lagos-hustle.start.ng/cover.png?v=1792348628",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "earnings",
+          "label": "Earnings (₦)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "deliveries",
+          "label": "Deliveries",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "distance_km",
+          "label": "Distance (km)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "best_time",
+          "label": "Best Lap",
+          "order": "lowest",
+          "format": "time"
+        }
+      ],
+      "plays": 5,
+      "hidden": null
+    },
+    {
+      "name": "coin-dash",
+      "url": "https://coin-dash.start.ng",
+      "repo_url": "https://github.com/ChinenyeOnwuzulike/coin-dash",
+      "by": "Chinenye",
+      "updated_at": "2026-10-27T11:10:49.199476Z",
+      "cover_url": "https://coin-dash.start.ng/cover.png?v=1792185673",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "orbit-orchard",
+      "url": "https://orbit-orchard.start.ng",
+      "repo_url": "https://github.com/HAFEEZAH029/orbit-orchard",
+      "by": "khay",
+      "updated_at": "2026-10-27T11:10:49.955324Z",
+      "cover_url": "https://orbit-orchard.start.ng/cover.png?v=1792188828",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Harvest points",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "seeds",
+          "label": "Seeds gathered",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "time",
+          "label": "Harvest time",
+          "order": "lowest",
+          "format": "time"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "kingpin-arena",
+      "url": "https://kingpin-arena.start.ng",
+      "repo_url": "https://github.com/kingpinfove21/startng-three-game",
+      "by": "Ayo",
+      "updated_at": "2026-10-27T11:10:50.472758Z",
+      "cover_url": null,
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "lagos-market-run",
+      "url": "https://lagos-market-run.start.ng",
+      "repo_url": "https://github.com/michycipher/lagos-market-run",
+      "by": "Michelle",
+      "updated_at": "2026-10-27T12:10:53.671527Z",
+      "cover_url": "https://lagos-market-run.start.ng/cover.png?v=1792356977",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "distance",
+          "label": "Distance (m)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "lanterns",
+          "label": "Suya Skewers",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 11,
+      "hidden": null
+    },
+    {
+      "name": "git-quest",
+      "url": "https://git-quest.start.ng",
+      "repo_url": "https://github.com/Beldam7/git-quest",
+      "by": "Belemote",
+      "updated_at": "2026-10-27T12:10:54.850776Z",
+      "cover_url": "https://git-quest.start.ng/cover.png?v=1792265250",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "xp",
+          "label": "Total XP",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "worlds",
+          "label": "Worlds cleared",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "gems",
+          "label": "Gems",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "secrets",
+          "label": "Secret missions",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 9,
+      "hidden": null
+    },
+    {
+      "name": "flood-rise",
+      "url": "https://flood-rise.start.ng",
+      "repo_url": "https://github.com/FottyEight/flood-rise",
+      "by": "Josh",
+      "updated_at": "2026-10-27T12:10:55.455093Z",
+      "cover_url": "https://flood-rise.start.ng/cover.png?v=1792182323",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "height",
+          "label": "Height (m)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "sachets",
+          "label": "Pure water sachets",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "along",
+      "url": "https://along.start.ng",
+      "repo_url": "https://github.com/Yolanda-Amos/along-abuja-taxi",
+      "by": "Yolanda",
+      "updated_at": "2026-10-27T12:10:56.008882Z",
+      "cover_url": "https://along.start.ng/cover.png?v=1792184663",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "fares",
+          "label": "Fares earned (₦)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "passengers",
+          "label": "Passengers",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "city-hustle-lagos",
+      "url": "https://city-hustle-lagos.start.ng",
+      "repo_url": "https://github.com/hilzagu/city-hustle-lagos",
+      "by": "Daniel",
+      "updated_at": "2026-10-27T12:10:56.623452Z",
+      "cover_url": "https://city-hustle-lagos.start.ng/cover.png?v=1792181628",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "earned",
+          "label": "Total ₦ earned",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "startng-city-dash",
+      "url": "https://startng-city-dash.start.ng",
+      "repo_url": "https://github.com/umeokeuo16111-tech/startng-city-dash",
+      "by": "Zee",
+      "updated_at": "2026-10-27T13:11:00.032742Z",
+      "cover_url": "https://startng-city-dash.start.ng/cover.png?v=1792356416",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "distance",
+          "label": "Distance (m)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "coins",
+          "label": "Coins",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "star-runner-3d",
+      "url": "https://star-runner-3d.start.ng",
+      "repo_url": "https://github.com/MAYOR-001-star/STAR-RUNNER-3D",
+      "by": "mayowa",
+      "updated_at": "2026-10-27T13:11:00.626159Z",
+      "cover_url": "https://star-runner-3d.start.ng/cover.png?v=1792178400",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "distance",
+          "label": "Distance (m)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "stars",
+          "label": "Stars collected",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "wheelie-wahala",
+      "url": "https://wheelie-wahala.start.ng",
+      "repo_url": "https://github.com/SamuelOshin/wheelie-wahala",
+      "by": "bobbysam",
+      "updated_at": "2026-10-27T13:11:01.403051Z",
+      "cover_url": "https://wheelie-wahala.start.ng/cover.png?v=1792525758",
+      "description": "A 3D stunt bike racer for start.ng. Flip, loop and race across the desert as your own start.ng character.",
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "stars",
+          "label": "Stars",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "flip_score",
+          "label": "Best flip score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "flips",
+          "label": "Lifetime flips",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "time",
+          "label": "Total time",
+          "order": "lowest",
+          "format": "time"
+        }
+      ],
+      "plays": 9,
+      "hidden": null
+    },
+    {
+      "name": "mama-put-rush",
+      "url": "https://mama-put-rush.start.ng",
+      "repo_url": "https://github.com/venson01/mama-put-rush",
+      "by": "Stephen",
+      "updated_at": "2026-10-27T13:11:01.981842Z",
+      "cover_url": "https://mama-put-rush.start.ng/cover.png?v=1792500751",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "days",
+          "label": "Days cleared",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "naira",
+          "label": "Naira earned",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 5,
+      "hidden": null
+    },
+    {
+      "name": "pulse-runner",
+      "url": "https://pulse-runner.start.ng",
+      "repo_url": "https://github.com/DebbyAngel/pulse-runner-coin-rush",
+      "by": "Pulse Analytics",
+      "updated_at": "2026-10-27T13:11:02.490581Z",
+      "cover_url": "https://pulse-runner.start.ng/cover.png?v=1792268851",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "glide",
+      "url": "https://glide.start.ng",
+      "repo_url": "https://github.com/MUFTIATBAKARE/glide",
+      "by": "dev_elixir",
+      "updated_at": "2026-10-27T14:11:06.527376Z",
+      "cover_url": "https://glide.start.ng/cover.png?v=1792195567",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "distance",
+          "label": "Distance (m)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "packets",
+          "label": "Packets Routed",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "startverse-neon-rush",
+      "url": "https://startverse-neon-rush.start.ng",
+      "repo_url": "https://github.com/dicodedev/startverse-neon-rush",
+      "by": "Divine",
+      "updated_at": "2026-10-27T14:11:07.290222Z",
+      "cover_url": "https://startverse-neon-rush.start.ng/cover.png?v=1792224609",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "distance",
+          "label": "Metres run",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "shards",
+          "label": "Shards",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "survived",
+          "label": "Survived",
+          "order": "lowest",
+          "format": "time"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "3d-coin-collector",
+      "url": "https://3d-coin-collector.start.ng",
+      "repo_url": "https://github.com/Pleasure323-star/3d-coin-collector",
+      "by": "Pleasure",
+      "updated_at": "2026-10-27T14:11:07.961245Z",
+      "cover_url": "https://3d-coin-collector.start.ng/cover.png?v=1792184679",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "orb-temple",
+      "url": "https://orb-temple.start.ng",
+      "repo_url": "https://github.com/Aphoe4x/orb-temple",
+      "by": "aphoe",
+      "updated_at": "2026-10-27T14:11:08.651393Z",
+      "cover_url": "https://orb-temple.start.ng/startng-cover.webp?v=1792174705",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "distance",
+          "label": "Distance (m)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "coins",
+          "label": "Coins",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "go-slow-danfo",
+      "url": "https://go-slow-danfo.start.ng",
+      "repo_url": "https://github.com/Oyetokeanu/go-slow-danfo",
+      "by": "Oyetoke",
+      "updated_at": "2026-10-27T14:11:09.293442Z",
+      "cover_url": "https://go-slow-danfo.start.ng/cover.png?v=1792195568",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "passengers",
+          "label": "Passengers carried",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "distance",
+          "label": "Metres driven",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "neondrift",
+      "url": "https://neondrift.start.ng",
+      "repo_url": "https://github.com/iraOEA/neon-drift",
+      "by": "Ezekiel",
+      "updated_at": "2026-10-27T15:11:12.839191Z",
+      "cover_url": "https://neondrift.start.ng/cover.png?v=1792170030",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "distance",
+          "label": "Distance (m)",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 6,
+      "hidden": null
+    },
+    {
+      "name": "arcade-hub",
+      "url": "https://arcade-hub.start.ng",
+      "repo_url": "https://github.com/hbiit/arcade-hub",
+      "by": "HB",
+      "updated_at": "2026-10-27T15:11:13.710638Z",
+      "cover_url": "https://arcade-hub.start.ng/cover.png?v=1792196205",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Top Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "wins",
+          "label": "Matches Won",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "oven-rush",
+      "url": "https://oven-rush.start.ng",
+      "repo_url": "https://github.com/Hassanat-t/oven-rush",
+      "by": "Hassanat",
+      "updated_at": "2026-10-27T15:11:14.283497Z",
+      "cover_url": "https://oven-rush.start.ng/cover.png?v=1792168355",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "orders",
+          "label": "Orders served",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "coin-dash-arena",
+      "url": "https://coin-dash-arena.start.ng",
+      "repo_url": "https://github.com/Ekekwecharles/coin-dash-arena",
+      "by": "snow",
+      "updated_at": "2026-10-27T15:11:15.145909Z",
+      "cover_url": "https://coin-dash-arena.start.ng/cover.png?v=1792395269",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "coins",
+          "label": "Coins",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "survived",
+          "label": "Survived",
+          "order": "highest",
+          "format": "time"
+        }
+      ],
+      "plays": 5,
+      "hidden": null
+    },
+    {
+      "name": "iso-scrap",
+      "url": "https://iso-scrap.start.ng",
+      "repo_url": "https://github.com/Iampeace001/iso-scrap-game",
+      "by": "Abdulmuiz",
+      "updated_at": "2026-10-27T15:11:15.944854Z",
+      "cover_url": "https://iso-scrap.start.ng/cover.png?v=1792165655",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Salvage score",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "orbit-run",
+      "url": "https://orbit-run.start.ng",
+      "repo_url": "https://github.com/Mariahnikee/orbit-run",
+      "by": "Nike",
+      "updated_at": "2026-10-27T16:11:22.849263Z",
+      "cover_url": "https://orbit-run.start.ng/cover.png?v=1792173795",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Best score",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "dusk-stack",
+      "url": "https://dusk-stack.start.ng",
+      "repo_url": "https://github.com/Fahleh/dusk-stack",
+      "by": "Eddy",
+      "updated_at": "2026-10-27T16:11:23.550605Z",
+      "cover_url": "https://dusk-stack.start.ng/cover.png?v=1792162511",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "floors",
+          "label": "Floors",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "perfects",
+          "label": "Perfect drops",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "coconut-dodge",
+      "url": "https://coconut-dodge.start.ng",
+      "repo_url": "https://github.com/flawrrz/coconut-dodge",
+      "by": "Fawazbky",
+      "updated_at": "2026-10-27T16:11:24.162021Z",
+      "cover_url": "https://coconut-dodge.start.ng/cover.png?v=1792930775",
+      "description": "The palms are dropping coconuts. Dodge them as your own start.ng character, chain coins for x2 and x3, and survive as long as you can.",
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "coins",
+          "label": "Coins caught",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "survived",
+          "label": "Time survived",
+          "order": "highest",
+          "format": "time"
+        }
+      ],
+      "plays": 7,
+      "hidden": null
+    },
+    {
+      "name": "alley-velocity",
+      "url": "https://alley-velocity.start.ng",
+      "repo_url": "https://github.com/jenniferamanze/alley-velocity",
+      "by": "Monarch",
+      "updated_at": "2026-10-27T16:11:24.780502Z",
+      "cover_url": "https://alley-velocity.start.ng/cover.png?v=1792166516",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "distance",
+          "label": "Distance (m)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "coins",
+          "label": "Coins",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "lagos-crossing",
+      "url": "https://lagos-crossing.start.ng",
+      "repo_url": "https://github.com/seniormanvic419-netizen/lagos-crossing",
+      "by": "Senior",
+      "updated_at": "2026-10-27T16:11:26.103788Z",
+      "cover_url": "https://lagos-crossing.start.ng/cover.png?v=1792417086",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "rows",
+          "label": "Rows crossed",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "coins",
+          "label": "Naira coins",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "gidi-hop",
+      "url": "https://gidi-hop.start.ng",
+      "repo_url": "https://github.com/Cyrus-11/gidi-hop",
+      "by": "Oluwayoyinsola",
+      "updated_at": "2026-10-27T18:13:30.704284Z",
+      "cover_url": "https://gidi-hop.start.ng/cover.png?v=1792184660",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "hops",
+          "label": "Hops",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "coins",
+          "label": "₦ Coins",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "neon-drift",
+      "url": "https://neon-drift.start.ng",
+      "repo_url": "https://github.com/miracleette-lab/NeonDrift",
+      "by": "Miracle",
+      "updated_at": "2026-10-27T18:13:31.255760Z",
+      "cover_url": "https://neon-drift.start.ng/cover.png?v=1792154065",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "distance",
+          "label": "Distance",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "shards",
+          "label": "Shards",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "glitter-rain",
+      "url": "https://glitter-rain.start.ng",
+      "repo_url": "https://github.com/AMercy-lab/Jollof-Rain-Game",
+      "by": "Mercy",
+      "updated_at": "2026-10-27T18:13:32.018714Z",
+      "cover_url": "https://glitter-rain.start.ng/cover.png?v=1792159179",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "points",
+          "label": "Sparkle points",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "diamonds",
+          "label": "Diamonds caught",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "okada-dodge",
+      "url": "https://okada-dodge.start.ng",
+      "repo_url": "https://github.com/abaaqi/okada-dodge",
+      "by": "Abdul-Baaqi",
+      "updated_at": "2026-10-27T18:13:32.663911Z",
+      "cover_url": "https://okada-dodge.start.ng/cover.png?v=1792153623",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "coins",
+          "label": "Coins collected",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "time",
+          "label": "Time survived",
+          "order": "highest",
+          "format": "time"
+        }
+      ],
+      "plays": 5,
+      "hidden": null
+    },
+    {
+      "name": "cybertron-runner",
+      "url": "https://cybertron-runner.start.ng",
+      "repo_url": "https://github.com/Nnachijoy/cybertron-threejs-game",
+      "by": "Nnachi",
+      "updated_at": "2026-10-27T18:13:34.458273Z",
+      "cover_url": "https://cybertron-runner.start.ng/cover.png?v=1792154996",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "coins",
+          "label": "Coins",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "streetpk-naija",
+      "url": "https://streetpk-naija.start.ng",
+      "repo_url": "https://github.com/AbdKabeer1/naija-penalty",
+      "by": "Salako",
+      "updated_at": "2026-10-27T19:13:38.073553Z",
+      "cover_url": "https://streetpk-naija.start.ng/cover.png?v=1792170244",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "goals",
+          "label": "Penalties scored",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "saves",
+          "label": "Penalties saved",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "sumo-bump",
+      "url": "https://sumo-bump.start.ng",
+      "repo_url": "https://github.com/sparklynjewel/sumo-bump",
+      "by": "Mo-Zoe",
+      "updated_at": "2026-10-27T19:13:38.565244Z",
+      "cover_url": "https://sumo-bump.start.ng/cover.png?v=1792152478",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "rounds",
+          "label": "Rounds won",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "knockouts",
+          "label": "Knockouts",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 6,
+      "hidden": null
+    },
+    {
+      "name": "sky-hopper",
+      "url": "https://sky-hopper.start.ng",
+      "repo_url": "https://github.com/joshua-emmanuel/sky-hopper",
+      "by": "Joshua",
+      "updated_at": "2026-10-27T19:13:39.159588Z",
+      "cover_url": "https://sky-hopper.start.ng/cover.png?v=1792362423",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 6,
+      "hidden": null
+    },
+    {
+      "name": "balloon-funride",
+      "url": "https://balloon-funride.start.ng",
+      "repo_url": "https://github.com/agadscodes/balloon-funride",
+      "by": "Agada",
+      "updated_at": "2026-10-27T19:13:39.799547Z",
+      "cover_url": "https://balloon-funride.start.ng/cover.png?v=1792155583",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "distance",
+          "label": "Meters Flown",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "coins",
+          "label": "Coins Collected",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "gem-rush",
+      "url": "https://gem-rush.start.ng",
+      "repo_url": "https://github.com/Temmyactive01/gem-rush",
+      "by": "Temitope",
+      "updated_at": "2026-10-27T19:13:40.358669Z",
+      "cover_url": "https://gem-rush.start.ng/cover.png?v=1792151285",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "gems",
+          "label": "Gems collected",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "neon-drift-arcade",
+      "url": "https://neon-drift-arcade.start.ng",
+      "repo_url": "https://github.com/covenantudofe-creator/neon-drift-arcade",
+      "by": "Covenant",
+      "updated_at": "2026-10-27T20:13:43.458917Z",
+      "cover_url": "https://neon-drift-arcade.start.ng/cover.png?v=1792154842",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "distance",
+          "label": "Distance (m)",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "sparks",
+          "label": "Sparks",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "treasure-isle",
+      "url": "https://treasure-isle.start.ng",
+      "repo_url": "https://github.com/irfat-coder/treasure-isle",
+      "by": "Irfat",
+      "updated_at": "2026-10-27T20:13:44.063921Z",
+      "cover_url": "https://treasure-isle.start.ng/cover.png?v=1792150318",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "treasures",
+          "label": "Treasures",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "coins",
+          "label": "Coins",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "time",
+          "label": "Time",
+          "order": "lowest",
+          "format": "time"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "danfo",
+      "url": "https://danfo.start.ng",
+      "repo_url": "https://github.com/kaktech/danfo",
+      "by": "Khalif",
+      "updated_at": "2026-10-27T20:13:44.647147Z",
+      "cover_url": "https://danfo.start.ng/cover.webp?v=1792147856",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "naira",
+          "label": "Naira earned",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "passengers",
+          "label": "Passengers delivered",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "secrets",
+          "label": "Secrets found",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 5,
+      "hidden": null
+    },
+    {
+      "name": "cyber-slash",
+      "url": "https://cyber-slash.start.ng",
+      "repo_url": "https://github.com/Goodnessmbakara/cyber-slash",
+      "by": "Goodness",
+      "updated_at": "2026-10-27T20:13:45.170454Z",
+      "cover_url": "https://cyber-slash.start.ng/cover.png?v=1792147777",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "High score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "slashes",
+          "label": "Drones slashed",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "distance",
+          "label": "Metres run",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "naija-penalty",
+      "url": "https://naija-penalty.start.ng",
+      "repo_url": "https://github.com/ObiFaith/naija-penalty",
+      "by": "Obi",
+      "updated_at": "2026-10-27T20:13:45.783081Z",
+      "cover_url": "https://naija-penalty.start.ng/cover.png?v=1792149447",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "wins",
+          "label": "Shootouts Won",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "goals",
+          "label": "Goals Scored",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "saves",
+          "label": "Saves Made",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "naira-run",
+      "url": "https://naira-run.start.ng",
+      "repo_url": "https://github.com/Oluwalayomi-9082/Naria-Run",
+      "by": "Oluwalayomi",
+      "updated_at": "2026-10-27T23:15:51.289283Z",
+      "cover_url": "https://naira-run.start.ng/cover.png?v=1792159188",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "distance",
+          "label": "Metres run",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "coins",
+          "label": "Coins collected",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "arrow-escape",
+      "url": "https://arrow-escape.start.ng",
+      "repo_url": "https://github.com/irfat-coder/arrow-escape",
+      "by": "Irfat",
+      "updated_at": "2026-10-27T23:15:51.798728Z",
+      "cover_url": "https://arrow-escape.start.ng/cover.png?v=1792173780",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "level",
+          "label": "Levels cleared",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 5,
+      "hidden": null
+    },
+    {
+      "name": "forest-hunter",
+      "url": "https://forest-hunter.start.ng",
+      "repo_url": "https://github.com/Tbrainyz/Forest-Hunter",
+      "by": "Tbrainyz",
+      "updated_at": "2026-10-27T23:15:52.298129Z",
+      "cover_url": "https://forest-hunter.start.ng/cover.png?v=1792673932",
+      "description": "Scope the forest, identify the animals, and bag the mission target before time or ammo runs out. Spare the protected wolves.",
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Total score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "level",
+          "label": "Level reached",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 8,
+      "hidden": null
+    },
+    {
+      "name": "the-hooded-swordsman",
+      "url": "https://the-hooded-swordsman.start.ng",
+      "repo_url": "https://github.com/dav3exe/the-hooded-swordsman",
+      "by": "Dave",
+      "updated_at": "2026-10-27T23:15:52.912033Z",
+      "cover_url": "https://the-hooded-swordsman.start.ng/startng-cover.webp?v=1792142552",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "waves",
+          "label": "Waves survived",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "kills",
+          "label": "Zombies slain",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "lagos-run",
+      "url": "https://lagos-run.start.ng",
+      "repo_url": "https://github.com/mjayamaj/lagos-run",
+      "by": "Enaye",
+      "updated_at": "2026-10-27T23:15:53.647811Z",
+      "cover_url": "https://lagos-run.start.ng/cover.png?v=1792202832",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "dodges",
+          "label": "Blocks Dodged",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "distance",
+          "label": "Metres Run",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "passengers",
+          "label": "Passengers",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "naira",
+          "label": "Naira Earned",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "finding-mama",
+      "url": "https://finding-mama.start.ng",
+      "repo_url": "https://github.com/Harrylever/finding-mama",
+      "by": "Harrylever",
+      "updated_at": "2026-10-16T07:55:58.242978Z",
+      "cover_url": "https://finding-mama.start.ng/cover.png?v=1792137358",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "keepsakes",
+          "label": "Keepsakes found",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "time",
+          "label": "Time to find Mama",
+          "order": "lowest",
+          "format": "time"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "ghost-shift",
+      "url": "https://ghost-shift.start.ng",
+      "repo_url": "https://github.com/Oluwaseyifunmixx/HNG-ghost-shift-game",
+      "by": "Testing",
+      "updated_at": "2026-10-16T07:29:19.699324Z",
+      "cover_url": "https://ghost-shift.start.ng/cover.png?v=1792135759",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "mango-rush",
+      "url": "https://mango-rush.start.ng",
+      "repo_url": "https://github.com/TwajiesHub/mango-rush",
+      "by": "Bonnke",
+      "updated_at": "2026-10-26T14:32:06.309303Z",
+      "cover_url": "https://mango-rush.start.ng/startng-cover.webp?v=1792309989",
+      "description": "Mango Rush: ride the mango barge down the Lagos lagoon. Catch mangoes, dodge coconuts, last until midnight. A start.ng game.",
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "survived",
+          "label": "Survived",
+          "order": "highest",
+          "format": "time"
+        },
+        {
+          "key": "mangoes",
+          "label": "Mangoes caught",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "owambe",
+      "url": "https://owambe.start.ng",
+      "repo_url": "https://github.com/davik4life/owanbe",
+      "by": "Victor",
+      "updated_at": "2026-10-16T06:08:09.170123Z",
+      "cover_url": "https://owambe.start.ng/cover.png?v=1792130889",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "points",
+          "label": "Points",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "best_combo",
+          "label": "Best combo",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 4,
+      "hidden": null
+    },
+    {
+      "name": "market-dash",
+      "url": "https://market-dash.start.ng",
+      "repo_url": "https://github.com/Mickyhill/market-dash",
+      "by": "Michael Churchill",
+      "updated_at": "2026-10-16T10:58:18.714007Z",
+      "cover_url": "https://market-dash.start.ng/cover.png?v=1792148298",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "coins",
+          "label": "Coins",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "coin-catcher",
+      "url": "https://coin-catcher.start.ng",
+      "repo_url": "https://github.com/Edacynthia/coin-catcher",
+      "by": "Cynthy",
+      "updated_at": "2026-10-16T03:03:42.745898Z",
+      "cover_url": "https://coin-catcher.start.ng/cover.png?v=1792119822",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "streak",
+          "label": "Best streak",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "downshaft",
+      "url": "https://downshaft.start.ng",
+      "repo_url": "https://github.com/themanprince/downshaft",
+      "by": "Prince",
+      "updated_at": "2026-10-16T02:52:21.539451Z",
+      "cover_url": "https://downshaft.start.ng/cover.png?v=1792119141",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "floors",
+          "label": "Deepest floor",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "time",
+          "label": "Time survived",
+          "order": "highest",
+          "format": "time"
+        }
+      ],
+      "plays": 5,
+      "hidden": null
+    },
+    {
+      "name": "dead-signal",
+      "url": "https://dead-signal.start.ng",
+      "repo_url": "https://github.com/Benumoh/DEAD-SIGNAL",
+      "by": "Benjamin",
+      "updated_at": "2026-10-17T13:23:25.042412Z",
+      "cover_url": "https://dead-signal.start.ng/cover.png?v=1792243405",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "orb-rush",
+      "url": "https://orb-rush.start.ng",
+      "repo_url": "https://github.com/OL4M1D3/orb-rush",
+      "by": "Muhammed",
+      "updated_at": "2026-10-16T02:19:32.667170Z",
+      "cover_url": "https://orb-rush.start.ng/cover.png?v=1792117172",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "orbs",
+          "label": "Orbs collected",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 2,
+      "hidden": null
+    },
+    {
+      "name": "hangout",
+      "url": "https://hangout.start.ng",
+      "repo_url": "https://github.com/Blackburn0/startng-hangout",
+      "by": "start.ng",
+      "updated_at": "2026-10-15T23:53:20.633438Z",
+      "cover_url": null,
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 57,
+      "hidden": null
+    },
+    {
+      "name": "suya-catcher",
+      "url": "https://suya-catcher.start.ng",
+      "repo_url": "https://github.com/Vivian-04/suya-catcher",
+      "by": "Vivian",
+      "updated_at": "2026-10-15T23:22:49.995600Z",
+      "cover_url": "https://suya-catcher.start.ng/startng-cover.webp?v=1792106569",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "score",
+          "label": "Score",
+          "order": "highest",
+          "format": "number"
+        }
+      ],
+      "plays": 5,
+      "hidden": null
+    },
+    {
+      "name": "vault-of-yankari",
+      "url": "https://vault-of-yankari.start.ng",
+      "repo_url": "https://github.com/Amal-Salam/Vault-Of-Yankari",
+      "by": "Lanfear",
+      "updated_at": "2026-10-15T19:23:20.525415Z",
+      "cover_url": "https://vault-of-yankari.start.ng/startng-cover.webp?v=1792092200",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 3,
+      "hidden": null
+    },
+    {
+      "name": "relic-hunter",
+      "url": "https://relic-hunter.start.ng",
+      "repo_url": "https://github.com/Chloetrini/relic-hunter",
+      "by": "Chloe",
+      "updated_at": "2026-10-16T09:56:39.312138Z",
+      "cover_url": "https://relic-hunter.start.ng/startng-cover.webp?v=1792143190",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": [
+        {
+          "key": "gems",
+          "label": "Gems",
+          "order": "highest",
+          "format": "number"
+        },
+        {
+          "key": "time",
+          "label": "Time",
+          "order": "lowest",
+          "format": "time"
+        }
+      ],
+      "plays": 6,
+      "hidden": null
+    },
+    {
+      "name": "lanedash",
+      "url": "https://lanedash.start.ng",
+      "repo_url": "https://github.com/Blackburn0/HNG-Game",
+      "by": "Hamzat",
+      "updated_at": "2026-10-15T17:38:18.413227Z",
+      "cover_url": "https://lanedash.start.ng/startng-cover.webp?v=1792085898",
+      "description": null,
+      "update_problem": null,
+      "checked_at": null,
+      "live_commit": null,
+      "updates_paused_until": null,
+      "leaderboard": null,
+      "plays": 4,
+      "hidden": null
+    }
+  ],
+  "categories": [
+    {
+      "slug": "endless-runners",
+      "label": "Endless runners",
+      "count": 38
+    },
+    {
+      "slug": "racing-and-driving",
+      "label": "Racing and driving",
+      "count": 14
+    },
+    {
+      "slug": "shooting-and-action",
+      "label": "Shooting and action",
+      "count": 12
+    },
+    {
+      "slug": "platformers",
+      "label": "Platformers",
+      "count": 13
+    },
+    {
+      "slug": "brainy-games",
+      "label": "Brainy games",
+      "count": 25
+    },
+    {
+      "slug": "board-and-card",
+      "label": "Board and card",
+      "count": 9
+    },
+    {
+      "slug": "catch-and-dodge",
+      "label": "Catch and dodge",
+      "count": 29
+    },
+    {
+      "slug": "coin-collecting",
+      "label": "Coin collecting",
+      "count": 44
+    },
+    {
+      "slug": "survival",
+      "label": "Survival",
+      "count": 10
+    },
+    {
+      "slug": "football-and-sports",
+      "label": "Football and sports",
+      "count": 5
+    },
+    {
+      "slug": "simulation-and-management",
+      "label": "Simulation and management",
+      "count": 10
+    },
+    {
+      "slug": "nigerian-themed",
+      "label": "Nigerian themed",
+      "count": 43
+    },
+    {
+      "slug": "lagos",
+      "label": "Lagos",
+      "count": 24
+    },
+    {
+      "slug": "markets-and-street-life",
+      "label": "Markets and street life",
+      "count": 9
+    },
+    {
+      "slug": "food-and-cooking",
+      "label": "Food and cooking",
+      "count": 11
+    },
+    {
+      "slug": "space-and-sci-fi",
+      "label": "Space and sci-fi",
+      "count": 9
+    },
+    {
+      "slug": "neon-and-cyberpunk",
+      "label": "Neon and cyberpunk",
+      "count": 17
+    },
+    {
+      "slug": "fantasy-and-magic",
+      "label": "Fantasy and magic",
+      "count": 5
+    },
+    {
+      "slug": "ancient-ruins-and-treasure",
+      "label": "Ancient ruins and treasure",
+      "count": 8
+    },
+    {
+      "slug": "horror-and-spooky",
+      "label": "Horror and spooky",
+      "count": 3
+    },
+    {
+      "slug": "cosy-and-relaxing",
+      "label": "Cosy and relaxing",
+      "count": 4
+    },
+    {
+      "slug": "educational",
+      "label": "Educational",
+      "count": 6
+    },
+    {
+      "slug": "words-and-reading",
+      "label": "Words and reading",
+      "count": 4
+    },
+    {
+      "slug": "coding-and-tech",
+      "label": "Coding and tech",
+      "count": 5
+    },
+    {
+      "slug": "with-friends",
+      "label": "With friends",
+      "count": 8
+    },
+    {
+      "slug": "for-a-class-or-cohort",
+      "label": "For a class or a cohort",
+      "count": 3
+    },
+    {
+      "slug": "two-player-classics",
+      "label": "Two-player classics",
+      "count": 10
+    },
+    {
+      "slug": "five-minute-fun",
+      "label": "5-minute fun",
+      "count": 21
+    },
+    {
+      "slug": "3d-games",
+      "label": "3D games",
+      "count": 88
+    },
+    {
+      "slug": "web-games",
+      "label": "Web games",
+      "count": 189
+    },
+    {
+      "slug": "browser-games",
+      "label": "Browser games",
+      "count": 189
+    },
+    {
+      "slug": "free-online-games",
+      "label": "Free online games",
+      "count": 189
+    },
+    {
+      "slug": "html5-games",
+      "label": "HTML5 games",
+      "count": 189
+    }
+  ],
+  "category_games": {
+    "endless-runners": [
+      "agege-rush",
+      "alley-velocity",
+      "balloon-funride",
+      "cloud-courier",
+      "coin-dash-runner",
+      "cosmic-dash",
+      "cyber-slash",
+      "cybertron-runner",
+      "ember-dash",
+      "glam-dash",
+      "glide",
+      "horsebound-endless-derby",
+      "jemi-game-arcade",
+      "lagos-bike-rush",
+      "lagos-market-run",
+      "lanedash",
+      "mango-rush-beta",
+      "naira-run",
+      "neon-drift",
+      "neondrift",
+      "neondrift-arcade",
+      "onithsa-market-run",
+      "orbit-run",
+      "orbital-run",
+      "pulse-runner",
+      "relic-rush-3d",
+      "robot-dodge",
+      "rooftop-rush",
+      "salone-run",
+      "star-dash",
+      "star-runner-3d",
+      "startng-city-dash",
+      "startverse-neon-rush",
+      "style-sprint",
+      "temple-runner",
+      "tesla-skyrun",
+      "volcano",
+      "zedu-dash"
+    ],
+    "racing-and-driving": [
+      "alley-velocity",
+      "along",
+      "buggy-bash-3d",
+      "circuit-racer",
+      "danfo",
+      "dead-signal",
+      "go-slow-danfo",
+      "lagos-bike-rush",
+      "lagos-hustle",
+      "lagos-run",
+      "ludo",
+      "sharp-sharp",
+      "turbo-race",
+      "wheelie-wahala"
+    ],
+    "shooting-and-action": [
+      "cyber-slash",
+      "danfo-defense",
+      "forest-hunter",
+      "inkbreak",
+      "kingpin-arena",
+      "nightfall-arena",
+      "relic-hunter",
+      "shard-survival",
+      "sky-patrol",
+      "sumo-bump",
+      "suomi-sniper",
+      "the-hooded-swordsman"
+    ],
+    "platformers": [
+      "downshaft",
+      "dreamy-lass",
+      "echo-world-game",
+      "flood-rise",
+      "gem-isle",
+      "lantern-isles",
+      "platformer-hopper",
+      "portal-pals",
+      "relic-hunter",
+      "sky-hopper",
+      "skybund",
+      "splash-course",
+      "whimsy-wick"
+    ],
+    "brainy-games": [
+      "agent-protocol",
+      "arrow-escape",
+      "ayo-arena",
+      "bingo",
+      "bloom-circuit",
+      "danfo-make-way",
+      "echo-grid-dan",
+      "echo-world-game",
+      "follow-follow",
+      "ghost-shift",
+      "harrington-mystery",
+      "junction-spirit",
+      "maths-escape",
+      "naija-drafts",
+      "naija-roots",
+      "nepa-light-up-lagos",
+      "pick-me",
+      "quiz",
+      "riftsync",
+      "suwe",
+      "testing-player-pick-me",
+      "the-lost-library",
+      "treasure-isle",
+      "word-market",
+      "zobo-sort"
+    ],
+    "board-and-card": [
+      "ayo",
+      "ayo-arena",
+      "bingo",
+      "ile-ere",
+      "jackpot",
+      "ludo",
+      "naija-drafts",
+      "suwe",
+      "whot"
+    ],
+    "catch-and-dodge": [
+      "bounce-game",
+      "bug-escape",
+      "coconut-dodge",
+      "coin-catcher",
+      "coin-dash-arena",
+      "coin-rush",
+      "flappy-run",
+      "flying-human",
+      "gem-dash",
+      "gidi-hop",
+      "glitter-rain",
+      "jollof-catch",
+      "lagos-crossing",
+      "mango-rush",
+      "mango-rush-beta",
+      "market-rush-neon",
+      "neon-orchard",
+      "okada-dodge",
+      "orb-frenzy",
+      "perihelion",
+      "puff-puff-catch",
+      "rain-bucket",
+      "robot-dodge",
+      "sky-courier",
+      "star-catcher",
+      "star-dodge-by-jeffersdoherty",
+      "starfall-neon-survival",
+      "sunshade-dodger",
+      "suya-catcher"
+    ],
+    "coin-collecting": [
+      "3d-coin-collector",
+      "coconut-dodge",
+      "coin-catcher",
+      "coin-dash",
+      "coin-dash-arena",
+      "coin-dash-game",
+      "coin-dash-runner",
+      "coin-quest",
+      "coin-rush",
+      "coin-rush-3d",
+      "cosmic-dash",
+      "ember-dash",
+      "gem-dash",
+      "gem-isle",
+      "gem-rush",
+      "gidi-hop",
+      "glam-dash",
+      "jemi-game-arcade",
+      "lagos-crossing",
+      "lanedash",
+      "market-dash",
+      "murewa-gem-rush",
+      "naira-run",
+      "neon-drift",
+      "okada-dodge",
+      "orb-frenzy",
+      "orb-rush",
+      "orb-rush-mando",
+      "orbit-orchard",
+      "orbit-run",
+      "portal-pals",
+      "relic-rush",
+      "relic-rush-3d",
+      "rooftop-rush",
+      "sky-courier",
+      "sky-hopper",
+      "skybund",
+      "splash-course",
+      "star-sprint",
+      "startng-city-dash",
+      "temple-runner",
+      "volcano",
+      "whimsy-wick",
+      "zedu-dash"
+    ],
+    "survival": [
+      "bug-escape",
+      "coin-dash-arena",
+      "crowd-control",
+      "danfo-defense",
+      "dead-signal",
+      "downshaft",
+      "flood-rise",
+      "lagos-apocalypto",
+      "shard-survival",
+      "starfall-neon-survival"
+    ],
+    "football-and-sports": [
+      "cork-fc",
+      "naija-penalty",
+      "penalty-kings-3d",
+      "showball",
+      "streetpk-naija"
+    ],
+    "simulation-and-management": [
+      "along",
+      "budget-panic",
+      "city-hustle-lagos",
+      "danfo",
+      "job-hunt",
+      "junction-spirit",
+      "mama-put-rush",
+      "mami",
+      "oven-rush",
+      "sharp-sharp"
+    ],
+    "nigerian-themed": [
+      "agege-rush",
+      "along",
+      "ayo-arena",
+      "city-hustle-lagos",
+      "danfo",
+      "danfo-defense",
+      "danfo-make-way",
+      "flood-rise",
+      "gidi-hop",
+      "go-slow-danfo",
+      "ile-ere",
+      "jollof-catch",
+      "jollof-rush",
+      "jollof-rush-3d",
+      "lagos-apocalypto",
+      "lagos-bike-rush",
+      "lagos-crossing",
+      "lagos-hustle",
+      "lagos-market-run",
+      "lagos-run",
+      "mama-put-rush",
+      "mami",
+      "market-rush-neon",
+      "maths-escape",
+      "naija-drafts",
+      "naija-market-hustle",
+      "naija-penalty",
+      "naija-quickfire",
+      "naija-relic-hunter",
+      "naija-roots",
+      "naira-run",
+      "nepa-light-up-lagos",
+      "okada-dodge",
+      "onithsa-market-run",
+      "oven-rush",
+      "owambe",
+      "puff-puff-catch",
+      "rain-bucket",
+      "sharp-sharp",
+      "streetpk-naija",
+      "suwe",
+      "suya-catcher",
+      "vault-of-yankari"
+    ],
+    "lagos": [
+      "agege-rush",
+      "city-hustle-lagos",
+      "danfo",
+      "danfo-defense",
+      "danfo-make-way",
+      "dusk-stack",
+      "flood-rise",
+      "gidi-hop",
+      "go-slow-danfo",
+      "ile-ere",
+      "lagos-apocalypto",
+      "lagos-bike-rush",
+      "lagos-crossing",
+      "lagos-hustle",
+      "lagos-market-run",
+      "lagos-run",
+      "mama-put-rush",
+      "market-rush-neon",
+      "maths-escape",
+      "nepa-light-up-lagos",
+      "oven-rush",
+      "owambe",
+      "rain-bucket",
+      "sharp-sharp"
+    ],
+    "markets-and-street-life": [
+      "budget-panic",
+      "finding-mama",
+      "lagos-market-run",
+      "mami",
+      "market-dash",
+      "market-rush-neon",
+      "naija-market-hustle",
+      "okada-dodge",
+      "onithsa-market-run"
+    ],
+    "food-and-cooking": [
+      "budget-panic",
+      "dont-spill-the-soup",
+      "jollof-catch",
+      "jollof-rush",
+      "jollof-rush-3d",
+      "mama-put-rush",
+      "mami",
+      "mango-rush-beta",
+      "oven-rush",
+      "puff-puff-catch",
+      "suya-catcher"
+    ],
+    "space-and-sci-fi": [
+      "cosmic-dash",
+      "cosmic-surge",
+      "nebula-dash",
+      "perihelion",
+      "space-rescue",
+      "star-dash",
+      "star-dash-3d",
+      "star-dodge-by-jeffersdoherty",
+      "star-runner-3d"
+    ],
+    "neon-and-cyberpunk": [
+      "agent-protocol",
+      "cosmic-dash",
+      "cyber-slash",
+      "cyberpulse",
+      "danfo-defense",
+      "glide",
+      "iso-scrap",
+      "neon-brick-break",
+      "neon-drift",
+      "neon-drift-arcade",
+      "neon-orchard",
+      "neondrift",
+      "neondrift-arcade",
+      "quantum-breaker",
+      "starfall-neon-survival",
+      "startverse-neon-rush",
+      "turbo-race"
+    ],
+    "fantasy-and-magic": [
+      "dreamy-lass",
+      "git-quest",
+      "lantern-isles",
+      "the-lost-library",
+      "whimsy-wick"
+    ],
+    "ancient-ruins-and-treasure": [
+      "naija-relic-hunter",
+      "orb-temple",
+      "relic-hunter",
+      "relic-rush",
+      "relic-rush-3d",
+      "temple-runner",
+      "treasure-isle",
+      "vault-of-yankari"
+    ],
+    "horror-and-spooky": [
+      "dead-signal",
+      "ghost-on-the-loose",
+      "lagos-apocalypto"
+    ],
+    "cosy-and-relaxing": [
+      "bloom-circuit",
+      "dusk-stack",
+      "hangout",
+      "whimsy-wick"
+    ],
+    "educational": [
+      "git-quest",
+      "job-hunt",
+      "maths-escape",
+      "naija-roots",
+      "quiz",
+      "the-lost-library"
+    ],
+    "words-and-reading": [
+      "pick-me",
+      "testing-player-pick-me",
+      "the-lost-library",
+      "word-market"
+    ],
+    "coding-and-tech": [
+      "bug-escape",
+      "git-quest",
+      "ludo",
+      "quiz",
+      "whot"
+    ],
+    "with-friends": [
+      "arcade-hub",
+      "follow-follow",
+      "hangout",
+      "jackpot",
+      "orb-rush-mando",
+      "pick-me",
+      "star-dodge-by-jeffersdoherty",
+      "testing-player-pick-me"
+    ],
+    "for-a-class-or-cohort": [
+      "bingo",
+      "follow-follow",
+      "quiz"
+    ],
+    "two-player-classics": [
+      "ayo",
+      "ayo-arena",
+      "cork-fc",
+      "draughts",
+      "ile-ere",
+      "ludo",
+      "naija-drafts",
+      "pick-me",
+      "suwe",
+      "testing-player-pick-me"
+    ],
+    "five-minute-fun": [
+      "bounce-game",
+      "coconut-dodge",
+      "coin-rush-3d",
+      "flying-human",
+      "gem-dash",
+      "gem-rush",
+      "glitter-rain",
+      "jollof-catch",
+      "mango-rush-beta",
+      "market-dash",
+      "murewa-gem-rush",
+      "neon-brick-break",
+      "neon-orchard",
+      "orb-frenzy",
+      "orbit-orchard",
+      "perihelion",
+      "puff-puff-catch",
+      "star-catcher",
+      "star-dash",
+      "star-sprint",
+      "tower-stack"
+    ],
+    "3d-games": [
+      "3d-coin-collector",
+      "agege-rush",
+      "along",
+      "archery-master",
+      "arrow-escape",
+      "ayo-arena",
+      "balloon-funride",
+      "budget-panic",
+      "bug-escape",
+      "buggy-bash-3d",
+      "city-hustle-lagos",
+      "coin-catcher",
+      "coin-dash-arena",
+      "coin-rush",
+      "coin-rush-3d",
+      "cork-fc",
+      "cybertron-runner",
+      "danfo",
+      "danfo-make-way",
+      "dead-signal",
+      "downshaft",
+      "dusk-stack",
+      "flood-rise",
+      "forest-hunter",
+      "gem-dash",
+      "gem-isle",
+      "git-quest",
+      "hangout",
+      "harrington-mystery",
+      "horsebound-endless-derby",
+      "ile-ere",
+      "inkbreak",
+      "iso-scrap",
+      "jemi-game-arcade",
+      "job-hunt",
+      "jollof-rush-3d",
+      "lagos-bike-rush",
+      "lagos-hustle",
+      "lagos-market-run",
+      "lagos-run",
+      "lanedash",
+      "lantern-isles",
+      "mama-put-rush",
+      "mami",
+      "mango-rush",
+      "market-dash",
+      "murewa-gem-rush",
+      "naija-roots",
+      "naira-run",
+      "neondrift",
+      "nepa-light-up-lagos",
+      "nightfall-arena",
+      "okada-dodge",
+      "onithsa-market-run",
+      "orb-frenzy",
+      "orb-rush-mando",
+      "orbit-orchard",
+      "orbit-run",
+      "oven-rush",
+      "penalty-kings-3d",
+      "perihelion",
+      "quantum-breaker",
+      "rain-bucket",
+      "relic-hunter",
+      "relic-rush",
+      "relic-rush-3d",
+      "robot-dodge",
+      "rooftop-rush",
+      "salone-run",
+      "shard-survival",
+      "sharp-sharp",
+      "sky-hopper",
+      "skybund",
+      "sneaky-squad",
+      "splash-course",
+      "star-catcher",
+      "star-dash-3d",
+      "star-runner-3d",
+      "star-sprint",
+      "startng-city-dash",
+      "streetpk-naija",
+      "style-sprint",
+      "sumo-bump",
+      "suya-catcher",
+      "temple-runner",
+      "tower-tapper",
+      "treasure-isle",
+      "wheelie-wahala"
+    ],
+    "web-games": [
+      "3d-coin-collector",
+      "agege-rush",
+      "agent-protocol",
+      "alley-velocity",
+      "along",
+      "arcade-hub",
+      "archery-master",
+      "arrow-escape",
+      "ayo",
+      "ayo-arena",
+      "balloon-funride",
+      "bingo",
+      "bloom-circuit",
+      "boju-boju",
+      "bounce-game",
+      "budget-panic",
+      "bug-escape",
+      "buggy-bash-3d",
+      "bullseye-archery",
+      "circuit-racer",
+      "city-hustle-lagos",
+      "cloud-courier",
+      "coconut-dodge",
+      "coin-catcher",
+      "coin-dash",
+      "coin-dash-arena",
+      "coin-dash-game",
+      "coin-dash-runner",
+      "coin-quest",
+      "coin-rush",
+      "coin-rush-3d",
+      "connect-4",
+      "cork-fc",
+      "cosmic-dash",
+      "cosmic-surge",
+      "crowd-control",
+      "cyber-slash",
+      "cyberpulse",
+      "cybertron-runner",
+      "danfo",
+      "danfo-defense",
+      "danfo-make-way",
+      "dead-signal",
+      "dont-spill-the-soup",
+      "downshaft",
+      "draughts",
+      "dreamy-lass",
+      "dusk-stack",
+      "echo-grid-dan",
+      "echo-world-game",
+      "ember-dash",
+      "finding-mama",
+      "flappy-run",
+      "flood-rise",
+      "flying-human",
+      "follow-follow",
+      "forest-hunter",
+      "gem-dash",
+      "gem-isle",
+      "gem-rush",
+      "ghost-on-the-loose",
+      "ghost-shift",
+      "gidi-hop",
+      "git-quest",
+      "glam-dash",
+      "glide",
+      "glitter-rain",
+      "go-slow-danfo",
+      "hangout",
+      "harrington-mystery",
+      "horsebound-endless-derby",
+      "ile-ere",
+      "inkbreak",
+      "iso-scrap",
+      "jackpot",
+      "jemi-game-arcade",
+      "job-hunt",
+      "jollof-catch",
+      "jollof-rush",
+      "jollof-rush-3d",
+      "junction-spirit",
+      "kingpin-arena",
+      "lagos-apocalypto",
+      "lagos-bike-rush",
+      "lagos-crossing",
+      "lagos-hustle",
+      "lagos-legends-street-quest",
+      "lagos-market-run",
+      "lagos-run",
+      "lanedash",
+      "lantern-isles",
+      "ludo",
+      "mama-put-rush",
+      "mami",
+      "mango-rush",
+      "mango-rush-beta",
+      "market-dash",
+      "market-rush-neon",
+      "maths-escape",
+      "murewa-gem-rush",
+      "naija-drafts",
+      "naija-market-hustle",
+      "naija-penalty",
+      "naija-quickfire",
+      "naija-relic-hunter",
+      "naija-roots",
+      "naira-run",
+      "nebula-dash",
+      "neon-brick-break",
+      "neon-drift",
+      "neon-drift-arcade",
+      "neon-orchard",
+      "neondrift",
+      "neondrift-arcade",
+      "nepa-light-up-lagos",
+      "nightfall-arena",
+      "noir-detective",
+      "okada-dodge",
+      "onithsa-market-run",
+      "orb-frenzy",
+      "orb-rush",
+      "orb-rush-mando",
+      "orb-temple",
+      "orbit-orchard",
+      "orbit-run",
+      "orbital-run",
+      "oven-rush",
+      "owambe",
+      "penalty-kings-3d",
+      "perihelion",
+      "pick-me",
+      "platformer-hopper",
+      "portal-pals",
+      "puff-puff-catch",
+      "pulse-runner",
+      "quantum-breaker",
+      "quiz",
+      "rain-bucket",
+      "relic-hunter",
+      "relic-rush",
+      "relic-rush-3d",
+      "riftsync",
+      "robot-dodge",
+      "rooftop-rush",
+      "salone-run",
+      "shard-survival",
+      "sharp-sharp",
+      "showball",
+      "sky-courier",
+      "sky-hopper",
+      "sky-patrol",
+      "skybund",
+      "sneaky-squad",
+      "space-rescue",
+      "splash-course",
+      "star-catcher",
+      "star-dash",
+      "star-dash-3d",
+      "star-dodge-by-jeffersdoherty",
+      "star-runner-3d",
+      "star-sprint",
+      "starfall-neon-survival",
+      "startng-city-dash",
+      "startverse-neon-rush",
+      "streetpk-naija",
+      "style-sprint",
+      "sumo-bump",
+      "sunshade-dodger",
+      "suomi-sniper",
+      "suwe",
+      "suya-catcher",
+      "temple-runner",
+      "tesla-skyrun",
+      "testing-player-pick-me",
+      "the-hooded-swordsman",
+      "the-lost-library",
+      "tic-tac-toe",
+      "tower-stack",
+      "tower-tapper",
+      "treasure-isle",
+      "turbo-race",
+      "vault-of-yankari",
+      "volcano",
+      "wheelie-wahala",
+      "whimsy-wick",
+      "whot",
+      "word-market",
+      "zedu-dash",
+      "zobo-sort"
+    ],
+    "browser-games": [
+      "3d-coin-collector",
+      "agege-rush",
+      "agent-protocol",
+      "alley-velocity",
+      "along",
+      "arcade-hub",
+      "archery-master",
+      "arrow-escape",
+      "ayo",
+      "ayo-arena",
+      "balloon-funride",
+      "bingo",
+      "bloom-circuit",
+      "boju-boju",
+      "bounce-game",
+      "budget-panic",
+      "bug-escape",
+      "buggy-bash-3d",
+      "bullseye-archery",
+      "circuit-racer",
+      "city-hustle-lagos",
+      "cloud-courier",
+      "coconut-dodge",
+      "coin-catcher",
+      "coin-dash",
+      "coin-dash-arena",
+      "coin-dash-game",
+      "coin-dash-runner",
+      "coin-quest",
+      "coin-rush",
+      "coin-rush-3d",
+      "connect-4",
+      "cork-fc",
+      "cosmic-dash",
+      "cosmic-surge",
+      "crowd-control",
+      "cyber-slash",
+      "cyberpulse",
+      "cybertron-runner",
+      "danfo",
+      "danfo-defense",
+      "danfo-make-way",
+      "dead-signal",
+      "dont-spill-the-soup",
+      "downshaft",
+      "draughts",
+      "dreamy-lass",
+      "dusk-stack",
+      "echo-grid-dan",
+      "echo-world-game",
+      "ember-dash",
+      "finding-mama",
+      "flappy-run",
+      "flood-rise",
+      "flying-human",
+      "follow-follow",
+      "forest-hunter",
+      "gem-dash",
+      "gem-isle",
+      "gem-rush",
+      "ghost-on-the-loose",
+      "ghost-shift",
+      "gidi-hop",
+      "git-quest",
+      "glam-dash",
+      "glide",
+      "glitter-rain",
+      "go-slow-danfo",
+      "hangout",
+      "harrington-mystery",
+      "horsebound-endless-derby",
+      "ile-ere",
+      "inkbreak",
+      "iso-scrap",
+      "jackpot",
+      "jemi-game-arcade",
+      "job-hunt",
+      "jollof-catch",
+      "jollof-rush",
+      "jollof-rush-3d",
+      "junction-spirit",
+      "kingpin-arena",
+      "lagos-apocalypto",
+      "lagos-bike-rush",
+      "lagos-crossing",
+      "lagos-hustle",
+      "lagos-legends-street-quest",
+      "lagos-market-run",
+      "lagos-run",
+      "lanedash",
+      "lantern-isles",
+      "ludo",
+      "mama-put-rush",
+      "mami",
+      "mango-rush",
+      "mango-rush-beta",
+      "market-dash",
+      "market-rush-neon",
+      "maths-escape",
+      "murewa-gem-rush",
+      "naija-drafts",
+      "naija-market-hustle",
+      "naija-penalty",
+      "naija-quickfire",
+      "naija-relic-hunter",
+      "naija-roots",
+      "naira-run",
+      "nebula-dash",
+      "neon-brick-break",
+      "neon-drift",
+      "neon-drift-arcade",
+      "neon-orchard",
+      "neondrift",
+      "neondrift-arcade",
+      "nepa-light-up-lagos",
+      "nightfall-arena",
+      "noir-detective",
+      "okada-dodge",
+      "onithsa-market-run",
+      "orb-frenzy",
+      "orb-rush",
+      "orb-rush-mando",
+      "orb-temple",
+      "orbit-orchard",
+      "orbit-run",
+      "orbital-run",
+      "oven-rush",
+      "owambe",
+      "penalty-kings-3d",
+      "perihelion",
+      "pick-me",
+      "platformer-hopper",
+      "portal-pals",
+      "puff-puff-catch",
+      "pulse-runner",
+      "quantum-breaker",
+      "quiz",
+      "rain-bucket",
+      "relic-hunter",
+      "relic-rush",
+      "relic-rush-3d",
+      "riftsync",
+      "robot-dodge",
+      "rooftop-rush",
+      "salone-run",
+      "shard-survival",
+      "sharp-sharp",
+      "showball",
+      "sky-courier",
+      "sky-hopper",
+      "sky-patrol",
+      "skybund",
+      "sneaky-squad",
+      "space-rescue",
+      "splash-course",
+      "star-catcher",
+      "star-dash",
+      "star-dash-3d",
+      "star-dodge-by-jeffersdoherty",
+      "star-runner-3d",
+      "star-sprint",
+      "starfall-neon-survival",
+      "startng-city-dash",
+      "startverse-neon-rush",
+      "streetpk-naija",
+      "style-sprint",
+      "sumo-bump",
+      "sunshade-dodger",
+      "suomi-sniper",
+      "suwe",
+      "suya-catcher",
+      "temple-runner",
+      "tesla-skyrun",
+      "testing-player-pick-me",
+      "the-hooded-swordsman",
+      "the-lost-library",
+      "tic-tac-toe",
+      "tower-stack",
+      "tower-tapper",
+      "treasure-isle",
+      "turbo-race",
+      "vault-of-yankari",
+      "volcano",
+      "wheelie-wahala",
+      "whimsy-wick",
+      "whot",
+      "word-market",
+      "zedu-dash",
+      "zobo-sort"
+    ],
+    "free-online-games": [
+      "3d-coin-collector",
+      "agege-rush",
+      "agent-protocol",
+      "alley-velocity",
+      "along",
+      "arcade-hub",
+      "archery-master",
+      "arrow-escape",
+      "ayo",
+      "ayo-arena",
+      "balloon-funride",
+      "bingo",
+      "bloom-circuit",
+      "boju-boju",
+      "bounce-game",
+      "budget-panic",
+      "bug-escape",
+      "buggy-bash-3d",
+      "bullseye-archery",
+      "circuit-racer",
+      "city-hustle-lagos",
+      "cloud-courier",
+      "coconut-dodge",
+      "coin-catcher",
+      "coin-dash",
+      "coin-dash-arena",
+      "coin-dash-game",
+      "coin-dash-runner",
+      "coin-quest",
+      "coin-rush",
+      "coin-rush-3d",
+      "connect-4",
+      "cork-fc",
+      "cosmic-dash",
+      "cosmic-surge",
+      "crowd-control",
+      "cyber-slash",
+      "cyberpulse",
+      "cybertron-runner",
+      "danfo",
+      "danfo-defense",
+      "danfo-make-way",
+      "dead-signal",
+      "dont-spill-the-soup",
+      "downshaft",
+      "draughts",
+      "dreamy-lass",
+      "dusk-stack",
+      "echo-grid-dan",
+      "echo-world-game",
+      "ember-dash",
+      "finding-mama",
+      "flappy-run",
+      "flood-rise",
+      "flying-human",
+      "follow-follow",
+      "forest-hunter",
+      "gem-dash",
+      "gem-isle",
+      "gem-rush",
+      "ghost-on-the-loose",
+      "ghost-shift",
+      "gidi-hop",
+      "git-quest",
+      "glam-dash",
+      "glide",
+      "glitter-rain",
+      "go-slow-danfo",
+      "hangout",
+      "harrington-mystery",
+      "horsebound-endless-derby",
+      "ile-ere",
+      "inkbreak",
+      "iso-scrap",
+      "jackpot",
+      "jemi-game-arcade",
+      "job-hunt",
+      "jollof-catch",
+      "jollof-rush",
+      "jollof-rush-3d",
+      "junction-spirit",
+      "kingpin-arena",
+      "lagos-apocalypto",
+      "lagos-bike-rush",
+      "lagos-crossing",
+      "lagos-hustle",
+      "lagos-legends-street-quest",
+      "lagos-market-run",
+      "lagos-run",
+      "lanedash",
+      "lantern-isles",
+      "ludo",
+      "mama-put-rush",
+      "mami",
+      "mango-rush",
+      "mango-rush-beta",
+      "market-dash",
+      "market-rush-neon",
+      "maths-escape",
+      "murewa-gem-rush",
+      "naija-drafts",
+      "naija-market-hustle",
+      "naija-penalty",
+      "naija-quickfire",
+      "naija-relic-hunter",
+      "naija-roots",
+      "naira-run",
+      "nebula-dash",
+      "neon-brick-break",
+      "neon-drift",
+      "neon-drift-arcade",
+      "neon-orchard",
+      "neondrift",
+      "neondrift-arcade",
+      "nepa-light-up-lagos",
+      "nightfall-arena",
+      "noir-detective",
+      "okada-dodge",
+      "onithsa-market-run",
+      "orb-frenzy",
+      "orb-rush",
+      "orb-rush-mando",
+      "orb-temple",
+      "orbit-orchard",
+      "orbit-run",
+      "orbital-run",
+      "oven-rush",
+      "owambe",
+      "penalty-kings-3d",
+      "perihelion",
+      "pick-me",
+      "platformer-hopper",
+      "portal-pals",
+      "puff-puff-catch",
+      "pulse-runner",
+      "quantum-breaker",
+      "quiz",
+      "rain-bucket",
+      "relic-hunter",
+      "relic-rush",
+      "relic-rush-3d",
+      "riftsync",
+      "robot-dodge",
+      "rooftop-rush",
+      "salone-run",
+      "shard-survival",
+      "sharp-sharp",
+      "showball",
+      "sky-courier",
+      "sky-hopper",
+      "sky-patrol",
+      "skybund",
+      "sneaky-squad",
+      "space-rescue",
+      "splash-course",
+      "star-catcher",
+      "star-dash",
+      "star-dash-3d",
+      "star-dodge-by-jeffersdoherty",
+      "star-runner-3d",
+      "star-sprint",
+      "starfall-neon-survival",
+      "startng-city-dash",
+      "startverse-neon-rush",
+      "streetpk-naija",
+      "style-sprint",
+      "sumo-bump",
+      "sunshade-dodger",
+      "suomi-sniper",
+      "suwe",
+      "suya-catcher",
+      "temple-runner",
+      "tesla-skyrun",
+      "testing-player-pick-me",
+      "the-hooded-swordsman",
+      "the-lost-library",
+      "tic-tac-toe",
+      "tower-stack",
+      "tower-tapper",
+      "treasure-isle",
+      "turbo-race",
+      "vault-of-yankari",
+      "volcano",
+      "wheelie-wahala",
+      "whimsy-wick",
+      "whot",
+      "word-market",
+      "zedu-dash",
+      "zobo-sort"
+    ],
+    "html5-games": [
+      "3d-coin-collector",
+      "agege-rush",
+      "agent-protocol",
+      "alley-velocity",
+      "along",
+      "arcade-hub",
+      "archery-master",
+      "arrow-escape",
+      "ayo",
+      "ayo-arena",
+      "balloon-funride",
+      "bingo",
+      "bloom-circuit",
+      "boju-boju",
+      "bounce-game",
+      "budget-panic",
+      "bug-escape",
+      "buggy-bash-3d",
+      "bullseye-archery",
+      "circuit-racer",
+      "city-hustle-lagos",
+      "cloud-courier",
+      "coconut-dodge",
+      "coin-catcher",
+      "coin-dash",
+      "coin-dash-arena",
+      "coin-dash-game",
+      "coin-dash-runner",
+      "coin-quest",
+      "coin-rush",
+      "coin-rush-3d",
+      "connect-4",
+      "cork-fc",
+      "cosmic-dash",
+      "cosmic-surge",
+      "crowd-control",
+      "cyber-slash",
+      "cyberpulse",
+      "cybertron-runner",
+      "danfo",
+      "danfo-defense",
+      "danfo-make-way",
+      "dead-signal",
+      "dont-spill-the-soup",
+      "downshaft",
+      "draughts",
+      "dreamy-lass",
+      "dusk-stack",
+      "echo-grid-dan",
+      "echo-world-game",
+      "ember-dash",
+      "finding-mama",
+      "flappy-run",
+      "flood-rise",
+      "flying-human",
+      "follow-follow",
+      "forest-hunter",
+      "gem-dash",
+      "gem-isle",
+      "gem-rush",
+      "ghost-on-the-loose",
+      "ghost-shift",
+      "gidi-hop",
+      "git-quest",
+      "glam-dash",
+      "glide",
+      "glitter-rain",
+      "go-slow-danfo",
+      "hangout",
+      "harrington-mystery",
+      "horsebound-endless-derby",
+      "ile-ere",
+      "inkbreak",
+      "iso-scrap",
+      "jackpot",
+      "jemi-game-arcade",
+      "job-hunt",
+      "jollof-catch",
+      "jollof-rush",
+      "jollof-rush-3d",
+      "junction-spirit",
+      "kingpin-arena",
+      "lagos-apocalypto",
+      "lagos-bike-rush",
+      "lagos-crossing",
+      "lagos-hustle",
+      "lagos-legends-street-quest",
+      "lagos-market-run",
+      "lagos-run",
+      "lanedash",
+      "lantern-isles",
+      "ludo",
+      "mama-put-rush",
+      "mami",
+      "mango-rush",
+      "mango-rush-beta",
+      "market-dash",
+      "market-rush-neon",
+      "maths-escape",
+      "murewa-gem-rush",
+      "naija-drafts",
+      "naija-market-hustle",
+      "naija-penalty",
+      "naija-quickfire",
+      "naija-relic-hunter",
+      "naija-roots",
+      "naira-run",
+      "nebula-dash",
+      "neon-brick-break",
+      "neon-drift",
+      "neon-drift-arcade",
+      "neon-orchard",
+      "neondrift",
+      "neondrift-arcade",
+      "nepa-light-up-lagos",
+      "nightfall-arena",
+      "noir-detective",
+      "okada-dodge",
+      "onithsa-market-run",
+      "orb-frenzy",
+      "orb-rush",
+      "orb-rush-mando",
+      "orb-temple",
+      "orbit-orchard",
+      "orbit-run",
+      "orbital-run",
+      "oven-rush",
+      "owambe",
+      "penalty-kings-3d",
+      "perihelion",
+      "pick-me",
+      "platformer-hopper",
+      "portal-pals",
+      "puff-puff-catch",
+      "pulse-runner",
+      "quantum-breaker",
+      "quiz",
+      "rain-bucket",
+      "relic-hunter",
+      "relic-rush",
+      "relic-rush-3d",
+      "riftsync",
+      "robot-dodge",
+      "rooftop-rush",
+      "salone-run",
+      "shard-survival",
+      "sharp-sharp",
+      "showball",
+      "sky-courier",
+      "sky-hopper",
+      "sky-patrol",
+      "skybund",
+      "sneaky-squad",
+      "space-rescue",
+      "splash-course",
+      "star-catcher",
+      "star-dash",
+      "star-dash-3d",
+      "star-dodge-by-jeffersdoherty",
+      "star-runner-3d",
+      "star-sprint",
+      "starfall-neon-survival",
+      "startng-city-dash",
+      "startverse-neon-rush",
+      "streetpk-naija",
+      "style-sprint",
+      "sumo-bump",
+      "sunshade-dodger",
+      "suomi-sniper",
+      "suwe",
+      "suya-catcher",
+      "temple-runner",
+      "tesla-skyrun",
+      "testing-player-pick-me",
+      "the-hooded-swordsman",
+      "the-lost-library",
+      "tic-tac-toe",
+      "tower-stack",
+      "tower-tapper",
+      "treasure-isle",
+      "turbo-race",
+      "vault-of-yankari",
+      "volcano",
+      "wheelie-wahala",
+      "whimsy-wick",
+      "whot",
+      "word-market",
+      "zedu-dash",
+      "zobo-sort"
+    ]
+  },
+  "tournament": {
+    "games": [
+      "riftsync",
+      "go-slow-danfo",
+      "follow-follow",
+      "balloon-funride",
+      "danfo-defense"
+    ],
+    "ends_at_label": "Ends at 6:00 PM Nigeria time. 1 player has entered.",
+    "source": "https://start.ng/tournament"
+  },
+  "daily_challenge": {
+    "label": "Daily challenge",
+    "until_label": "until 12:00 AM Nigeria time",
+    "goal": "Reach 59 in Rooftop Rush",
+    "game": "Rooftop Rush",
+    "game_slug": "rooftop-rush",
+    "source": "https://start.ng/spotlight"
+  }
+}
