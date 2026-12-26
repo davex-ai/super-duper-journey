@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>start.ng City · Find your next game</title>
+  <meta name="description" content="Start.ng City — pick a route, visit real start.ng games, collect a City Passport and build your own through the Launchpad.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23d9f76f'/%3E%3Crect x='6' y='9' width='20' height='11' rx='3' fill='%232a2a22'/%3E%3Ccircle cx='11' cy='22.5' r='2.4' fill='%232a2a22'/%3E%3Ccircle cx='21' cy='22.5' r='2.4' fill='%232a2a22'/%3E%3C/svg%3E">
+  <meta name="theme-color" content="#f6f5ee">
+  <link rel="stylesheet" href="./styles/city.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the City Gate</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 30 30" xmlns="http://www.w3.org/2000/svg"><rect width="30" height="30" rx="8" fill="#d9f76f"/><rect x="5" y="8.5" width="20" height="10" rx="2.6" fill="#2a2a22"/><rect x="7.4" y="10.4" width="3.2" height="3" rx=".8" fill="#d9f76f"/><rect x="11.8" y="10.4" width="3.2" height="3" rx=".8" fill="#d9f76f"/><rect x="16.2" y="10.4" width="3.2" height="3" rx=".8" fill="#d9f76f"/><rect x="20.6" y="10.4" width="2.6" height="3" rx=".8" fill="#d9f76f"/><circle cx="10.5" cy="20.2" r="2.2" fill="#2a2a22"/><circle cx="19.5" cy="20.2" r="2.2" fill="#2a2a22"/></svg>
+        </span>
+        <span class="brand__text">start.ng <strong>City</strong></span>
+        <span class="brand__tag">Find your next game</span>
+      </a>
+      <nav class="site-nav" aria-label="City">
+        <a href="#city-map">Map</a>
+        <a href="#play-trail">Play Trail</a>
+        <a href="#game-routes">Routes</a>
+        <a href="#launchpad">Launchpad</a>
+        <a href="#directory">Directory</a>
+        <a href="https://start.ng/hangout" target="_blank" rel="noopener">Hangout ↗</a>
+      </nav>
+      <div class="header-actions">
+        <span class="freshness" data-freshness>Loading directory…</span>
+        <button type="button" class="btn btn--ghost" data-theme-toggle aria-pressed="false">Dark</button>
+        <button type="button" class="btn btn--passport" data-passport-open>
+          <span data-passport-count>Passport</span>
+        </button>
+        <a class="btn btn--play" href="https://start.ng/" target="_blank" rel="noopener">Sign in on start.ng ↗</a>
+      </div>
+    </div>
+    <div id="load-status" class="wrap" role="status" aria-live="polite"></div>
+  </header>
+
+  <main id="main">
+    <!-- 1 · City Gate -->
+    <section class="gate" aria-labelledby="gate-title">
+      <div class="wrap">
+        <p class="gate-kicker">Not sure what to play? Pick one below and we’ll point you to a game.</p>
+        <h1 id="gate-title" class="gate-title">Where are we going?</h1>
+        <div id="route-chooser" class="route-grid" role="group" aria-label="Choose a route"></div>
+        <div id="route-outcome" class="route-outcome" aria-live="polite"></div>
+        <p class="gate-secondary">
+          <a class="btn btn--play" href="#directory">Browse all games</a>
+          <a class="btn btn--ghost" href="https://start.ng/games" target="_blank" rel="noopener">The official list ↗</a>
+        </p>
+        <p class="gate-note">Routes are just your choice for this visit — the City does not profile you.
+          Sign-in, characters and scores live on <a href="https://start.ng/" target="_blank" rel="noopener">start.ng ↗</a>.</p>
+      </div>
+    </section>
+
+    <!-- 2 · Live Event Strip -->
+    <section class="events" aria-labelledby="events-title">
+      <div class="wrap">
+        <h2 id="events-title" class="section-title">Today in the City</h2>
+        <p class="section-lede">What’s on right now: today’s tournament and the daily challenge.</p>
+        <div id="event-strip"></div>
+      </div>
+    </section>
+
+    <!-- 3 · District Map -->
+    <section class="citymap" id="city-map" aria-labelledby="map-title">
+      <div class="wrap">
+        <h2 id="map-title" class="section-title">District map</h2>
+        <p class="section-lede">Seven districts, real categories, real counts. Pick one on the board or from the list.</p>
+        <div id="map-board"></div>
+        <div id="district-detail" class="district-detail" aria-live="polite"></div>
+        <h3 class="list-title" id="district-list-title">All districts — plain list</h3>
+        <ul id="district-list" class="district-list" aria-labelledby="district-list-title"></ul>
+      </div>
+    </section>
+
+    <!-- 4 · Play Trail -->
+    <section class="trail" id="play-trail" aria-labelledby="trail-title">
+      <div class="wrap">
+        <h2 id="trail-title" class="section-title">Play Trail</h2>
+        <p class="section-lede">A short path of games picked for you, one after the other. Skip any stop you don’t fancy.</p>
+        <div id="play-trail-body"></div>
+      </div>
+    </section>
+
+    <!-- 5 · Game Routes -->
+    <section class="routes" id="game-routes" aria-labelledby="routes-title">
+      <div class="wrap">
+        <h2 id="routes-title" class="section-title">Ready-made routes</h2>
+        <p class="section-lede">Not sure where to start? Follow a route: a few games that fit together.</p>
+        <div id="game-routes-body"></div>
+      </div>
+    </section>
+
+    <!-- 6 · New in the City -->
+    <section class="new" id="new-in-city" aria-labelledby="new-title">
+      <div class="wrap">
+        <h2 id="new-title" class="section-title">New in the City</h2>
+        <p class="section-lede">Games that were added or updated recently.</p>
+        <div id="new-in-city-body"></div>
+      </div>
+    </section>
+
+    <!-- 7 · Builder Launchpad -->
+    <section class="launchpad" id="launchpad" aria-labelledby="launchpad-title">
+      <div class="wrap">
+        <h2 id="launchpad-title" class="section-title">Builder Launchpad</h2>
+        <p class="section-lede">The real start.ng publishing journey, in six stages: push to GitHub, check, name,
+          approve once, open the doors, keep building. Requirements below are quoted from the official docs —
+          <a href="https://start.ng/docs.md" target="_blank" rel="noopener">start.ng/docs.md ↗</a>.</p>
+        <div id="launchpad-stages"></div>
+      </div>
+    </section>
+
+    <!-- 8 · Hangout Portal -->
+    <section class="hangout" id="hangout" aria-labelledby="hangout-title">
+      <div class="wrap">
+        <h2 id="hangout-title" class="section-title">The Hangout portal</h2>
+        <div class="portal">
+          <div class="portal__art" aria-hidden="true">
+            <svg viewBox="0 0 320 160" role="img">
+              <rect x="0" y="0" width="320" height="160" rx="12" class="portal-bg"/>
+              <path d="M20 130 Q90 60 160 100 T300 70" class="portal-route" fill="none"/>
+              <circle cx="60" cy="112" r="10" class="portal-dot"/>
+              <circle cx="160" cy="100" r="10" class="portal-dot"/>
+              <circle cx="262" cy="80" r="10" class="portal-dot"/>
+              <rect x="120" y="30" width="80" height="34" rx="6" class="portal-sign"/>
+              <text x="160" y="52" text-anchor="middle" class="portal-sign-text">HANGOUT</text>
+            </svg>
+          </div>
+          <div class="portal__body">
+            <h3>Walk around as your character</h3>
+            <p>The Hangout is start.ng’s own multiplayer park: sign in, walk around and meet everyone
+              who is there. WASD or arrows to walk, Shift to run, drag to look, Space to wave, Enter to chat.</p>
+            <p class="portal__actions">
+              <a class="btn btn--play" href="https://start.ng/hangout" target="_blank" rel="noopener">Enter the Hangout ↗</a>
+              <a class="btn btn--ghost" href="https://start.ng/about" target="_blank" rel="noopener">What is start.ng? ↗</a>
+            </p>
+            <p class="muted">Optional — the map and the list above never need it, and no 3D canvas loads here.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 · Full Directory -->
+    <section class="directory" id="directory" aria-labelledby="directory-title">
+      <div class="wrap">
+        <h2 id="directory-title" class="section-title">Full directory</h2>
+        <p class="section-lede">Every community game, searchable — the A–Z fallback is always here.</p>
+        <div id="directory-controls" class="directory-controls"></div>
+        <div id="directory-results" class="directory-results" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="sign-off">Made in Naija, for everyone who loves a good game.</p>
+      <p><strong>start.ng City</strong> is an experience layer over
+        <a href="https://start.ng/" target="_blank" rel="noopener">start.ng</a>. Games, tournaments, challenges
+        and publishing are the real platform’s — this page adds routes, a map, a trail and a passport around them.</p>
+      <p class="muted">Data: <a href="https://api.start.ng/games" target="_blank" rel="noopener">api.start.ng/games</a> ·
+        <a href="https://start.ng/categories" target="_blank" rel="noopener">categories</a> ·
+        <a href="https://start.ng/tournament" target="_blank" rel="noopener">tournament</a> ·
+        <a href="https://start.ng/spotlight" target="_blank" rel="noopener">spotlight</a>.
+        Scores, player counts and creator locations are never invented here.</p>
+    </div>
+  </footer>
+
+  <!-- City Passport drawer -->
+  <div id="passport-drawer" class="drawer" hidden>
+    <div class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="passport-title">
+      <header class="drawer__head">
+        <h2 id="passport-title">City Passport</h2>
+        <button type="button" class="btn btn--ghost" id="passport-close" data-passport-close>Close ✕</button>
+      </header>
+      <div id="passport-body" class="drawer__body"></div>
+    </div>
+  </div>
+
+  <noscript>
+    <div class="wrap notice notice--warn">
+      This City needs JavaScript to draw the map and filter the directory.
+      The real platform works without it: <a href="https://start.ng/games">all games on start.ng</a>.
+    </div>
+  </noscript>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
